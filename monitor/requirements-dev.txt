@@ -1,0 +1,7 @@
+# Dependencias OPCIONAIS (o nucleo, main.py e validar_dados_reais.py usam so a biblioteca padrao do Python).
+# Versoes com as quais os resultados foram obtidos: Python 3.14.4; numpy / scipy / hypothesis / pymupdf nas versoes abaixo ou mais novas.
+numpy>=1.26          # testa_fronteira_real32.py, baseline_estat.py
+scipy>=1.11          # baseline_estat.py (McNemar exato), investiga_residuos_p50.py (Spearman)
+hypothesis>=6.100    # tests/test_online_vs_lote.py, tests/test_online_monotonia.py
+pytest>=8            # tests/
+pymupdf>=1.24        # extrai_grafo.py / investiga_residuos_p50.py --pdf (so com a listagem do CLP)

@@ -1,0 +1,110 @@
+{
+  "versao": "v19",
+  "gerado_em": "2026-11-13",
+  "dump": {
+    "nome": "dump_sintetico.sql",
+    "sha256": "1f8f111a45590b322bebeacef44748c9c625e2115bdff0e26ea71de79f36d68b"
+  },
+  "receita": 13,
+  "ciclos": {
+    "lidos": 19703,
+    "avaliados": 19299,
+    "anomalia_rotulagem": 28,
+    "interrompido_operador": 376
+  },
+  "confusao": {
+    "TP": 864,
+    "FN": 1,
+    "FP": 96,
+    "TN": 18338
+  },
+  "sem_phi5": {
+    "TP": 864,
+    "FP": 31,
+    "FN": 1,
+    "TN": 18403
+  },
+  "t_ciclo_max_s": {
+    "frontal": 288.2,
+    "traseira": 284.9
+  },
+  "saidas_sha256": {
+    "auditoria/auditoria.md": "e692b1aab1ba09196986639e81c037b6ff6578ffd617ae90acc7d551ef53e86c",
+    "auditoria/discordancias.csv": "7391edfec83eb7e2486f54cb5ae9d3e92492097971bd30e99e9ade1354e9f7fb",
+    "baselines/baselines.csv": "394a4b237af0275d66f89ee5925fd739dcbee65cd8a014a9c8bdb5fb0522f1f7",
+    "baselines/baselines.md": "4be4dbc155e9cc4261d2c2c3e91159a7cc20b11758604924d47c1d58fde11f96",
+    "baselines/divergencias_monitor_vs_limiares.csv": "c343677a1600a3b6d72a14412ff75f716b994f8df8dc85c89875cfc238b844b7",
+    "dados_invalidos/dados_invalidos.csv": "c814dc78f06eaac9b783a9109d6d00ecae5f798ea2e985529b39bafd72715819",
+    "dados_invalidos/dados_invalidos.md": "8389ea5523f7912a4a64274d5de8ee789ef310f511ad63a97c392e7018777bb2"
+  },
+  "esbmc": {
+    "versao": "ESBMC 8.5.0, Z3 4.13.3 (execucao limpa de 05/11/2026)",
+    "propriedades_por_passo": {
+      "1": 123,
+      "2": 37,
+      "2b": 38,
+      "3": 8,
+      "4a": 47,
+      "4b": 43,
+      "5": 65,
+      "6": 35,
+      "7": 72,
+      "8": 60
+    },
+    "falhas_por_passo": {
+      "1": 0,
+      "2": 0,
+      "2b": 0,
+      "3": 0,
+      "4a": 0,
+      "4b": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "total_propriedades": 528,
+    "total_falhas": 0
+  },
+  "codigo_sha256": {
+    "monitor_core.py": "be176b9a5f9da4a1ce68a9d192118a17cb2f331e805dd6004c4e15835e847dfa",
+    "monitor.py": "5276bc9acac7767f5c1ddeb510549a839f7e6b0c342023bec417763409773c01",
+    "online_monitor.py": "75576d4be9926939ff5613a9302d5f388b115ab8f4efff4cdbac5d46e2eeac05",
+    "automaton.py": "0142c62afcb8b2aade42380da849479125ee09d375e4b7ccfa2c0aaa89617be5",
+    "plc_model.py": "ab26f37368419afd16387c970917f2ed4b666f52b4dc6217558ad55ee27d0015",
+    "config.py": "2e10e1e3ab579d85036fd270c2533117e7380f3d9429825445c76dd4f666de22",
+    "config_receita13.json": "7ab74f9cf00aa3f9108b20a3882e5bd37c8d13feaf2561e9b1c355b4fbe464dc",
+    "validar_dados_reais.py": "6cd7ff6a75946cab335b778dbec07f3737b8d0d130bfe3a52396bb5ac1d948ec",
+    "c/monitor_core.c": "651510bfa8c128c70f5ec48a2df438fc606d099db865a67f0b5e334c3144c35d",
+    "c/monitor_core.h": "ede31b288dd2f0fb0a797929eb56fb35e8a6290828ada5baaf4979fc19aee6fb",
+    "c/diferencial.c": "ebf440a804bddbb053c52bf45e518416b282c2d0106affa71614d6e430b39ee7",
+    "veredito.py": "90275c222178ca66ce6c3acae0689cd902ca3957c81a201daf6452d8c614ed67",
+    "c/veredito_b4.c": "adde2f61835e19a9b39aa59e7460f215e5fe145b5781bf1cb1e362b5bc351bb3",
+    "c/veredito_b4.h": "2602ded9f72533d818cc97d1e3ed4eb87b3b600637f17af2f051669eb1acafca",
+    "guarda.py": "1a96f9494a7fcce8e442c86b09cdb1452ee38c6a96af6e58596c3898fde85e84",
+    "c/guarda.c": "0cf6b6a7504daee9c9084a507be773797dabbc681a65d4f672c38a6098d8c448",
+    "c/guarda.h": "fc8dad0ab7112a0004e695abb84ab3f192d3917aaf46263b3ae18116a188050b",
+    "liveness_clp.py": "64ca807e41cc81d783cf1625551381def8985697658731ab21828d1b4b2283de",
+    "c/modelo_clp.c": "e224ae83e050e07fc38b4f9065a1b13070a1af6c8482649490e3c4618d092027",
+    "c/monitor_buchi.c": "84c8d788c508eebac0ff4e4afc546a2ecffccf53b2d9ecda800510e98c567f59",
+    "c/monitor_buchi.h": "792c49bad0173277af3830a77de6ee6200304053994d679d8f6b47f732a23092",
+    "c/clp_grafo.h": "14ec0aeb2f6b74bec2e7e43fe2bf44a9a148a535af793562ea40b73b4d89aad2",
+    "c/buchi_tabelas.h": "6b149e4a3ff09e39810781c5749beafe8f527e93ec4e9340b0b25847fb383a73",
+    "c/harness_b4.c": "b189b24a814a2f1eb5e87ce1dbb3206353b9672dfd4ccf2586747ffed6b9c9ae",
+    "c/harness_b4_diferencial.c": "d00bcc8baa5b7fc467975abc59de958472ac9c58003cd387e7145a554e8e2442",
+    "c/harness_b4_traco.c": "48004a904c83cb2a866cd47b560a7a4367bc3229e58ccf9fe29099f5c84b92cb",
+    "c/harness_guarda.c": "db0d0b86018138d747708bbdfa8f8f91bb5b19aada1b90c4e35deafdbc5c816e",
+    "c/harness_guarda_phi9_def.c": "ecb5a005599fa9797d4abd5987fe3da3c2359d84d18eea8a9d75f3facfa01947",
+    "c/harness_janela.c": "908252f57eed7f4ede8b56d8d9b3396475a51b8c1d91ab199ef71feb8fa12a3e",
+    "c/harness_naofinito.c": "a8312375a3a65bf2340a592d42280a4a8ef4b43f96ae2ed21f9a0706d8d86564",
+    "c/harness_perda.c": "4eec976aaa3a299bfc3c0038b89229b01f3ee0d8bc1b1474e073a34f84b6225d",
+    "c/harness_phi2.c": "125e499f5eae237c2cfce52c5f2dbd09f1f008ded33aa074cb7bd3601449eebc",
+    "c/harness_phi4_completude.c": "03a1c29201eae06355922dddf1d8780b5d9dd1b9bc7389684d14d2f24f528d6e",
+    "c/harness_phi4_soundness.c": "a9265bf5d37a91cb14e58f2fe745c881ec3a1cf24a01ee147bda7cc94ef0f863",
+    "c/harness_phi5.c": "d6772338aadc84117052d43f3edcee15a8cd62666c8d532b29e9f0b2de795cc3",
+    "c/harness_phi6.c": "dae8069eec0e245710ad740a9570e9f493a8c21c2a4ccf78f633e4d889fabf73",
+    "c/harness_phi8_fronteira.c": "b2854bb2f58b6a88fe013784d55022a5a7f8959885c5e7f32914602f58c42073",
+    "c/harness_transicoes.c": "1604a95c53070645457b5e794da33f69cdb43a0cfd7b027d047f5fd7c6ba0927"
+  },
+  "_nota_publicacao": "Hashes regravados para os arquivos higienizados na publicacao (so comentarios mudaram: nomes de empresa, fabricante e caminhos): monitor_core.py, monitor.py, automaton.py, plc_model.py, config_receita13.json, validar_dados_reais.py, c/harness_perda.c. O nucleo em C e os demais harnesses mantem o hash original."
+}

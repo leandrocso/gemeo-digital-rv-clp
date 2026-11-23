@@ -1,0 +1,51 @@
+config;script;ciclo;prop;passo;t_det;detalhe
+rodada;cob_001;2;φ8;40;619.51;P40 esta/ficou 7.5 s (limite 7.0 s)
+rodada;cob_001;2;φ9;;675.51;P20 -> P110 levou/leva 73.5 s (limite 73.2 s)
+rodada;cob_002;1;φ8;40;154.61;P40 esta/ficou 7.5 s (limite 7.0 s)
+rodada;cob_002;1;φ9;;209.11;P20 -> P110 levou/leva 72.0 s (limite 72.0 s)
+rodada;cob_002;3;φ8;40;782.7;P40 esta/ficou 7.5 s (limite 7.0 s)
+rodada;cob_002;3;φ9;;841.2;P20 -> P110 levou/leva 72.1 s (limite 72.0 s)
+rodada;conf_001;2;φ10;30;47.23;transicao 20 -> 30 nao existe no CLP
+rodada;conf_001;2;φ8;40;63.77;P40 esta/ficou 7.5 s (limite 7.0 s)
+rodada;conf_001;4;φ10;100;161.23;transicao 40 -> 100 nao existe no CLP
+rodada;conf_001;7;φ10;30;232.64;transicao 20 -> 30 nao existe no CLP
+rodada;conf_001;16;φ8;40;433.11;P40 esta/ficou 7.5 s (limite 7.0 s)
+rodada;conf_001;16;φ10;100;433.67;transicao 40 -> 100 nao existe no CLP
+rodada;conf_001;19;φ10;30;564.29;transicao 20 -> 30 nao existe no CLP
+rodada;conf_001;19;φ8;40;580.15;P40 esta/ficou 7.5 s (limite 7.0 s)
+rodada;conf_002;7;φ8;40;124.77;P40 esta/ficou 7.5 s (limite 7.0 s)
+rodada;conf_003;4;φ8;40;272.8;P40 esta/ficou 7.5 s (limite 7.0 s)
+rodada;conf_003;5;φ8;40;360.82;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;cob_001;2;φ8;40;619.51;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;cob_001;2;φ9;;675.51;P20 -> P110 levou/leva 73.5 s (limite 73.2 s)
+publicada;cob_002;0;φ10;15;135.69;transicao 0 -> 15 nao existe no CLP
+publicada;cob_002;0;φ8;40;154.61;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;cob_002;0;φ9;;209.11;P20 -> P110 levou/leva 72.0 s (limite 72.0 s)
+publicada;cob_002;1;φ10;15;766.07;transicao 0 -> 15 nao existe no CLP
+publicada;cob_002;1;φ8;40;782.7;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;cob_002;1;φ9;;841.2;P20 -> P110 levou/leva 72.1 s (limite 72.0 s)
+publicada;cob_003;1;φ10;110;348.78;transicao 90 -> 110 nao existe no CLP
+publicada;conf_001;2;φ8;40;63.77;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;conf_001;4;φ10;20;155.27;transicao 10 -> 20 nao existe no CLP
+publicada;conf_001;10;φ10;20;314.0;transicao 10 -> 20 nao existe no CLP
+publicada;conf_001;16;φ10;20;416.81;transicao 10 -> 20 nao existe no CLP
+publicada;conf_001;16;φ8;40;433.11;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;conf_001;19;φ8;40;580.15;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;conf_002;0;φ10;15;62.8;transicao 0 -> 15 nao existe no CLP
+publicada;conf_002;1;φ10;15;86.16;transicao 0 -> 15 nao existe no CLP
+publicada;conf_002;3;φ8;40;124.77;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;conf_002;4;φ10;20;154.66;transicao 10 -> 20 nao existe no CLP
+publicada;conf_003;4;φ8;40;272.8;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;conf_003;5;φ8;40;360.82;P40 esta/ficou 7.5 s (limite 7.0 s)
+publicada;conf_003;9;φ10;15;597.36;transicao 135 -> 15 nao existe no CLP
+mabp;cob_001;2;φ8;40;619.51;P40 esta/ficou 7.5 s (limite 7.0 s)
+mabp;cob_002;1;φ8;40;154.61;P40 esta/ficou 7.5 s (limite 7.0 s)
+mabp;cob_002;1;φ9;;331.61;P20 -> P110 levou/leva 194.5 s (limite 194.4 s)
+mabp;cob_002;3;φ8;40;782.7;P40 esta/ficou 7.5 s (limite 7.0 s)
+mabp;cob_003;1;φ10;70;328.86;transicao 60 -> 70 nao existe no CLP
+mabp;conf_001;2;φ8;40;63.77;P40 esta/ficou 7.5 s (limite 7.0 s)
+mabp;conf_001;16;φ8;40;433.11;P40 esta/ficou 7.5 s (limite 7.0 s)
+mabp;conf_001;19;φ8;40;580.15;P40 esta/ficou 7.5 s (limite 7.0 s)
+mabp;conf_002;7;φ8;40;124.77;P40 esta/ficou 7.5 s (limite 7.0 s)
+mabp;conf_003;4;φ8;40;272.8;P40 esta/ficou 7.5 s (limite 7.0 s)
+mabp;conf_003;5;φ8;40;360.82;P40 esta/ficou 7.5 s (limite 7.0 s)

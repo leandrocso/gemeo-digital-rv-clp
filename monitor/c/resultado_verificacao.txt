@@ -1,0 +1,120 @@
+# Resultado da suite de verificacao (ESBMC 8.5.0, Z3 4.13.3) -- execucao LIMPA de 05/11/2026 (v19: harnesses com a asserção do contrato violado in {0,1})
+# UMA execucao sequencial de `bash c/rodar_verificacao.sh` (todos os passos), 16:34:13 -> 17:19:04 (2.691 s de parede), notebook Intel Core 7 150U
+#   (12 threads), sem nenhum outro processo pesado em paralelo (a campanha de mutacao ja havia terminado) e sem suspensao.
+# Soma dos tempos dos passos: 2.688 s (44,8 min) = 566+47+7+1+1762+162+35+48+57+3. Na v18 (22/10/2026): 2.595 s, 513 propriedades.
+# Contagem: 528 propriedades (123+37+38+8+47+43+65+35+72+60), 0 falhas; na v18 eram 513 (+15: a asserção violado in {0,1} em cada check_* e o ramo violado == 1).
+# Comando de cada passo: esbmc <harness>.c monitor_core.c --unwind N --overflow-check --nan-check --multi-property
+#   (4a/4b sem --nan-check -- ver nota em rodar_verificacao.sh)
+# Uma execucao anterior no mesmo dia, sob carga de fundo (soma 4.946 s), deu as mesmas propriedades e 0 falhas: resultados/harness_v19/suite_v19_saida.txt.
+
+==============================================================
+== 1) Teste diferencial (casos reais: janela+perda+phi2+phi5)
+==============================================================
+
+** 0 of 123 properties failed, 123 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 28.899s • Avg: 0.234s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 566s
+
+==============================================================
+== 2) phi1/phi3/janela_P20/janela_P90 (check_janela_na_fase, simbolico)
+==============================================================
+
+** 0 of 37 properties failed, 37 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 45.457s • Avg: 1.228s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 47s
+
+==============================================================
+== 2b) perda_P30/perda_P60 (check_perda_maxima, simbolico)
+==============================================================
+
+** 0 of 38 properties failed, 38 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 4.977s • Avg: 0.130s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 7s
+
+==============================================================
+== 3) phi2 (check_falha_nao_reportada, simbolico)
+==============================================================
+
+** 0 of 8 properties failed, 8 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.092s • Avg: 0.011s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 1s
+
+==============================================================
+== 4a) phi4 SOUNDNESS (check_phi4_duracao_fases, simbolico -- so sintetico)
+==============================================================
+
+** 0 of 47 properties failed, 47 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 1756.823s • Avg: 37.379s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 1762s
+
+==============================================================
+== 4b) phi4 COMPLETUDE (check_phi4_duracao_fases, indice simbolico k)
+==============================================================
+
+** 0 of 43 properties failed, 43 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 156.250s • Avg: 3.633s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 162s
+
+==============================================================
+== 5) phi5 (check_phi5_duracao_ciclo, simbolico)
+==============================================================
+
+** 0 of 65 properties failed, 65 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 32.508s • Avg: 0.500s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 35s
+
+==============================================================
+== 6) phi6 (check_phi6_sequencia_ativa, simbolico)
+==============================================================
+
+** 0 of 35 properties failed, 35 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 44.832s • Avg: 1.280s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 48s
+
+==============================================================
+== 7) phi6 ONLINE -- transicoes do CLP (check_transicoes_validas, simbolico)
+==============================================================
+
+** 0 of 72 properties failed, 72 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 46.546s • Avg: 0.646s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 57s
+
+==============================================================
+== 8) NaN e infinito = violacao (janela, perda, phi4, phi5 -- simbolico, double SEM faixa)
+==============================================================
+
+** 0 of 60 properties failed, 60 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.819s • Avg: 0.013s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 3s
+
+Concluido.

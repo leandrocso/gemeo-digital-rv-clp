@@ -1,0 +1,68 @@
+# Resultado das provas da GUARDA EXPLICITA -- Fase 3 -- ESBMC 8.5.0, Z3 4.13.3 (11/11/2026 10:20)
+# UMA execucao sequencial de `bash c/rodar_guarda.sh` (passos G1-G5), sem outro processo pesado em paralelo, notebook Intel Core 7 150U.
+# Cada passo com timeout de 900 s (regra 7); nenhum estourou.
+# Contagem: 158 propriedades em 5 passos, 0 falhas; soma dos tempos 67 s.
+# Valem para c/guarda.c, que CHAMA o nucleo; c/monitor_core.c/.h nao mudaram (as 528 propriedades da suite v19 e as 438 do B4 continuam valendo).
+# Comando de cada passo: esbmc harness_guarda.c guarda.c monitor_core.c -DKIND=n --unwind N --overflow-check --multi-property
+#   (sem --nan-check, como 4a/4b da suite; harness_naofinito.c prova a guarda de NaN/infinito com --nan-check)
+# PRECONDICOES (declaradas no cabecalho de c/harness_guarda.c; valem para os passos G3 e G4):
+#   P1 atraso finito e >= 0; P2 limite do passo >= atraso (o vetor t_max e t x margem + atraso); P3 duracao <= 1e9 s em passo normal;
+#   P4 tempos finitos em [-1e100, 1e100] s (NaN/infinito livres). Estados, tempos e limites sao livres alem disso (inclusive estado invalido).
+# CONTROLE NEGATIVO (11/11/2026): janela de publicacao alargada em 5 s -> G3 e G4 falham; "passo que nunca saiu" dispensado pela guarda -> G3 e G4 falham.
+#
+==============================================================
+== G1) as guardas como funcoes puras (prazo, janela de publicacao de 1 s, conjuncao)
+==============================================================
+
+** 0 of 8 properties failed, 8 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.013s • Avg: 0.001s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 2s
+
+==============================================================
+== G2) janela e perda: guarda desligada nao acusa; resultado igual ao do nucleo
+==============================================================
+
+** 0 of 31 properties failed, 31 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.365s • Avg: 0.011s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 2s
+
+==============================================================
+== G3) phi8 numa posicao: dispensada -> o nucleo nao acusa; janela de 1 s coerente
+==============================================================
+
+** 0 of 36 properties failed, 36 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 8.625s • Avg: 0.239s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 11s
+
+==============================================================
+== G4) phi8 no traco: check_phi8_guardado == check_phi4_duracao_fases
+==============================================================
+
+** 0 of 44 properties failed, 44 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 36.633s • Avg: 0.832s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 41s
+
+==============================================================
+== G5) phi9: sem ent(P20) nao acusa; check_phi9_guardado == check_phi5_duracao_ciclo
+==============================================================
+
+** 0 of 39 properties failed, 39 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 7.623s • Avg: 0.195s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 11s
+
+Concluido.

@@ -1,0 +1,32 @@
+# k-inducao e mutantes -- ESBMC 8.5.0 (Windows, solver Z3 4.13.3), 21/10/2026
+# Comando: esbmc <harness>.c monitor_core.c --k-induction --max-k-step 50 --overflow-check [--nan-check]
+#   (--nan-check em todos, exceto nos harnesses de phi4 = phi8 do artigo)
+# Reexecucao da suite BMC (mesmos comandos de rodar_verificacao.sh): 513 propriedades, 0 falhas.
+# Tempos: execucao sequencial de 22/10/2026 (sem suspensao). A de 21/10 foi concorrente e o computador suspendeu ~90 min.
+
+== k-inducao nos harnesses originais
+harness_phi2.c            (phi2 = phi7)    SUCCESS  forward condition  k = 1     0 s
+harness_perda.c           (phi2/phi4 art.) SUCCESS  forward condition  k = 9     5 s
+harness_janela.c          (phi1,3,5,6)     SUCCESS  forward condition  k = 9     22 s
+harness_phi5.c            (phi5 = phi9)    SUCCESS  forward condition  k = 9     42 s
+harness_phi6.c            (phi6 = phi10S)  SUCCESS  forward condition  k = 13    21 s
+harness_transicoes.c      (phi10 online)   SUCCESS  forward condition  k = 7     8 s
+harness_naofinito.c                        SUCCESS  forward condition  k = 2     2 s
+harness_phi4_soundness.c  (phi8)           SUCCESS  forward condition  k = 25    1258 s
+harness_phi4_completude.c (phi8)           SEM VEREDITO em 1800 s (caso base chegou a k = 25)
+# Em todos os casos com laco, k = limite de tamanho do traco do harness + 1: prova por esgotamento do
+# desdobramento, nao por inducao.
+
+== k-inducao com --interval-analysis (mesmos veredictos, mesmos k e tempos equivalentes, em execucao sequencial)
+phi2 k=1 (1 s) | perda k=9 (6 s) | transicoes k=7 (9 s) | phi6 k=13 (20 s) | naofinito k=2 (1 s)   (todos SUCCESS; tempos equivalentes aos sem a opcao)
+
+== Mutantes de monitor_core.c (copias em scratchpad; o arquivo original nao foi alterado)
+M1 perda: v > limite -> v >= limite            BMC FAILED | k-ind FAILED (k = 9) | interval-analysis FAILED (k = 9)
+M2 perda: limite + 1.0                         BMC FAILED | k-ind FAILED (k = 9)
+M3 janela: v >= maximo -> v > maximo           BMC FAILED | k-ind FAILED (k = 9)
+M4 transicoes: sem checagem do passo inicial   BMC FAILED | k-ind FAILED (k = 7) | interval-analysis FAILED (k = 7)
+M5 transicoes: so os 3 primeiros pares         BMC FAILED | k-ind FAILED (k = 7)
+M6 phi4 (completude): dur > limite + 1000      BMC sem veredito em 600 s | k-ind sem veredito em 600 s
+M7 janela sem guarda de nao finito             BMC FAILED | k-ind FAILED (k = 1)   (harness_naofinito.c)
+M8 phi5: dur > t_max -> dur >= t_max           BMC FAILED | k-ind FAILED (k = 9)
+M9 phi2: sempre aceita                         BMC FAILED | k-ind FAILED (k = 1)   | interval-analysis FAILED (k = 1)

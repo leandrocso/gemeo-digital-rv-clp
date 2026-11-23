@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.hypothesis/
+resultados/
+dump_sintetico.sql
+*.dll
+*.lib
+*.pdb
+*.exe
+*.o

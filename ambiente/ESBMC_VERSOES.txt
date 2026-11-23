@@ -1,0 +1,16 @@
+VERSOES E SOLVERS USADOS NA VERIFICACAO FORMAL (v20)
+
+ESBMC 8.5.0 nas duas plataformas (mesma versao):
+  Windows  : ESBMC version 8.5.0 64-bit x86_64 windows   solver Z3 v4.13.3 (unico compilado; boolector, yices, mathsat, cvc5 e bitwuzla: "not been built")
+             caminho: ESBMC\release\bin\esbmc.exe (pasta da disciplina; NAO copiado: 295 MB)
+  Linux    : ESBMC version 8.5.0 64-bit x86_64 linux     em contêiner Ubuntu 24.04 (Docker Desktop 29.5.2)
+             origem: https://github.com/esbmc/esbmc/releases/download/v8.5/esbmc-linux.zip
+             bytes: 238695790   SHA-256: D8DA304DD0DFCE6C9F488379F03A72E768BCE8598C22478C980E1704247352F1
+             (o binario release/bin/esbmc, 626 MB descompactado, NAO foi copiado para esta pasta)
+             solvers testados (programa minimo, uma chamada por solver):
+               z3 (v4.13.3) ok | bitwuzla (0.9.0, padrao sem flag) ok | boolector ok | cvc5 ok | cvc4, yices, mathsat: nao compilados
+Solvers da comparacao: Z3 4.13.3 (--z3) e Bitwuzla 0.9.0 (--bitwuzla). Boolector e CVC5 ficam como extras possiveis.
+
+Opcoes das provas: as dos scripts c/rodar_*.sh (--unwind N --overflow-check [--nan-check] --multi-property) + a flag do solver.
+Tempos: so comparaveis entre execucoes da MESMA plataforma. Windows (Z3) e Linux (Z3 e Bitwuzla) rodaram em condicoes diferentes.
+Para reproduzir no Linux: 08_Ambiente\run\Dockerfile (imagem com python3 e psutil), campanha.sh <solver> (suites) e campanha_py.sh <solver> (liveness, mutantes, varredura).

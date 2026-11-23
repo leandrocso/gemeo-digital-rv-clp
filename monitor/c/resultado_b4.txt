@@ -1,0 +1,201 @@
+# Resultado das provas do veredito de 4 valores (B4) -- Fase 2 -- ESBMC 8.5.0, Z3 4.13.3 (11/11/2026)
+# UMA execucao sequencial de `bash c/rodar_b4.sh` (passos B1, B2.1-B2.6, B3.1, B3.6, B4.0-B4.6), inicio 08:02:01, sem outro processo pesado
+# em paralelo, notebook Intel Core 7 150U (12 threads), computador mantido acordado. Cada passo com timeout de 900 s (regra 7).
+# Contagem: 438 propriedades em 16 passos, 0 falhas; soma dos tempos 527 s (8.8 min).
+# Valem para c/veredito_b4.c, que CHAMA o nucleo; c/monitor_core.c/.h nao mudaram (as 528 propriedades da suite v19 continuam valendo).
+# Comando de cada passo: esbmc <harness>.c veredito_b4.c monitor_core.c [-DQUAL=n|-DKIND=n ...] --unwind N --overflow-check --multi-property
+#   (sem --nan-check nos harnesses com subtracao de double, como 4a/4b da suite v19; harness_naofinito.c prova a guarda com --nan-check)
+#
+# NAO PROVADOS (TO, mais de 900 s, rodados a parte em 11/11/2026): a IRREVOGABILIDADE SOBRE O PREFIXO de phi8 (B3.4) e de phi9 (B3.5), isto e,
+# "prefixo VIOL_DEF => qualquer extensao do traco continua VIOL_DEF" recalculando do zero. Foram tentados MAX_N = 4, 3 e 2 (8 estados) e
+# MAX_N = 2 com 3 estados (-DMAX_N=2 -DNUM_EST=3): todos TO. Para janela (B3.1) e phi10 (B3.6) a prova passou. O que cobre phi8/phi9:
+#   (a) o monitor guarda o veredito `anterior` e os combinadores o devolvem identico quando e definitivo (B1: prova para QUALQUER entrada);
+#   (b) testes em Python: 44 cenarios do simulador (tests/test_veredito_b4.py) e cadeias aleatorias; nao e prova.
+#
+==============================================================
+== B1) combinadores B4 (safety, guarded_safety, resposta_com_prazo; irrevogabilidade, cadeia, conjuncao)
+==============================================================
+
+** 0 of 22 properties failed, 22 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.012s • Avg: 0.000s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 1s
+
+==============================================================
+== B2.1) janela sobre o traco (phi1/3/5/6)
+==============================================================
+
+** 0 of 30 properties failed, 30 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.349s • Avg: 0.011s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 3s
+
+==============================================================
+== B2.2) perda sobre o traco (phi2/4)
+==============================================================
+
+** 0 of 30 properties failed, 30 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.249s • Avg: 0.008s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 2s
+
+==============================================================
+== B2.3) phi7 sobre o ciclo
+==============================================================
+
+** 0 of 9 properties failed, 9 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.091s • Avg: 0.010s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 2s
+
+==============================================================
+== B2.4) phi8 (prazo por passo) sobre o traco
+==============================================================
+
+** 0 of 48 properties failed, 48 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 54.961s • Avg: 1.145s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 58s
+
+==============================================================
+== B2.5) phi9 (prazo do ciclo) sobre o traco
+==============================================================
+
+** 0 of 55 properties failed, 55 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 11.753s • Avg: 0.213s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 16s
+
+==============================================================
+== B2.6) phi10 (transicoes) sobre o traco
+==============================================================
+
+** 0 of 39 properties failed, 39 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 2.787s • Avg: 0.071s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 9s
+
+==============================================================
+== B3.1) irrevogabilidade sobre o prefixo: janela
+==============================================================
+
+** 0 of 32 properties failed, 32 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.718s • Avg: 0.022s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 4s
+
+==============================================================
+== B3.6) irrevogabilidade sobre o prefixo: phi10
+==============================================================
+
+** 0 of 41 properties failed, 41 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 5.123s • Avg: 0.124s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 18s
+
+==============================================================
+== B4.0) diferencial Python x C: combinadores (todas as combinacoes)
+==============================================================
+
+** 0 of 13 properties failed, 13 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.292s • Avg: 0.022s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 4s
+
+==============================================================
+== B4.1) diferencial Python x C: janela
+==============================================================
+
+** 0 of 16 properties failed, 16 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.037s • Avg: 0.002s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 12s
+
+==============================================================
+== B4.2) diferencial Python x C: perda
+==============================================================
+
+** 0 of 16 properties failed, 16 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.037s • Avg: 0.002s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 14s
+
+==============================================================
+== B4.3) diferencial Python x C: phi7
+==============================================================
+
+** 0 of 8 properties failed, 8 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.027s • Avg: 0.003s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 4s
+
+==============================================================
+== B4.4) diferencial Python x C: phi8
+==============================================================
+
+** 0 of 23 properties failed, 23 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.022s • Avg: 0.000s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 233s
+
+==============================================================
+== B4.5) diferencial Python x C: phi9
+==============================================================
+
+** 0 of 35 properties failed, 35 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.037s • Avg: 0.001s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 27s
+
+==============================================================
+== B4.6) diferencial Python x C: phi10
+==============================================================
+
+** 0 of 21 properties failed, 21 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.076s • Avg: 0.003s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 windows
+-- tempo: 120s
+
+Concluido.
+
+==============================================================
+== B3.4) irrevogabilidade sobre o prefixo: phi8 -- NAO CONCLUIDO
+==============================================================
+** TO: passou de 900 s (regra 7) em MAX_N=4 (TO), MAX_N=3 (TO), MAX_N=2 com 8 estados (TO) e MAX_N=2 com 3 estados (TO)
+
+==============================================================
+== B3.5) irrevogabilidade sobre o prefixo: phi9 -- NAO CONCLUIDO
+==============================================================
+** TO: passou de 900 s (regra 7) em MAX_N=4 (TO), MAX_N=3 (TO), MAX_N=2 com 8 estados (TO) e MAX_N=2 com 3 estados (TO)

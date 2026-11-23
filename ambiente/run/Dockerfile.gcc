@@ -1,0 +1,5 @@
+FROM ubuntu:24.04
+# so o necessario para compilar e rodar a simulacao em C do CLP (pacote plc_pc25a01_sim): gcc, make e a libc de desenvolvimento
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends gcc make libc6-dev python3 \
+ && rm -rf /var/lib/apt/lists/*

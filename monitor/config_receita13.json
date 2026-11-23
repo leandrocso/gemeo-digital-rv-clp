@@ -1,0 +1,89 @@
+{
+  "_fonte": "Receita 13 'MAB_P', revisoes ativas (ATIVO=1): ID_PARAMETRO=1923 (frontal, processo 1), ID_PARAMETRO=1921 (traseira, processo 2). Banco dump_sintetico.sql. Receita unica do projeto (18.996 ciclos reais frontal+traseira, 326 revisoes).",
+
+  "_sequencia_ativa": "Derivada do campo ATIVO de cada fase nesta revisao (nao e uma lista fixa de codigo) -- ver automaton.build_active_sequence() / receita_sql.sequencia_ativa_da_revisao(). Nesta receita: STANDBY, TRANSIT, P20, P30, P50, P60, P80, P90, P100, PROCESS_END. P60 (Teste de Vacuo) esta ATIVO nesta receita. P70 e P85 continuam desativados (nao devem aparecer no trace real -- divergencia estrutural / phi6 se aparecerem).",
+
+  "_janelas_generalizadas": "QUALQUER fase ativa com MIN e MAX definidos na receita recebe uma checagem de janela -- nesta receita: P20, P50 (phi3), P80 (phi1) e P90 (janela_P20/janela_P90 sao informativas, sem phi formal dedicada). P30 e P60 tem so TARGET (sem MIN/MAX): o codigo do CLP mostra que o TARGET e a PERDA MAXIMA tolerada (ver 'perdas_maximas_mbar' e monitor_core.check_perda_maxima), checada como perda_P30 / perda_P60. P100 tem MIN/MAX na receita mas fica de fora (ver _phi2_redesenhada) porque o PV nunca e gravado pelo equipamento.",
+
+  "_standby_transit_sem_prazo": "STANDBY (P10, repouso) e TRANSIT (P15, transito) NAO tem temporizador no programa do CLP: esperam o operador/a mecanica. Por isso t_max = 1e9 s ('sem prazo', mesmo valor de plc_model.LIMITE_SEM_PRAZO) -- antes era um placeholder de 10 s / 7 s sem base na receita nem no CLP. PROCESS_END (5 s) coincide com o T#5s do passo 120.",
+
+  "_margem_phi4": "T_i_max = tempo_da_receita (campo TEMPO, ja em s) x 1,20. Essa margem de +20% e uma DECISAO DE ENGENHARIA NOSSA (tolerancia a jitter normal de PLC/K-bus), NAO um valor da documentacao oficial da receita.",
+
+  "_margem_phi5": "T_ciclo_max mede o trecho AUTOMATIZADO do ciclo (P20 a PROCESS_END, nao a partir de STANDBY -- STANDBY e espera indefinida do operador). Generalizado: soma o TEMPO de TODAS as fases ativas desta revisao (P20+P30+P50+P60+P80+P90+P100 = 132s, incluindo P60) x 1,20 = 158,4s. NOTA: este e o T_ciclo_max do monitor SINTETICO (trace construido fase a fase, sem overhead de medicao). A validacao contra dado real usa um T_ciclo_max CALIBRADO EMPIRICAMENTE a partir da distribuicao de TEMPOTESTE (ver validar_dados_reais.py) -- os dois valores nao precisam bater.",
+
+  "_phi2_redesenhada": "phi2 (Nivelamento) NAO usa a janela 'P100' abaixo -- o campo P100_PV nunca e gravado em tab_resultados (limitacao real de observabilidade do equipamento). phi2 e G(ciclo -> ID_FALHA != codigo_falha_nivelamento): verifica se o proprio equipamento reportou o codigo de falha de nivelamento daquele ciclo. codigo_falha_nivelamento vem de tab_falhas_processo e e por PROCESSO, nao por receita (frontal=30, traseira=70, mesmo CODIGO=102 nos dois) -- confirmado tambem valido para a receita 13.",
+
+  "frontal": {
+    "codigo_falha_nivelamento": 30,
+    "sequencia_ativa": ["STANDBY", "TRANSIT", "P20", "P30", "P50", "P60", "P80", "P90", "P100", "PROCESS_END"],
+    "janelas_mbar": {
+      "P20": {"min": 1.00, "alvo": 2.00, "max": 5.00},
+      "P50": {"min": 0.50, "alvo": 3.00, "max": 7.00},
+      "P80": {"min": 0.00, "alvo": 80.00, "max": 200.00},
+      "P90": {"min": 0.00, "alvo": 3.50, "max": 7.50}
+    },
+    "perdas_maximas_mbar": {
+      "_nota": "P30 (teste de pressao) e P60 (teste de vacuo): TARGET da receita = PERDA MAXIMA tolerada (delta em relacao a leitura de inicio do passo), conforme o codigo do CLP (FC2 'PASSO 030/060'). PV gravado = a perda. Viola se perda > limite (fronteira FECHADA).",
+      "P30": 0.50,
+      "P60": 1.00
+    },
+    "_janelas_nao_verificadas_mbar": {
+      "_nota": "P100 tem MIN/MAX na receita mas o PV nunca e gravado (ver _phi2_redesenhada) -- guardado so como referencia.",
+      "P100": {"min": 0.30, "alvo": 0.50, "max": 0.70}
+    },
+    "t_nominal_receita_s": {"P20": 10.0, "P30": 5.0, "P50": 60.0, "P60": 3.0, "P80": 45.0, "P90": 3.0, "P100": 6.0},
+    "t_max_por_fase_s": {
+      "STANDBY": 1000000000.0,
+      "TRANSIT": 1000000000.0,
+      "P20": 12.0,
+      "P30": 6.0,
+      "P50": 72.0,
+      "P60": 3.6,
+      "P70": 0.0,
+      "P80": 54.0,
+      "P85": 0.0,
+      "P90": 3.6,
+      "P100": 7.2,
+      "P106": 0.0,
+      "PROCESS_END": 5.0
+    },
+    "t_ciclo_max_s": 158.4
+  },
+
+  "traseira": {
+    "codigo_falha_nivelamento": 70,
+    "sequencia_ativa": ["STANDBY", "TRANSIT", "P20", "P30", "P50", "P60", "P80", "P90", "P100", "PROCESS_END"],
+    "janelas_mbar": {
+      "P20": {"min": 1.00, "alvo": 2.00, "max": 3.00},
+      "P50": {"min": 0.50, "alvo": 3.00, "max": 6.00},
+      "P80": {"min": 0.00, "alvo": 80.00, "max": 200.00},
+      "P90": {"min": 1.00, "alvo": 2.00, "max": 6.00}
+    },
+    "perdas_maximas_mbar": {
+      "_nota": "Idem frontal.",
+      "P30": 1.00,
+      "P60": 1.00
+    },
+    "_janelas_nao_verificadas_mbar": {
+      "_nota": "Idem frontal.",
+      "P100": {"min": 0.10, "alvo": 0.10, "max": 0.70}
+    },
+    "t_nominal_receita_s": {"P20": 10.0, "P30": 5.0, "P50": 60.0, "P60": 3.0, "P80": 45.0, "P90": 3.0, "P100": 6.0},
+    "t_max_por_fase_s": {
+      "STANDBY": 1000000000.0,
+      "TRANSIT": 1000000000.0,
+      "P20": 12.0,
+      "P30": 6.0,
+      "P50": 72.0,
+      "P60": 3.6,
+      "P70": 0.0,
+      "P80": 54.0,
+      "P85": 0.0,
+      "P90": 3.6,
+      "P100": 7.2,
+      "P106": 0.0,
+      "PROCESS_END": 5.0
+    },
+    "t_ciclo_max_s": 158.4
+  }
+}
