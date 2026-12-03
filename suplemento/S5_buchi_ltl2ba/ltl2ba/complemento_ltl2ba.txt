@@ -1,0 +1,16 @@
+ltl2tgba (spot) 2.16.3
+Thu Dec  3 18:58:19 UTC 2026
+ltl2ba == L(F(ini & G(!fim & !alm))) : EQUIVALENTE
+manual == L(F(ini & G(!fim & !alm))) : EQUIVALENTE
+ltl2ba == negphi_spot.hoa (Spot, v32) : EQUIVALENTE
+L(ltl2ba) x L(G(ini -> F(fim | alm))) vazio : NAO
+spot: 2 estados, 3 arestas, aceitacao 1
+ltl2ba: 2 estados, 3 arestas, aceitacao 1
+CORRECAO da linha acima: --intersect=F e um FILTRO (mantem automatos com intersecao NAO vazia), entao --intersect + --is-empty da sempre 0.
+autfilt ltl2ba.hoa --intersect=phi.hoa -c -> 0  (0 = intersecao vazia)
+autfilt ltl2ba.hoa --product=phi.hoa --is-empty -c -> 0  (1 = produto vazio)
+L(ltl2ba) x L(G(ini -> F(fim | alm))) vazio : NAO
+python spot.product(ltl2ba, phi).is_empty() -> True
+python spot.are_equivalent(ltl2ba, !phi) -> True
+L(ltl2ba) x L(phi) vazio (decisao final, via API Python) : SIM
+obs.: as duas linhas autfilt acima com --is-empty sao filtros aplicados ao automato de ENTRADA (nao vazio), por isso 0; desconsiderar.

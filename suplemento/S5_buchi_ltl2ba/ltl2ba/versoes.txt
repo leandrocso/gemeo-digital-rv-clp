@@ -1,0 +1,3 @@
+spot: ltl2tgba (spot) 2.16.3
+ltl2ba: /usr/local/bin/ltl2ba
+Thu Dec  3 18:57:18 UTC 2026

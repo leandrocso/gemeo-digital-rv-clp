@@ -1,0 +1,2 @@
+manual == saida/spot.hoa : EQUIVALENTE
+manual == saida/ltl2ba.hoa : EQUIVALENTE

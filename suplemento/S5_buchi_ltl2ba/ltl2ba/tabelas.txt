@@ -1,0 +1,5 @@
+delta     : IGUAL  spot=[[0, 0, 0, 0, 0, 0, 0, 0], [1, 3, 1, 1, 1, 1, 1, 1], [2, 2, 0, 0, 0, 0, 0, 0], [3, 3, 1, 1, 1, 1, 1, 1]]
+stutter   : IGUAL  spot=[[0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0, 0, 0], [1, 1, 0, 0, 0, 0, 0, 0]]
+vazio     : IGUAL  spot=[1, 0, 0, 0]
+universal : IGUAL  spot=[0, 0, 0, 0]
+TABELAS: todas iguais as de liveness_clp.py
