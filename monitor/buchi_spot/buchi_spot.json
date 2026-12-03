@@ -1,0 +1,172 @@
+{
+ "_leia": "GERADO por buchi_spot/gera_buchi_spot.py com o Spot. NAO EDITAR. Lido por liveness_clp.py e gerar_liveness_clp.py.",
+ "phi": "G(ini -> F(fim | alm))",
+ "negacao": "F(ini & G(!fim & !alm))",
+ "negacao_sintatica": "!G(ini -> F(fim | alm))",
+ "comando": "ltl2tgba -B -H -f '!G(ini -> F(fim | alm))'",
+ "versoes": {
+  "spot_python": "2.16.3",
+  "ltl2tgba": "ltl2tgba (spot) 2.16.3",
+  "autfilt": "autfilt (spot) 2.16.3",
+  "python": "3.14.10",
+  "plataforma": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "imagem_docker": "condaforge/miniforge3@sha256:006e761a6dcdb6e19e885c54616cad054c960a1191ce92fdf6fbbb9b34e9a279"
+ },
+ "gerado_em_utc": "2026-12-03T00:11:29+00:00",
+ "hoa": "HOA: v1\nname: \"F(ini & G(!alm & !fim))\"\nStates: 2\nStart: 0\nAP: 3 \"ini\" \"alm\" \"fim\"\nacc-name: Buchi\nAcceptance: 1 Inf(0)\nproperties: trans-labels explicit-labels state-acc stutter-invariant\nproperties: very-weak\n--BODY--\nState: 0\n[t] 0\n[0&!1&!2] 1\nState: 1 {0}\n[!1&!2] 1\n--END--\n",
+ "hoa_sha256": "fc387814748e0629cc920166b78a77e50255345345a4d86dcc0a495fa8cd9bfa",
+ "num_estados": 2,
+ "inicial": 0,
+ "aceitadores": [
+  1
+ ],
+ "letra": "ini | fim<<1 | alm<<2",
+ "sucessores": [
+  [
+   [
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0
+   ],
+   [
+    0
+   ],
+   [
+    0
+   ],
+   [
+    0
+   ],
+   [
+    0
+   ],
+   [
+    0
+   ]
+  ],
+  [
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ ],
+ "tabelas": {
+  "delta": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  ],
+  "stutter": [
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "vazio": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "universal": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "provas": {
+  "a_negacao_do_texto_igual_a_negacao_sintatica": true,
+  "b_spot_igual_a_formula_negphi": true,
+  "c_spot_igual_ao_automato_manual_v31": true,
+  "d_spot_inter_phi_vazio": true,
+  "autfilt_equivalente_a_manual.hoa": true
+ }
+}

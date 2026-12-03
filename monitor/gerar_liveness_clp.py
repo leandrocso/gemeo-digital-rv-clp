@@ -2,7 +2,8 @@
 """Gera os cabecalhos C da Fase 6 a partir de liveness_clp.py (nao edite os .h a mao):
 
     c/clp_grafo.h      grafo de 22 passos, timers (em scans) e arestas -- derivados de plc_model.py + config_receita13.json
-    c/buchi_tabelas.h  tabelas pre-calculadas do automato de Buchi da negacao (delta, stutter-accept, bad/good-prefix)
+    c/buchi_tabelas.h  tabelas pre-calculadas do automato de Buchi da negacao (delta, stutter-accept, bad/good-prefix),
+                       copiadas de buchi_spot/buchi_spot.json (GERADO PELO SPOT por buchi_spot/gera_buchi_spot.py)
 
     python gerar_liveness_clp.py            # grava
     python gerar_liveness_clp.py --confere  # sai com erro se os .h gravados estiverem desatualizados
@@ -66,14 +67,26 @@ def gera_grafo() -> str:
     return "\n".join(o)
 
 
+def _hoa_comentado() -> str:
+    """Cabecalho AP e corpo do HOA do Spot, como comentario C (o HOA nao tem '*/')."""
+    linhas = [ln for ln in L.SPOT["hoa"].splitlines() if ln.startswith(("AP:", "Start:", "Acceptance:", "State:", "[")) and "*/" not in ln]
+    return "".join(f" *     {ln}\n" for ln in linhas)
+
+
 def gera_buchi() -> str:
     T = L.TAB
+    sp = L.SPOT
+    assert L.NUM_ESTADOS == 2, "o empacotamento abaixo supoe 2 estados (macroestado de 2 bits)"
     o = []
-    o.append("/* buchi_tabelas.h -- GERADO por gerar_liveness_clp.py a partir de liveness_clp.py. NAO EDITAR.\n"
+    o.append("/* buchi_tabelas.h -- GERADO por gerar_liveness_clp.py a partir de buchi_spot/buchi_spot.json. NAO EDITAR.\n"
              f" * Propriedade:  phi = {L.FORMULA}      negacao: {L.FORMULA_NEG}\n"
-             " * Automato de Buchi da negacao (2 estados; q1 aceitador; feito a mao e validado por forca bruta -- ver tests/test_liveness_clp.py):\n"
-             " *     q0 --true--> q0          q0 --(ini & !fim & !alm)--> q1          q1 --(!fim & !alm)--> q1\n"
-             " * Macroestado S = conjunto de estados do automato (bit0 = q0, bit1 = q1). Letra = ini | fim<<1 | alm<<2.\n"
+             f" * Automato de Buchi da negacao GERADO PELO SPOT ({sp['versoes']['ltl2tgba']}):  {sp['comando']}\n"
+             f" * sha256 do HOA = {sp['hoa_sha256']}; gerado em {sp['gerado_em_utc']}. Provas (decisao exata do Spot, ver\n"
+             " * buchi_spot/evidencias/): L(Spot) == L(!phi), == automato a mao da v31, L(Spot) x L(phi) vazio.\n"
+             f" * {sp['num_estados']} estados; inicial {sp['inicial']}; aceitadores {sp['aceitadores']}. HOA (no HOA a ordem das proposicoes e a do Spot):\n"
+             + _hoa_comentado() +
+             " * Macroestado S = conjunto de estados do automato (bit q = estado q). Letra = ini | fim<<1 | alm<<2.\n"
+             " * As 4 tabelas foram calculadas pelo Spot (universal = complemento vazio: exato, sem busca por forca bruta).\n"
              " *   BUCHI_DELTA[S][l]     proximo macroestado\n"
              " *   BUCHI_STUTTER[S][l]   S . l^omega e aceita?  (1 => phi violada se o estado atual se repetir: bottom-p)\n"
              " *   BUCHI_VAZIO[S]        linguagem vazia = BAD PREFIX de !phi  => phi satisfeita definitivamente (top)\n"

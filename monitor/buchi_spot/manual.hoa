@@ -1,0 +1,15 @@
+HOA: v1
+name: "manual (liveness_clp.py): F(ini & G(!fim & !alm))"
+States: 2
+Start: 0
+AP: 3 "ini" "fim" "alm"
+acc-name: Buchi
+Acceptance: 1 Inf(0)
+properties: trans-labels explicit-labels state-acc
+--BODY--
+State: 0 "q0"
+[t] 0
+[0&!1&!2] 1
+State: 1 "q1" {0}
+[!1&!2] 1
+--END--

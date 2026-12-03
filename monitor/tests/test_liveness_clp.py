@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Fase 6 -- liveness no modelo do CLP. Confere, SEM ESBMC:
-  1. o automato de Buchi (feito a mao) contra um AVALIADOR LTL INDEPENDENTE (semantica de G/F/-> em palavras ultimamente periodicas);
+  1. o automato de Buchi (gerado pelo Spot, buchi_spot/buchi_spot.json) contra um AVALIADOR LTL INDEPENDENTE (semantica de G/F/-> em palavras ultimamente periodicas);
   2. o monitor de 4 valores contra a definicao (⊥p sse phi e falsa quando o ultimo estado se repete); liveness pura nunca e definitiva;
   3. as tabelas empacotadas do cabecalho C contra os vetores legiveis; cabecalhos gerados em dia;
   4. o modelo do CLP: so anda pelas arestas de plc_model.py, exercita todas, timers batem com plc_model/receita 13;
@@ -70,7 +70,7 @@ def test_veredito_4_valores_contra_a_definicao():
 def test_vivacidade_pura_nao_tem_veredito_definitivo():
     assert L.TAB["vazio"] == [1, 0, 0, 0]          # so o macroestado vazio (inalcancavel a partir de {q0})
     assert L.TAB["universal"] == [0, 0, 0, 0]
-    assert all(L.TAB["contra_exemplos"][S] is not None for S in range(L.NUM_MACRO))   # contra-exemplo de universalidade em todos
+    assert all(L.universal(S)[1] is not None for S in range(L.NUM_MACRO))   # testemunha (contra-exemplo) da nao universalidade em todos
     # alcancaveis a partir de {q0}: {q0} e {q0,q1}; nenhum e definitivo
     S, vistos = L.S0, {L.S0}
     pilha = [L.S0]

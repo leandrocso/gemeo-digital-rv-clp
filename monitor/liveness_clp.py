@@ -9,13 +9,15 @@ segundos, so "um dia acontece".
 
 Este modulo tem 4 partes (todas independentes do nucleo monitor_core, que continua intocado):
   1. MODELO DO CLP: o grafo de 22 passos (plc_model.py), timers em "scans" e entradas nao deterministicas.
-  2. AUTOMATO DE BUCHI da NEGACAO (feito a mao -- Spot/ltl2ba nao estao instalados; validado por forca bruta, ver
-     tests/test_liveness_clp.py) e as TABELAS PRE-CALCULADAS (delta, stutter-accept, bad-prefix, good-prefix).
+  2. AUTOMATO DE BUCHI da NEGACAO e as TABELAS PRE-CALCULADAS (delta, stutter-accept, bad-prefix, good-prefix), GERADOS PELO
+     SPOT (buchi_spot/gera_buchi_spot.py -> buchi_spot/buchi_spot.json, com as provas de equivalencia e as versoes). Ate a v31
+     o automato era feito a mao e a universalidade saia de busca por forca bruta; o automato a mao ficou so como ORACULO
+     dos testes (TRANSICOES_MANUAL_V31, tests/test_buchi_spot.py).
   3. MONITOR sequencial (um monitor_passo() por troca de passo, sem threads) e o veredito de 4 valores.
   4. EXPLORACAO EXATA do espaco de estados (o modelo e finito): confere sem limite de k o que o ESBMC prova ate k.
 
 Cada funcao tem um espelho em C: c/modelo_clp.c (scan_clp), c/monitor_buchi.c (monitor_passo / monitor_veredito),
-c/clp_grafo.h e c/buchi_tabelas.h (GERADOS por gerar_liveness_clp.py a partir deste modulo -- nao editar a mao).
+c/clp_grafo.h e c/buchi_tabelas.h (GERADOS por gerar_liveness_clp.py a partir deste modulo e de buchi_spot/buchi_spot.json).
 """
 from __future__ import annotations
 
@@ -211,9 +213,18 @@ def entradas_f1(est):
 # ------------------------------------------------------------------------------------------------------------------ #
 FORMULA = "G( ini -> F( fim | alm ) )"
 FORMULA_NEG = "F( ini & G( !fim & !alm ) )"      # = !phi_L (reflexivo: F inclui o proprio instante)
-Q0, Q1 = 0, 1                                      # q0 = esperando; q1 = ciclo aberto (ACEITADOR)
-ACEITADORES = frozenset({Q1})
 NUM_LETRAS = 8                                     # letra = ini | fim<<1 | alm<<2
+
+# Automato e tabelas vem do Spot (arquivo gerado; sem o Spot instalado, este modulo so LE o resultado gravado).
+ARQ_SPOT = os.path.join(AQUI, "buchi_spot", "buchi_spot.json")
+with open(ARQ_SPOT, encoding="utf-8") as _f:
+    SPOT = json.load(_f)
+if not all(SPOT["provas"].values()):
+    raise RuntimeError(f"{ARQ_SPOT}: alguma prova de equivalencia nao passou -- rode buchi_spot/rodar_spot.sh")
+NUM_ESTADOS = SPOT["num_estados"]                  # 2 (q0 = esperando; q1 = ciclo aberto, ACEITADOR)
+Q0 = SPOT["inicial"]
+ACEITADORES = frozenset(SPOT["aceitadores"])
+SUCESSORES = tuple(tuple(tuple(d) for d in por_letra) for por_letra in SPOT["sucessores"])   # [q][letra] -> destinos
 
 
 def letra(ini: int, fim: int, alm: int) -> int:
@@ -224,22 +235,22 @@ def _bits(l: int):
     return l & 1, (l >> 1) & 1, (l >> 2) & 1
 
 
-# (origem, guarda sobre (ini, fim, alm), destino)  -- o que `ltl2tgba -B -f 'F(ini & G(!fim & !alm))'` produz (2 estados)
-TRANSICOES = (
-    (Q0, lambda i, f, a: True, Q0),
-    (Q0, lambda i, f, a: bool(i) and not f and not a, Q1),
-    (Q1, lambda i, f, a: not f and not a, Q1),
+# ORACULO (so para os testes): o automato feito a mao ate a v31 -- (origem, guarda sobre (ini, fim, alm), destino)
+TRANSICOES_MANUAL_V31 = (
+    (0, lambda i, f, a: True, 0),
+    (0, lambda i, f, a: bool(i) and not f and not a, 1),
+    (1, lambda i, f, a: not f and not a, 1),
 )
-NUM_MACRO = 4                                      # macroestado S = subconjunto de {q0,q1}: bit0 = q0, bit1 = q1
-S0 = 1                                             # {q0}
+NUM_MACRO = 1 << NUM_ESTADOS                       # macroestado S = subconjunto dos estados do Spot: bit q = estado q
+S0 = 1 << Q0                                       # {q0}
 
 
 def _estados(S: int):
-    return [q for q in (Q0, Q1) if S >> q & 1]
+    return [q for q in range(NUM_ESTADOS) if S >> q & 1]
 
 
 def delta_estado(q: int, l: int):
-    return [d for o, g, d in TRANSICOES if o == q and g(*_bits(l))]
+    return list(SUCESSORES[q][l])
 
 
 def delta(S: int, l: int) -> int:
@@ -314,9 +325,9 @@ def aceita_lasso(S: int, u, v) -> bool:
 
 
 def universal(S: int):
-    """A linguagem a partir de S e TUDO (good prefix de !phi => phi violada DEFINITIVAMENTE, bottom)?
-    Devolve (0, contra-exemplo (u, v)) se achou uma palavra nao aceita, ou (1, None) se nao achou ate |u|,|v| <= 2.
-    Um contra-exemplo e prova de que NAO e universal; a ausencia nao seria prova (nao ocorre aqui: ver tabela)."""
+    """CONFERENCIA (testes) da tabela `universal` do Spot, que e exata (complemento vazio). Procura uma palavra NAO aceita a partir de S.
+    Devolve (0, contra-exemplo (u, v)) se achou, ou (1, None) se nao achou ate |u|,|v| <= 2. Um contra-exemplo e TESTEMUNHA de que
+    S nao e universal; a ausencia nao seria prova -- por isso o valor usado pelo monitor e o do Spot."""
     letras = range(NUM_LETRAS)
     for nu in range(0, 3):
         for u in product(letras, repeat=nu):
@@ -327,7 +338,8 @@ def universal(S: int):
     return 1, None
 
 
-def tabelas():
+def tabelas_recalculadas():
+    """Recalcula em Python, a partir dos sucessores do Spot, as tabelas que o Spot gravou (conferencia em tests/test_buchi_spot.py)."""
     t = dict(delta=[[delta(S, l) for l in range(NUM_LETRAS)] for S in range(NUM_MACRO)],
              stutter=[[stutter_aceita(S, l) for l in range(NUM_LETRAS)] for S in range(NUM_MACRO)],
              vazio=[vazio(S) for S in range(NUM_MACRO)])
@@ -337,7 +349,7 @@ def tabelas():
     return t
 
 
-TAB = tabelas()
+TAB = {k: SPOT["tabelas"][k] for k in ("delta", "stutter", "vazio", "universal")}     # AS TABELAS DO MONITOR SAO AS DO SPOT
 
 # valores B4 (iguais a c/veredito_b4.h)
 B4_VIOL_DEF, B4_VIOL_PRES, B4_OK_PRES, B4_OK_DEF = 0, 1, 2, 3

@@ -1,8 +1,19 @@
-/* buchi_tabelas.h -- GERADO por gerar_liveness_clp.py a partir de liveness_clp.py. NAO EDITAR.
+/* buchi_tabelas.h -- GERADO por gerar_liveness_clp.py a partir de buchi_spot/buchi_spot.json. NAO EDITAR.
  * Propriedade:  phi = G( ini -> F( fim | alm ) )      negacao: F( ini & G( !fim & !alm ) )
- * Automato de Buchi da negacao (2 estados; q1 aceitador; feito a mao e validado por forca bruta -- ver tests/test_liveness_clp.py):
- *     q0 --true--> q0          q0 --(ini & !fim & !alm)--> q1          q1 --(!fim & !alm)--> q1
- * Macroestado S = conjunto de estados do automato (bit0 = q0, bit1 = q1). Letra = ini | fim<<1 | alm<<2.
+ * Automato de Buchi da negacao GERADO PELO SPOT (ltl2tgba (spot) 2.16.3):  ltl2tgba -B -H -f '!G(ini -> F(fim | alm))'
+ * sha256 do HOA = fc387814748e0629cc920166b78a77e50255345345a4d86dcc0a495fa8cd9bfa; gerado em 2026-12-03T00:11:29+00:00. Provas (decisao exata do Spot, ver
+ * buchi_spot/evidencias/): L(Spot) == L(!phi), == automato a mao da v31, L(Spot) x L(phi) vazio.
+ * 2 estados; inicial 0; aceitadores [1]. HOA (no HOA a ordem das proposicoes e a do Spot):
+ *     Start: 0
+ *     AP: 3 "ini" "alm" "fim"
+ *     Acceptance: 1 Inf(0)
+ *     State: 0
+ *     [t] 0
+ *     [0&!1&!2] 1
+ *     State: 1 {0}
+ *     [!1&!2] 1
+ * Macroestado S = conjunto de estados do automato (bit q = estado q). Letra = ini | fim<<1 | alm<<2.
+ * As 4 tabelas foram calculadas pelo Spot (universal = complemento vazio: exato, sem busca por forca bruta).
  *   BUCHI_DELTA[S][l]     proximo macroestado
  *   BUCHI_STUTTER[S][l]   S . l^omega e aceita?  (1 => phi violada se o estado atual se repetir: bottom-p)
  *   BUCHI_VAZIO[S]        linguagem vazia = BAD PREFIX de !phi  => phi satisfeita definitivamente (top)
