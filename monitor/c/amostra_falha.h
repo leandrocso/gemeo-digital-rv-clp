@@ -1,5 +1,5 @@
 /* Gerado por gerar_amostra.py -- NAO editar a mao.
- * 41 casos reais da receita 13 (MAB_P), banco dump_sintetico.sql. */
+ * 41 casos reais da receita 13 (Recipe A), banco dump_sintetico.sql. */
 
 #define FALHA_N 41
 

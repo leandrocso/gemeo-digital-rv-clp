@@ -1,4 +1,4 @@
-# Fase 2 — Núcleo em C + ESBMC (versão final, receita MAB_P)
+# Fase 2 — Núcleo em C + ESBMC (versão final, receita Recipe A)
 
 Ambiente: ESBMC **8.5.0** (64-bit, build Windows), solver **Z3 v4.13.3**, já instalado
 localmente (binário pré-compilado, sem necessidade de baixar). **Não há compilador C
@@ -13,7 +13,7 @@ Todos os resultados abaixo são de execuções reais (`rodar_verificacao.sh` /
 
 ## 1) Diferencial: C reproduz o Python contra dado real
 
-1.200 casos amostrados dos ~19.000 ciclos reais da receita 13 "MAB_P" (ver `gerar_amostra.py`),
+1.200 casos amostrados dos ~19.000 ciclos reais da receita 13 "Recipe A" (ver `gerar_amostra.py`),
 cobrindo as **quatro** funções do núcleo de fato avaliadas contra dado real em
 `validar_dados_reais.py`, **mais 300 traces de passos** para a φ6 online (item abaixo):
 

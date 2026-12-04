@@ -16,13 +16,13 @@ Na Fase 2, monitor_core.py vira C e roda no ESBMC; ESTE arquivo continua Python.
 --------------------------------------------------------------------------------
 GENERALIZACAO: janelas de valor por fase ATIVA
 --------------------------------------------------------------------------------
-A receita MAB_P define MIN/MAX para P20, P50, P80 e P90. Em vez de uma lista
+A receita Recipe A define MIN/MAX para P20, P50, P80 e P90. Em vez de uma lista
 de "phiN" hardcoded por fase, `cfg.janelas` (ver config.py) e um dict de
 tamanho VARIAVEL {fase: (min,max)} com uma entrada por fase ativa que tiver
 janela formal na receita. `run_monitor` mantem phi1=P80 e phi3=P50 com esses nomes
 (sao as duas fases ja motivadas na Secao III/IV do artigo), e emite um
 resultado generico `janela_<FASE>` para qualquer OUTRA fase de `cfg.janelas`
-(ex. `janela_P20`, `janela_P90` na MAB_P) -- mesma funcao do nucleo
+(ex. `janela_P20`, `janela_P90` na Recipe A) -- mesma funcao do nucleo
 (check_janela_na_fase), so ID do resultado dinamico.
 
 P30 e P60 tem so TARGET (sem MIN/MAX) na receita, mas o codigo do CLP mostra
@@ -185,7 +185,7 @@ def run_monitor(trace, cfg) -> list[PropertyResult]:
 
     # ------------------- janelas genericas (outras fases ativas com MIN/MAX) ----- #
     # GENERALIZACAO: qualquer fase de cfg.janelas alem de P80/P50 (ex. P20, P90
-    # na MAB_P) recebe a MESMA checagem, com ID dinamico "janela_<FASE>". Ver
+    # na Recipe A) recebe a MESMA checagem, com ID dinamico "janela_<FASE>". Ver
     # docstring do modulo.
     for fase_code in sorted(cfg.janelas):
         if fase_code in ("P80", "P50"):

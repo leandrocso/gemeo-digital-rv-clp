@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-analise_dumps.py -- analise estatistica e comparativa dos dumps do banco dump_sintetico.sql (receita 13 "MAB_P"),
+analise_dumps.py -- analise estatistica e comparativa dos dumps do banco dump_sintetico.sql (receita 13 "Recipe A"),
 usando o MESMO nucleo e os MESMOS leitores do monitor (nao reimplementa nenhuma regra).
 
 Produz os numeros do artigo que NAO saem direto de validar_dados_reais.py / validar_modelo_clp.py:

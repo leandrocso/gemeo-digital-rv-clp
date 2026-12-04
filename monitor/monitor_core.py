@@ -18,7 +18,7 @@ monitor_core.py -- NUCLEO de verificacao das propriedades formais (phi1..phi6).
 +============================================================================+
 
 --------------------------------------------------------------------------------
-ARQUITETURA (receita 13 "MAB_P" -- historico completo no README)
+ARQUITETURA (receita 13 "Recipe A" -- historico completo no README)
 --------------------------------------------------------------------------------
 NENHUM limiar numerico fica hardcoded aqui: os limiares MIN/MAX sao
 parametros de RECEITA e DIFEREM por circuito (frontal x traseira, a mesma
@@ -131,7 +131,7 @@ def check_janela_na_fase(n, states, valor, idx_fase, minimo, maximo):
     Usada, em monitor.py, para phi1 (P80 - Carga), phi3 (P50 - Primeiro
     Vacuo) e para qualquer outra fase ativa com MIN/MAX definidos na receita
     (resultado `janela_<FASE>`, ex. janela_P20, janela_P90 na receita
-    MAB_P) -- ver monitor.py e README, secao de generalizacao.
+    Recipe A) -- ver monitor.py e README, secao de generalizacao.
 
     Por que UMA funcao serve para todas essas, mesmo phi2 tendo sido
     formalizada originalmente como "F(estado=X) -> ..." (vivacidade) e as
@@ -144,7 +144,7 @@ def check_janela_na_fase(n, states, valor, idx_fase, minimo, maximo):
 
     FRONTEIRAS -- ASSIMETRICAS, CONFIRMADO EMPIRICAMENTE (nao por simetria
     matematica "bonita"): validamos contra os ciclos reais da receita 13
-    ("MAB_P", dump_sintetico.sql) cruzando cada falha catalogada em
+    ("Recipe A", dump_sintetico.sql) cruzando cada falha catalogada em
     tab_falhas_processo com o valor (PV) efetivamente medido:
       - MAX: dentre 518 falhas reais de "VALOR MAXIMO ATINGIDO" avaliaveis,
         16 (3,1%) tem PV == MAX EXATAMENTE, e ZERO tem PV < MAX -- ou seja,
@@ -388,12 +388,12 @@ def check_phi5_duracao_ciclo(n, states, t_in, t_out, idx_fase_inicio, idx_fase_f
 def check_phi6_sequencia_ativa(n, states, active_sequence, num_active):
     """Verifica se o trace percorre EXATAMENTE a sequencia ativa da receita
     em vigor (derivada do campo ATIVO de cada fase, por revisao -- ver
-    automaton.build_active_sequence; na MAB_P sao 10 fases, nao as 13
+    automaton.build_active_sequence; na Recipe A sao 10 fases, nao as 13
     conhecidas).
 
     Cobre dois tipos de divergencia modelo <-> planta:
       - o ciclo trava / pula fase / troca a ordem;
-      - uma fase DESATIVADA nesta receita (na MAB_P: P70, P85, P106) aparece
+      - uma fase DESATIVADA nesta receita (na Recipe A: P70, P85, P106) aparece
         no trace -- por ex. uma reversao indevida de receita ou erro de
         rotulagem de fase no PLC. Como essas fases nao fazem parte de
         active_sequence, qualquer uma delas aparecendo ja produz uma

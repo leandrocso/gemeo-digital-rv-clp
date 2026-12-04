@@ -1,5 +1,5 @@
 """
-config.py -- Carrega os parametros da receita corrente ("MAB_P", receita 13),
+config.py -- Carrega os parametros da receita corrente ("Recipe A", receita 13),
 por CIRCUITO, para o monitor SINTETICO (scenarios.py / main.py).
 
 Ate a versao anterior, so os TEMPOS (phi4/phi5) eram configuraveis; os
@@ -11,7 +11,7 @@ fica em config_receitaXX.json, com uma secao "frontal" e uma "traseira".
 
 GENERALIZACAO: CircuitConfig guarda `active_sequence` (a sequencia ativa DESTA
 receita, lida do JSON) e `janelas` (um dict {fase: (min,max)} de tamanho
-VARIAVEL, com uma entrada por fase que tiver janela formal -- na MAB_P:
+VARIAVEL, com uma entrada por fase que tiver janela formal -- na Recipe A:
 P20, P50, P80, P90) -- monitor.py itera sobre `janelas` em vez de assumir
 um numero fixo de fases. `perdas` guarda a PERDA MAXIMA de P30/P60 (TARGET da
 receita, conforme o codigo do CLP -- ver monitor_core.check_perda_maxima).

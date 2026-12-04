@@ -1,5 +1,5 @@
 """
-scenarios.py -- Gerador de traces sinteticos para a receita 13 "MAB_P".
+scenarios.py -- Gerador de traces sinteticos para a receita 13 "Recipe A".
 
 Gera, para CADA circuito ("frontal" e "traseira", que tem limiares diferentes):
   - 1 trace NOMINAL;
@@ -22,11 +22,11 @@ Total: 2 circuitos x 11 cenarios = 22 traces.
 Mais um cenario BONUS, independente de circuito, que testa especificamente a
 regra "fase desativada aparecendo e uma divergencia estrutural" (ver
 config_receita13.json / monitor.py phi6) -- usa P70, que e a fase desativada
-nesta receita (P60 NAO serve para esse papel: na MAB_P ele esta ATIVO).
+nesta receita (P60 NAO serve para esse papel: na Recipe A ele esta ATIVO).
 
 Todos os traces seguem SO a sequencia ativa da receita 13:
     STANDBY -> TRANSIT -> P20 -> P30 -> P50 -> P60 -> P80 -> P90 -> P100 -> PROCESS_END
-(P60 faz parte da sequencia ativa da MAB_P.)
+(P60 faz parte da sequencia ativa da Recipe A.)
 
 Esta e a parte "pythonica" do projeto e NAO sera convertida para C.
 """
@@ -36,11 +36,11 @@ from __future__ import annotations
 from automaton import Phase
 from trace_format import PhaseRecord, Trace
 
-# Sequencia ativa da receita 13 "MAB_P" (mesma para frontal e traseira). Em
+# Sequencia ativa da receita 13 "Recipe A" (mesma para frontal e traseira). Em
 # codigo de producao real isto viria de config.load_circuit_config(...).active_sequence;
 # aqui e literal por simplicidade -- os cenarios sao independentes do JSON de
 # proposito (mesmo padrao das versoes anteriores).
-ACTIVE_SEQUENCE_MAB_P = [
+ACTIVE_SEQUENCE_RECIPE_A = [
     Phase.STANDBY, Phase.TRANSIT, Phase.P20, Phase.P30, Phase.P50,
     Phase.P60, Phase.P80, Phase.P90, Phase.P100, Phase.PROCESS_END,
 ]
@@ -117,7 +117,7 @@ def _build_records(circuito, dur_overrides=None, valor_overrides=None, stall_pha
     valores_nominais = _VALOR_NOMINAL_MBAR[circuito]
     records = []
     t = 0.0
-    for phase in ACTIVE_SEQUENCE_MAB_P:
+    for phase in ACTIVE_SEQUENCE_RECIPE_A:
         name = phase.name
         dur = dur_overrides.get(name, _DURACAO_NOMINAL_S[name])
         valor = valor_overrides.get(name, valores_nominais.get(name, 0.0))
@@ -185,7 +185,7 @@ def cenario_viola_phi3(circuito: str) -> Trace:
 def cenario_viola_janela_p20(circuito: str) -> Trace:
     """P20 (Pressurizacao) acima do MAX da janela deste circuito.
 
-    P20 tem MIN/MAX na receita MAB_P e e coberta pela checagem generica de
+    P20 tem MIN/MAX na receita Recipe A e e coberta pela checagem generica de
     janela (`janela_P20`, ver monitor.py) -- nao tem phi formal dedicada.
     """
     maximo = _MAX_P20_MBAR[circuito]
@@ -300,7 +300,7 @@ CIRCUITOS = ["frontal", "traseira"]
 # ========================================================================= #
 def cenario_fase_desativada_aparece() -> Trace:
     """Injeta P70 (Segundo Vacuo) logo apos P50, mesmo P70 estando
-    DESATIVADA nesta receita (P60 NAO serve para este papel: na MAB_P ele esta
+    DESATIVADA nesta receita (P60 NAO serve para este papel: na Recipe A ele esta
     ATIVO). Simula, por exemplo, uma
     reversao indevida de receita ou um erro de rotulagem de fase no PLC.
 

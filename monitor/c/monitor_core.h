@@ -13,7 +13,7 @@
  * Ver monitor_core.py para o contexto completo (vocabulario de logica
  * temporal, contrato de retorno, mudancas de arquitetura entre versoes). Este
  * arquivo replica o comportamento EXATO da versao Python validada (receita
- * 13 "MAB_P", fronteira de MAX aberta -- ver check_janela_na_fase).
+ * 13 "Recipe A", fronteira de MAX aberta -- ver check_janela_na_fase).
  */
 
 #ifndef MONITOR_CORE_H
@@ -63,7 +63,7 @@ typedef struct {
 
 /* phi1, phi3, janela_<FASE> -- G(estado = idx_fase -> minimo <= valor < maximo).
  * Fronteira do MAX e ABERTA (valor >= maximo viola) -- confirmado empiricamente
- * contra a receita 13 "MAB_P" (ver monitor_core.py e README). Fronteira do MIN
+ * contra a receita 13 "Recipe A" (ver monitor_core.py e README). Fronteira do MIN
  * continua FECHADA (valor < minimo viola), por falta de evidencia do contrario. */
 CheckResult check_janela_na_fase(int n, const int *states, const double *valor,
                                   int idx_fase, double minimo, double maximo);

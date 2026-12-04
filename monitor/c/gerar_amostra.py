@@ -1,5 +1,5 @@
 """
-gerar_amostra.py -- Exporta uma AMOSTRA dos ciclos reais da receita 13 (MAB_P)
+gerar_amostra.py -- Exporta uma AMOSTRA dos ciclos reais da receita 13 (Recipe A)
 para arquivos .h em C, com ENTRADA + SAIDA ESPERADA (calculada pela versao
 Python ja validada), para o teste diferencial da Fase 2 (ver diferencial.c).
 
@@ -258,7 +258,7 @@ def escreve_header(path, nome_array, campos, casos, tipos):
     """Escreve um vetor de structs C `{campos...}` -- um literal por caso."""
     with open(path, "w", encoding="utf-8") as f:
         f.write(f"/* Gerado por gerar_amostra.py -- NAO editar a mao.\n")
-        f.write(f" * {len(casos)} casos reais da receita 13 (MAB_P), banco dump_sintetico.sql. */\n\n")
+        f.write(f" * {len(casos)} casos reais da receita 13 (Recipe A), banco dump_sintetico.sql. */\n\n")
         f.write(f"#define {nome_array.upper()}_N {len(casos)}\n\n")
         f.write(f"typedef struct {{\n")
         for campo, tipo in zip(campos, tipos):

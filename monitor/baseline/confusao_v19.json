@@ -67,7 +67,7 @@
     "total_falhas": 0
   },
   "codigo_sha256": {
-    "monitor_core.py": "be176b9a5f9da4a1ce68a9d192118a17cb2f331e805dd6004c4e15835e847dfa",
+    "monitor_core.py": "4fa54681e1d9cb9882f7fc3675957635dc9ef5d51407f36952e07d887c8f2458",
     "monitor.py": "5276bc9acac7767f5c1ddeb510549a839f7e6b0c342023bec417763409773c01",
     "online_monitor.py": "75576d4be9926939ff5613a9302d5f388b115ab8f4efff4cdbac5d46e2eeac05",
     "automaton.py": "0142c62afcb8b2aade42380da849479125ee09d375e4b7ccfa2c0aaa89617be5",
@@ -75,8 +75,8 @@
     "config.py": "2e10e1e3ab579d85036fd270c2533117e7380f3d9429825445c76dd4f666de22",
     "config_receita13.json": "7ab74f9cf00aa3f9108b20a3882e5bd37c8d13feaf2561e9b1c355b4fbe464dc",
     "validar_dados_reais.py": "6cd7ff6a75946cab335b778dbec07f3737b8d0d130bfe3a52396bb5ac1d948ec",
-    "c/monitor_core.c": "651510bfa8c128c70f5ec48a2df438fc606d099db865a67f0b5e334c3144c35d",
-    "c/monitor_core.h": "ede31b288dd2f0fb0a797929eb56fb35e8a6290828ada5baaf4979fc19aee6fb",
+    "c/monitor_core.c": "68414449858959c11a40b2143a4b43ebb2c666e716f96bb89ad5766903cc34f3",
+    "c/monitor_core.h": "7f23226c28918f0c0c41bf6c6222dc08e3354cd1e18d1e16641302c3bb75c6a0",
     "c/diferencial.c": "ebf440a804bddbb053c52bf45e518416b282c2d0106affa71614d6e430b39ee7",
     "veredito.py": "90275c222178ca66ce6c3acae0689cd902ca3957c81a201daf6452d8c614ed67",
     "c/veredito_b4.c": "adde2f61835e19a9b39aa59e7460f215e5fe145b5781bf1cb1e362b5bc351bb3",

@@ -65,7 +65,7 @@ PASSOS_NUNCA_ATIVADOS = frozenset({105, 106, 132})
 # Passos que o PC pode NAO observar:
 #  - 42 e 72 ("aguardando liberacao"): passam na hora quando a liberacao ja
 #    existe (circuito unico); so ficam visiveis se houver espera real.
-#  - passos DESATIVADOS na receita (ex. P70 e P85 na MAB_P): o CLP os "ativa" e
+#  - passos DESATIVADOS na receita (ex. P70 e P85 na Recipe A): o CLP os "ativa" e
 #    desativa no mesmo scan, e a publicacao leva 1 s -- nunca chegam ao PC.
 PASSOS_SALTAVEIS_SEMPRE = frozenset({42, 72})
 

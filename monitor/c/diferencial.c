@@ -1,6 +1,6 @@
 /*
  * diferencial.c -- TESTE DIFERENCIAL: roda o nucleo em C (monitor_core.c)
- * contra uma amostra de casos REAIS da receita 13 "MAB_P" (~19.000 ciclos,
+ * contra uma amostra de casos REAIS da receita 13 "Recipe A" (~19.000 ciclos,
  * ver gerar_amostra.py) e confere, para CADA caso, se o resultado bate com o
  * ja calculado pela versao Python VALIDADA (monitor_core.py + a logica de
  * validar_dados_reais.py).

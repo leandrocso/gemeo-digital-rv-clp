@@ -107,7 +107,7 @@ def main():
         cfg = load_circuit_config(circuito)
         print()
         print("#" * 96)
-        print(f"CIRCUITO: {circuito.upper()}  (receita 13 'MAB_P', banco dump_sintetico.sql)")
+        print(f"CIRCUITO: {circuito.upper()}  (receita 13 'Recipe A', banco dump_sintetico.sql)")
         janelas_txt = "   ".join(f"{fase}: {cfg.janelas[fase]} mbar" for fase in sorted(cfg.janelas))
         print(f"  janelas: {janelas_txt}")
         print(f"  sequencia ativa: {' -> '.join(p.name for p in cfg.active_sequence)}")

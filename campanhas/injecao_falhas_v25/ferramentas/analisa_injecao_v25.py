@@ -24,7 +24,7 @@ Opcoes (o padrao reproduz a v23):
                      passo que dura menos que isso).
   --props phi4,phi6,phi5   propriedades mantidas (phi4 = phi8 do artigo, phi6 = phi10, phi5 = phi9). 'phi4' sozinho = baseline
                      watchdog (so o temporizador por passo).
-  --modos rodada[,publicada,mabp]   configuracoes de parametros (padrao: so 'rodada', a principal do artigo)
+  --modos rodada[,publicada,recipe_a]   configuracoes de parametros (padrao: so 'rodada', a principal do artigo)
   --ids A01,B03      so esses mutantes (teste rapido); padrao: todos com .ok
 """
 import argparse
@@ -131,7 +131,7 @@ def main():
             if not os.path.isfile(arq):
                 sys.exit(f"falta {arq}")
             dados[i, s] = ai.le(arq)
-    tab = {"rodada": ("rodada", False), "publicada": ("rodada", True), "mabp": ("mabp", False)}
+    tab = {"rodada": ("rodada", False), "publicada": ("rodada", True), "recipe_a": ("recipe_a", False)}
     modos = [m for m in a.modos.split(",")]
     mon = {}
     for i in ids:

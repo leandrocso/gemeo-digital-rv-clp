@@ -48,13 +48,13 @@ def razao(r):
 n = len(res)
 eq = [r for r in res if r["equivalente"] == "1"]
 neq = [r for r in res if r["equivalente"] != "1"]
-det = {m: [r for r in neq if r[f"det_{m}"] == "1"] for m in ("rodada", "publicada", "mabp")}
+det = {m: [r for r in neq if r[f"det_{m}"] == "1"] for m in ("rodada", "publicada", "recipe_a")}
 nd = [r for r in neq if r["det_rodada"] != "1"]
 esp = [r for r in det["rodada"] if r["especifica"] == "1"]
 cond = Counter(r["cond"] for r in det["rodada"])
 cond_esp = Counter(r["cond"] for r in esp)
 fa_cfg = Counter(x["config"] for x in fa)
-fa_tipo = {m: Counter(f"{x['prop']} em P{x['passo']}" if x["passo"] else x["prop"] for x in fa if x["config"] == m) for m in ("rodada", "publicada", "mabp")}
+fa_tipo = {m: Counter(f"{x['prop']} em P{x['passo']}" if x["passo"] else x["prop"] for x in fa if x["config"] == m) for m in ("rodada", "publicada", "recipe_a")}
 op = Counter(r["operador"][0] for r in res)
 op_eq = Counter(r["operador"][0] for r in eq)
 op_det = Counter(r["operador"][0] for r in det["rodada"])
@@ -74,12 +74,12 @@ L = ["# Injeção de falhas na tradução do programa do CLP — v23\n",
      f"  - **Específicos** (o par condição/passo da detecção nunca aparece como alarme no original): **{len(esp)}** — " + ", ".join(f"{k} {v}" for k, v in sorted(cond_esp.items())) + "; "
      f"os outros {len(det['rodada']) - len(esp)} foram acusados por um padrão que o original também produz como falso alarme (em outro ciclo), ver abaixo.",
      f"  - Atraso até a detecção (da primeira troca de passo divergente ao ⊥): mediana {sorted(atrasos)[len(atrasos) // 2]:.1f} s, mín. {min(atrasos):.1f} s, máx. {max(atrasos):.1f} s." if atrasos else "",
-     f"- Sensibilidade: vendo só os passos publicados ao PC (≥ 1 s): **{len(det['publicada'])}** detectados; com a receita 13 (MAB_P) pura: **{len(det['mabp'])}**.",
+     f"- Sensibilidade: vendo só os passos publicados ao PC (≥ 1 s): **{len(det['publicada'])}** detectados; com a receita 13 (Recipe A) pura: **{len(det['recipe_a'])}**.",
      f"- Não detectados e não equivalentes: **{len(nd)}** ({', '.join(r['id'] for r in nd) or '—'}); razões na tabela.",
      f"- Falsos alarmes no ORIGINAL (6 scripts, {orig['trocas_orig']} trocas de passo, {orig['ciclos_orig']['rodada']} ciclos): **{fa_cfg['rodada']}** alarmes em "
      f"{orig['ciclos_orig_alarme']['rodada']} ciclos na configuração principal — " + "; ".join(f"{k}: {v}" for k, v in fa_tipo["rodada"].most_common()) + ". "
      f"Publicada: {fa_cfg['publicada']} ({'; '.join(f'{k}: {v}' for k, v in fa_tipo['publicada'].most_common())}). "
-     f"MAB_P pura: {fa_cfg['mabp']} ({'; '.join(f'{k}: {v}' for k, v in fa_tipo['mabp'].most_common())}).",
+     f"Recipe A pura: {fa_cfg['recipe_a']} ({'; '.join(f'{k}: {v}' for k, v in fa_tipo['recipe_a'].most_common())}).",
      "- Linha de base de limiares fixos (só faixa de valor e perda, sem tempo nem sequência): **não teria como detectar nenhum mutante com os dados que a execução "
      "produz**. As linhas CF não trazem nenhum valor medido; só trazem passo, código de falha, MAQUINA_OK e o rótulo do estímulo `SENS passo:0|1|2` "
      "(valor dentro, abaixo ou acima da faixa), que é entrada escolhida pelo driver, não saída do programa. Mesmo com os valores, um limiar fixo sobre o valor "
@@ -90,13 +90,13 @@ L = ["# Injeção de falhas na tradução do programa do CLP — v23\n",
 for k, nome in (("A", "A relacional / faixa"), ("B", "B preset de temporizador"), ("C", "C destino trocado"), ("D", "D supressão de falha"), ("E", "E condição removida")):
     L.append(f"| {nome} | {op[k]} | {op_eq[k]} | {op_det[k]} | {op_esp[k]} |")
 L += ["", "## Por mutante\n",
-      "| Id | Operador | Rede | Descrição | Equiv. | Detectado | Condição (passo) | Atraso s | Específico | Publicada | MAB_P | Razão (não detectado) | Linha de base |",
+      "| Id | Operador | Rede | Descrição | Equiv. | Detectado | Condição (passo) | Atraso s | Específico | Publicada | Recipe A | Razão (não detectado) | Linha de base |",
       "|---|---|---|---|---|---|---|---:|---|---|---|---|---|"]
 for r in res:
     L.append(f"| {r['id']} | {r['operador'][0]} | {r['rede']} | {r['descricao']} | {'sim' if r['equivalente'] == '1' else 'não'} | "
              f"{'—' if r['equivalente'] == '1' else ('sim' if r['det_rodada'] == '1' else 'não')} | {r['cond']}{' (P' + r['passo_det'] + ')' if r['passo_det'] else ''} | "
              f"{r['atraso_s']} | {'sim' if r['especifica'] == '1' else ('não' if r['det_rodada'] == '1' else '')} | {r['cond_publicada'] or ('—' if r['equivalente'] == '1' else 'não')} | "
-             f"{r['cond_mabp'] or ('—' if r['equivalente'] == '1' else 'não')} | {razao(r)} | não (CF sem valores) |")
+             f"{r['cond_recipe_a'] or ('—' if r['equivalente'] == '1' else 'não')} | {razao(r)} | não (CF sem valores) |")
 L += ["", "## Falsos alarmes no original (configuração principal)\n", "| Script | Ciclo | Condição | Passo | t (s) | Detalhe |", "|---|---:|---|---|---:|---|"]
 for x in fa:
     if x["config"] == "rodada":
@@ -120,9 +120,9 @@ L += ["", "Leitura: φ8 em P40 = aborto (falha ≠ 0) esperando a pressão cair 
       "- **Monitor**: `ferramentas/analisa_injecao.py` importa `online_monitor.MonitorOnline` do projeto sem alteração (o código congelado não foi tocado; nem `__pycache__` "
       "foi gravado). As condições são as funções verificadas do núcleo: φ8 = `guarda.check_phi8_guardado` → `monitor_core.check_phi4_duracao_fases`; φ10 = "
       "`monitor_core.check_transicoes_validas`; φ9 = `guarda.check_phi9_guardado`. Eventos: passo inicial e uma mudança de passo por linha `CF,TR` (mais `CF,FL`); tick de 0,5 s até o fim da rodada.",
-      "- **Parâmetros**: estrutura da receita MAB_P (`config_receita13.json`, frontal), com ATIVO e TEMPO de cada passo tirados da receita efetiva da rodada "
+      "- **Parâmetros**: estrutura da receita Recipe A (`config_receita13.json`, frontal), com ATIVO e TEMPO de cada passo tirados da receita efetiva da rodada "
       "(linhas `CF,REC` do original, iguais para todos os mutantes), como no teste de conformidade; P20 = 10 s (TON fixo do programa). Margem φ8 = 1,2 × tempo + 1 s; "
-      "φ9 = limite analítico `plc_model.t_ciclo_max_analitico`. Sensibilidade: `publicada` (só passos ≥ 1 s, o que o PC veria) e `mabp` (receita 13 sem ajuste).",
+      "φ9 = limite analítico `plc_model.t_ciclo_max_analitico`. Sensibilidade: `publicada` (só passos ≥ 1 s, o que o PC veria) e `recipe_a` (receita 13 sem ajuste).",
       "- **Equivalente**: sequência `(t, de, para)` das linhas `CF,TR` idêntica à do original nos 6 scripts.",
       "- **Detectado**: em algum ciclo k o mutante tem uma violação (condição, passo) que o ciclo k do original, com o mesmo script, não tem. **Atraso**: do instante "
       "em que a primeira troca de passo diverge (a primeira das duas trocas que deixam de coincidir) até o ⊥. **Específico**: o par (condição, passo) nunca "
@@ -149,4 +149,4 @@ L += ["", "Leitura: φ8 em P40 = aborto (falha ≠ 0) esperando a pressão cair 
 with open(os.path.join(R, "resumo.md"), "w", encoding="utf-8", newline="\n") as f:
     f.write("\n".join(x for x in L if x is not None) + "\n")
 print(f"mutantes {n}; equivalentes {len(eq)}; detectados {len(det['rodada'])} (especificos {len(esp)}) {dict(cond)}; nao detectados nao equiv {len(nd)}; "
-      f"falsos alarmes orig {fa_cfg['rodada']}; publicada {len(det['publicada'])}; mabp {len(det['mabp'])}")
+      f"falsos alarmes orig {fa_cfg['rodada']}; publicada {len(det['publicada'])}; recipe_a {len(det['recipe_a'])}")

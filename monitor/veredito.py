@@ -181,7 +181,7 @@ def classe_b4(prop: str, contexto: str | None = None) -> str:
     es = P.por_nome_codigo(prop, contexto)
     if es:
         return es[0]["classe"]
-    if prop.startswith(("janela_", "perda_")):       # janelas/perdas genericas de fases que a MAB_P nao ativa (ex. janela_P70)
+    if prop.startswith(("janela_", "perda_")):       # janelas/perdas genericas de fases que a Recipe A nao ativa (ex. janela_P70)
         return "guarded_safety"
     raise KeyError(prop)
 

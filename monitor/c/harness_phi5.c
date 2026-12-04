@@ -1,7 +1,7 @@
 /*
  * harness_phi5.c -- prova SIMBOLICA de check_phi5_duracao_ciclo.
  *
- * Faixas informadas pelo dado REAL da receita 13 (MAB_P): T_ciclo_max
+ * Faixas informadas pelo dado REAL da receita 13 (Recipe A): T_ciclo_max
  * calibrado empiricamente ficou em ~285-288s para os dois circuitos;
  * TEMPOTESTE observado variou de valores negativos (anomalia confirmada no
  * banco, ver README) ate um outlier de 3031s. Usamos faixas mais generosas

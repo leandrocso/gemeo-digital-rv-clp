@@ -1,4 +1,4 @@
-# Monitor de Runtime Verification — Máquina de enchimento de fluido de freio (fabricante, receita "MAB_P")
+# Monitor de Runtime Verification — Máquina de enchimento de fluido de freio (fabricante, receita "Recipe A")
 
 Projeto/seminário da disciplina **disciplina de pos-graduacao (omitida no suplemento anonimo)** (instituicao omitida)),
 construído sobre a referência **#66** da lista de sugestões:
@@ -13,10 +13,10 @@ construído sobre a referência **#66** da lista de sugestões:
 | Versão | O que mudou |
 |---|---|
 | v1 | Arquitetura inicial com fases fictícias, só para validar o monitor. |
-| v2 | Dados **reais da nossa máquina** — receita **13 "MAB_P"** (18.996 ciclos frontal+traseira, 326 revisões de parâmetro): telemetria de canal único em mbar, φ2 **redesenhada** (nivelamento sem PV gravado), limiares **dinâmicos por revisão**, sequência ativa e janelas **derivadas do campo `ATIVO`** (não hardcoded), φ5 **calibrada empiricamente**, `ANOMALIA_ROTULAGEM` isolada como categoria própria. |
+| v2 | Dados **reais da nossa máquina** — receita **13 "Recipe A"** (18.996 ciclos frontal+traseira, 326 revisões de parâmetro): telemetria de canal único em mbar, φ2 **redesenhada** (nivelamento sem PV gravado), limiares **dinâmicos por revisão**, sequência ativa e janelas **derivadas do campo `ATIVO`** (não hardcoded), φ5 **calibrada empiricamente**, `ANOMALIA_ROTULAGEM` isolada como categoria própria. |
 | v3 | **Correção de fronteira em `check_janela_na_fase`**: confirmado em escala (518 falhas reais de "MÁXIMO ATINGIDO") que o limite superior é **aberto** (`valor < MAX`, não `≤`) — recuperou 6 dos 8 falsos negativos "dentro do escopo". Investigada (e **rejeitada**, por regressão) uma aproximação de φ6 via `VALORES` para os 2 casos restantes. |
 | v4 | **Fase 2**: núcleo (`monitor_core`) portado para C e verificado com **ESBMC 8.5.0** — diferencial contra 897 casos reais (0 divergências) + prova simbólica das 6 propriedades (0 falhas). Ver [`c/RELATORIO_FASE2.md`](c/RELATORIO_FASE2.md). |
-| v5 | **Foco exclusivo na MAB_P**: removidas todas as referências à receita anterior (descontinuada) do código, da configuração e da documentação. Harnesses do ESBMC reforçados com asserts de **completude** (a função não pode esconder uma violação, além de não errar quando acusa). |
+| v5 | **Foco exclusivo na Recipe A**: removidas todas as referências à receita anterior (descontinuada) do código, da configuração e da documentação. Harnesses do ESBMC reforçados com asserts de **completude** (a função não pode esconder uma violação, além de não errar quando acusa). |
 | v6 | **Código do CLP do fabricante lido** (PDF de 726 págs do projeto TIA `PROJ_CLP`). Três correções: **(1)** P30 e P60 **têm janela** — o `TARGET` é a *perda máxima* tolerada e o PV gravado é a perda (`perda_P30`/`perda_P60`, `PV > TARGET` viola); **(2)** os códigos "PROCESSO INTERROMPIDO" (final 2, inclusive o 102 da φ2) são o **operador apertando `BPC1`** — categoria própria `INTERROMPIDO_OPERADOR`, fora de TP/FN; **(3)** fronteiras e semântica do PV documentadas com base no código (`FUNC_IN_RANGE` fechado). FN 47 → 1, FP inalterado. |
 | v7 | **φ4 e φ6 online**, sem comunicação com o CLP: modelo do CLP (`plc_model.py`: 22 passos, grafo de transições, timers), monitor incremental (`online_monitor.py`) que reaproveita o núcleo verificado, simulador do fluxo de passos e **validação do modelo contra os 18.996 ciclos reais** (duração prevista × `TEMPOTESTE`). Nova φ6 como **relação de transição** (`check_transicoes_validas`, em C e provada no ESBMC); φ4 generalizada a `num_estados`. Correção: o CLP **não tem OPC UA** (firmware V4.2). |
 | **v8 (esta)** | **NaN e infinito = violação** em todas as funções que leem valores ou timestamps (janela, perda, φ4, φ5), no C e no Python, com prova própria no ESBMC (`harness_naofinito.c`) e `--nan-check` em toda a suíte. Corrigidas incoerências do README (título, "OPC UA", contagem de cenários) e resolvido o ponto em aberto do `T_max` de STANDBY/TRANSIT. |
@@ -56,7 +56,7 @@ em vários pontos, os números do dump de 11/09/2026 (18.996 ciclos). Os número
 (`python analise_por_receita.py --sql dump_sintetico.sql --receitas 13 39`; saída em `analise_por_receita_resultado.txt`). Só mudam os dados que o
 monitor já lê: limiares e fases ativas de cada revisão e o limite de φ9, recalibrado com os ciclos sem falha da receita. A receita 13 sai igual à do artigo.
 
-| | MAB_P (13) | receita B (39) |
+| | Recipe A (13) | receita B (39) |
 |---|---|---|
 | ciclos (circuitos 1 e 2) / revisões | 19.703 / 332 | **32.036 / 174** (15/03/2024 a 04/11/2026) |
 | TP / FN / FP / TN | 864 / 1 / 96 / 18.338 | **1.328 / 3 / 170 / 30.050** |
@@ -87,7 +87,7 @@ O entregável pedido é: **construir um gêmeo digital simples de uma planta con
 
 ## Fases ativas e janelas são POR RECEITA (derivadas do `ATIVO`, não hardcoded)
 
-A receita **13 "MAB_P"** ativa um subconjunto próprio das fases do autômato — por exemplo, mantém
+A receita **13 "Recipe A"** ativa um subconjunto próprio das fases do autômato — por exemplo, mantém
 **P60 (Teste de Vácuo) ATIVO** e desativa P70/P85. Por isso a sequência ativa **não é uma lista
 fixa no código**. Duas decisões de projeto:
 
@@ -97,7 +97,7 @@ fixa no código**. Duas decisões de projeto:
    sintético); `receita_sql.sequencia_ativa_da_revisao()` faz o mesmo **por revisão**, na
    validação contra dado real (útil se uma receita mudar as fases ativas no meio do histórico).
 2. **Janelas por fase ativa com MIN/MAX** — φ3 (P50) e φ1 (P80) mais as demais fases ativas que
-   tiverem janela formal. A MAB_P define MIN/MAX também para **P20** e **P90** — `monitor.py` e `validar_dados_reais.py`
+   tiverem janela formal. A Recipe A define MIN/MAX também para **P20** e **P90** — `monitor.py` e `validar_dados_reais.py`
    agora iteram sobre `cfg.janelas` / `receita_sql.fases_com_janela(parametros)` (tamanho
    variável) em vez de duas fases fixas, produzindo resultados `janela_P20`, `janela_P90` além
    dos históricos φ1/φ3. Fases só com `TARGET` (sem `MIN`/`MAX` — `P30`, `P60` nesta receita) **não
@@ -105,7 +105,7 @@ fixa no código**. Duas decisões de projeto:
    como a perda tolerada (ver a seção "O que o código do CLP esclareceu" abaixo):
    `perda_P30`/`perda_P60`, via `receita_sql.fases_com_perda_maxima()`.
 
-Sequência ativa da receita 13 (MAB_P), igual nos dois circuitos:
+Sequência ativa da receita 13 (Recipe A), igual nos dois circuitos:
 
 ```
 STANDBY → TRANSIT → P20 (Pressurização) → P30 (Teste de Pressão) → P50 (Primeiro Vácuo) →
@@ -293,7 +293,7 @@ Os nomes `phi1` a `phi6` do código **não** coincidem com φ1 a φ6 do artigo (
 | **φ6 (online)** | Todo par de passos consecutivos do CLP é uma aresta do grafo (nominal **ou** aborto); o ciclo começa em P10 | `G(passo(i−1) → passo(i) ∈ arestas)` — relação de transição | grafo extraído do **código do CLP** (`plc_model.py`), fechado sobre os passos saltáveis |
 | **`perda_<FASE>`** | Em `P30` (teste de pressão) e `P60` (teste de vácuo), a **perda** não passa do `TARGET` da receita | `G(estado = FASE → perda ≤ TARGET)` — fronteira **fechada** | `TARGET` da receita = perda máxima (código do CLP), **por circuito** |
 | **φ6** | O trace segue exatamente a sequência ativa da receita | conformidade de sequência (não é uma fórmula G/F clássica) | derivada do `ATIVO` de cada fase, por receita |
-| **`janela_<FASE>`** | Toda OUTRA fase ativa com `MIN`/`MAX` definidos (ex. `janela_P20`, `janela_P90` na MAB_P) | `G(estado = FASE → MIN ≤ valor < MAX)` | receita, **por circuito** — mesma mecânica de φ1/φ3, ID dinâmico |
+| **`janela_<FASE>`** | Toda OUTRA fase ativa com `MIN`/`MAX` definidos (ex. `janela_P20`, `janela_P90` na Recipe A) | `G(estado = FASE → MIN ≤ valor < MAX)` | receita, **por circuito** — mesma mecânica de φ1/φ3, ID dinâmico |
 
 > ⚠️ **Fronteira do `MAX` é aberta (`valor < MAX`), não fechada (`valor ≤ MAX`) — assimetria
 > confirmada empiricamente, não simplificação.** Ver seção "φ1/φ3/`janela_*`" abaixo.
@@ -355,7 +355,7 @@ A receita só dá o **tempo de posto** de cada fase (campo `TEMPO`), não uma to
 
 - **φ4** — `T_i_max = tempo_da_receita × 1,20` (tolerância a jitter normal de PLC/K-bus).
 - **φ5 (monitor sintético)** — soma dos tempos de receita das fases ativas do trecho
-  automatizado (`P20+P30+P50+P60+P80+P90+P100` = **132 s** na MAB_P) × 1,20 = **158,4 s**.
+  automatizado (`P20+P30+P50+P60+P80+P90+P100` = **132 s** na Recipe A) × 1,20 = **158,4 s**.
 - **φ5 (validação contra dado real)** — **calibrado empiricamente** a partir da distribuição real
   de `TEMPOTESTE` (ver seção de validação abaixo); os dois valores **não precisam bater**, porque
   `TEMPOTESTE` carrega overhead que o trace sintético (construído fase a fase) não tem.
@@ -417,7 +417,7 @@ Os demais roteiros: `python main_online.py` (monitor online contra o simulador d
 
 O cenário `estrutural` trava em `P50` (60 s) — simulando tematicamente a falha real de
 comunicação (K-bus) que motivou o projeto. O bônus usa `P70` (não mais `P60`, que agora é fase
-ativa legítima na MAB_P) para testar "fase desativada aparecendo".
+ativa legítima na Recipe A) para testar "fase desativada aparecendo".
 
 ---
 
@@ -584,7 +584,7 @@ rv_monitor/
 ├── automaton.py           # fases conhecidas + build_active_sequence() (generico, por receita)
 ├── trace_format.py        # formato do trace (PhaseRecord, Trace) — LER antes de adaptar o CSV
 ├── config.py               # carrega config_receita13.json -> CircuitConfig (por circuito)
-├── config_receita13.json   # MIN/ALVO/MAX + tempos + sequencia ativa por circuito — receita 13 "MAB_P"
+├── config_receita13.json   # MIN/ALVO/MAX + tempos + sequencia ativa por circuito — receita 13 "Recipe A"
 ├── monitor_core.py         # NUCLEO: phi1-6 + janela generica, estilo "pro-C" (fonte da Fase 2)
 ├── monitor.py               # orquestracao: Trace + CircuitConfig -> nucleo -> resultado legivel
 ├── scenarios.py             # gerador dos 23 traces sinteticos (2 circuitos x 11 + 1 bonus)

@@ -31,7 +31,7 @@ GENERALIZACAO: janelas por fase ATIVA, nao so P50/P80
 --------------------------------------------------------------------------------
 `receita_sql.fases_com_janela(parametros)` devolve, POR REVISAO, quais fases
 estao ativas E tem MIN/MAX definidos -- pode incluir mais fases do que
-P50/P80 dependendo da receita (a MAB_P tambem ativa janela para P20 e P90).
+P50/P80 dependendo da receita (a Recipe A tambem ativa janela para P20 e P90).
 `avaliar_ciclo_real` itera sobre essa lista em vez de checar só duas fases
 fixas; os resultados usam os nomes historicos phi1 (P80) e phi3 (P50) e um
 nome generico `janela_<FASE>` para qualquer outra (ver monitor.py, mesma
@@ -325,7 +325,7 @@ def calcular_calibracao_phi5(linhas, cols, codigo_ok, indice_receitas) -> dict:
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--sql", required=True, help="Caminho para o dump dump_sintetico.sql")
-    ap.add_argument("--id-receita", default="13", help="ID_RECEITA a validar (default: 13, 'MAB_P')")
+    ap.add_argument("--id-receita", default="13", help="ID_RECEITA a validar (default: 13, 'Recipe A')")
     ap.add_argument("--limite-listagem", type=int, default=50,
                      help="Quantos casos de FN/FP detalhar no relatorio (default: 50)")
     ap.add_argument("--com-baselines", action="store_true",

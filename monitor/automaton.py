@@ -1,8 +1,8 @@
 """
-automaton.py -- Modelo do automato da maquina de enchimento de fluido de freio (marca omitida) (receita "MAB_P").
+automaton.py -- Modelo do automato da maquina de enchimento de fluido de freio (marca omitida) (receita "Recipe A").
 
 SEQUENCIA ATIVA: GENERICA, DERIVADA DA RECEITA (nao hardcoded)
-  A receita MAB_P (receita 13) ativa um subconjunto proprio das fases -- p.ex.
+  A receita Recipe A (receita 13) ativa um subconjunto proprio das fases -- p.ex.
   mantem P60 (Teste de Vacuo) ATIVO e desativa P70/P85. Por isso "a sequencia
   ativa" NAO e uma lista fixa no codigo: `build_active_sequence()` monta a
   sequencia ativa de QUALQUER receita a partir dos flags ATIVO de
@@ -92,7 +92,7 @@ def build_active_sequence(fases_ativas) -> list:
     """Monta STANDBY -> (fases de CANONICAL_P_ORDER que estao em
     `fases_ativas`, na ordem canonica) -> PROCESS_END.
 
-    Generica: cada receita ativa um subconjunto proprio das fases (a MAB_P,
+    Generica: cada receita ativa um subconjunto proprio das fases (a Recipe A,
     por exemplo, mantem P60 ativo e desativa P70/P85). `fases_ativas` e
     qualquer iteravel de codigos de fase ativos (nomes de Phase, ex.
     {"P20", "P50", "P80"}).

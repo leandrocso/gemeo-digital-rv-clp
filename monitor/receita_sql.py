@@ -7,7 +7,7 @@ Por que isso existe: validar o monitor contra o HISTORICO de tab_resultados
 exige saber, PARA CADA CICLO, quais eram os limiares MIN/ALVO/MAX/TEMPO e
 quais FASES ESTAVAM ATIVAS naquele momento -- tab_receita_parametros guarda
 MULTIPLAS revisoes ao longo do tempo (326 revisoes so para a receita 13
-"MAB_P"; so a mais recente de cada circuito tem ATIVO=1). Assumir que a
+"Recipe A"; so a mais recente de cada circuito tem ATIVO=1). Assumir que a
 revisao de hoje valeu sempre seria um erro de validacao -- e de fato os
 dados reais mostram receitas mudando no meio do historico.
 
@@ -161,12 +161,12 @@ MARGEM_PADRAO_MONITOR = 1.20  # decisao de engenharia nossa, nao da receita
 def calcular_t_ciclo_max(parametros: dict, margem: float = MARGEM_PADRAO_MONITOR):
     """T_ciclo_max (phi5) PARA UMA REVISAO ESPECIFICA de `parametros` -- soma
     os tempos de TODAS as fases ATIVAS nessa revisao (qualquer fase de
-    CANONICAL_P_ORDER que estiver com ATIVO=1 -- na MAB_P isso inclui P60) e aplica a margem de
+    CANONICAL_P_ORDER que estiver com ATIVO=1 -- na Recipe A isso inclui P60) e aplica a margem de
     engenharia (default +20%, NAO da receita). Devolve None se nenhuma fase
     ativa tiver TEMPO (revisao incompleta / nao encontrada).
 
     P100_TEMPO e a UNICA que vem em MILISSEGUNDOS na receita -- peculiaridade
-    confirmada na MAB_P, frontal e traseira (as demais estao em segundos
+    confirmada na Recipe A, frontal e traseira (as demais estao em segundos
     direto). Ver README.
     """
     soma = 0.0

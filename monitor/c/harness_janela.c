@@ -5,7 +5,7 @@
  * monitor.py), entao uma unica prova cobre as quatro por construcao.
  *
  * Faixas assumidas (`__ESBMC_assume`) sao informadas pelo dado REAL da
- * receita 13 (MAB_P): valores em mbar observados em tab_resultados variam de
+ * receita 13 (Recipe A): valores em mbar observados em tab_resultados variam de
  * negativos pequenos (ruido de sensor, ex. "-0,00") a algumas centenas nos
  * casos de violacao mais extremos; MIN/MAX de receita ficam tipicamente entre
  * 0 e poucas centenas -- generosamente cobertos abaixo, sem fixar nos

@@ -1,5 +1,5 @@
 {
-  "_fonte": "Receita 13 'MAB_P', revisoes ativas (ATIVO=1): ID_PARAMETRO=1923 (frontal, processo 1), ID_PARAMETRO=1921 (traseira, processo 2). Banco dump_sintetico.sql. Receita unica do projeto (18.996 ciclos reais frontal+traseira, 326 revisoes).",
+  "_fonte": "Receita 13 'Recipe A', revisoes ativas (ATIVO=1): ID_PARAMETRO=1923 (frontal, processo 1), ID_PARAMETRO=1921 (traseira, processo 2). Banco dump_sintetico.sql. Receita unica do projeto (18.996 ciclos reais frontal+traseira, 326 revisoes).",
 
   "_sequencia_ativa": "Derivada do campo ATIVO de cada fase nesta revisao (nao e uma lista fixa de codigo) -- ver automaton.build_active_sequence() / receita_sql.sequencia_ativa_da_revisao(). Nesta receita: STANDBY, TRANSIT, P20, P30, P50, P60, P80, P90, P100, PROCESS_END. P60 (Teste de Vacuo) esta ATIVO nesta receita. P70 e P85 continuam desativados (nao devem aparecer no trace real -- divergencia estrutural / phi6 se aparecerem).",
 

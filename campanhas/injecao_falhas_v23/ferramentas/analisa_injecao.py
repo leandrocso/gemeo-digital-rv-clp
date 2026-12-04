@@ -8,10 +8,10 @@ Monitor: online_monitor.MonitorOnline do projeto (03_Codigo/rv_monitor, importad
   que chama as funcoes verificadas do nucleo: guarda.check_phi8_guardado -> monitor_core.check_phi4_duracao_fases (phi8 do artigo,
   prazo por passo), monitor_core.check_transicoes_validas (phi10, relacao de transicao) e guarda.check_phi9_guardado (phi9, prazo
   do trecho P20->P110). O ORACULO DO MODELO (analisa_conformidade.py) NAO e usado.
-Parametros (config principal 'rodada'): estrutura da receita MAB_P (config_receita13.json, circuito frontal) com ATIVO e TEMPO de
+Parametros (config principal 'rodada'): estrutura da receita Recipe A (config_receita13.json, circuito frontal) com ATIVO e TEMPO de
   cada passo tirados da receita EFETIVA da rodada (linhas CF,REC do ORIGINAL para o mesmo script -- a receita e entrada, igual para
   todos os mutantes), como no teste de conformidade; P20 = 10 s (TON fixo do programa, como FIXOS[20] em analisa_conformidade).
-  Sensibilidade: 'mabp' = receita 13 pura (sem ajuste a rodada); 'publicada' = config 'rodada' vendo so os passos que duram >= 1 s
+  Sensibilidade: 'recipe_a' = receita 13 pura (sem ajuste a rodada); 'publicada' = config 'rodada' vendo so os passos que duram >= 1 s
   (o que o PC veria pelo DB62).
 Eventos: (t0, passo inicial) + uma mudanca de passo por linha CF,TR, + codigo de falha (CF,FL); tick de 0,5 s ate o fim da rodada
   (ultimo instante registrado no log); encerra() no fim.
@@ -60,7 +60,7 @@ def le(arq):
 
 def params(rec, modo):
     par = om.parametros_da_config("frontal")
-    if modo == "mabp":
+    if modo == "recipe_a":
         return par
     for p, (hab, tms) in rec.items():
         f = "P" + str(int(p))
@@ -122,14 +122,14 @@ def main():
             if not os.path.isfile(arq):
                 sys.exit(f"falta {arq}")
             dados[i, s] = le(arq)
-    modos = [("rodada", False), ("publicada", True), ("mabp", False)]
+    modos = [("rodada", False), ("publicada", True), ("recipe_a", False)]
     mon = {}
     for i in ids:
         for s in SCRIPTS:
             rec_o = dados["ORIG", s][0]
             rec, tr, fl, tfim = dados[i, s]
             for m, pub in modos:
-                mon[i, s, m] = monitora(tr, fl, tfim, params(rec_o, "mabp" if m == "mabp" else "rodada"), pub)
+                mon[i, s, m] = monitora(tr, fl, tfim, params(rec_o, "recipe_a" if m == "recipe_a" else "rodada"), pub)
     # falsos alarmes no original
     fa = {m: [] for m, _ in modos}
     for s in SCRIPTS:
@@ -205,7 +205,7 @@ def main():
                         atraso_s=prim["rodada"]["atraso"] if prim["rodada"] else "", especifica=int(prim["rodada"]["especifica"]) if prim["rodada"] else "",
                         script_det=prim["rodada"]["script"] if prim["rodada"] else "", detalhe_det=prim["rodada"]["detalhe"] if prim["rodada"] else "",
                         conds_todas=" ".join(f"{k}:{v}" for k, v in sorted(conds.items())),
-                        cond_publicada=prim["publicada"]["prop"] if prim["publicada"] else "", cond_mabp=prim["mabp"]["prop"] if prim["mabp"] else "",
+                        cond_publicada=prim["publicada"]["prop"] if prim["publicada"] else "", cond_recipe_a=prim["recipe_a"]["prop"] if prim["recipe_a"] else "",
                         baseline_limiares="não: as linhas CF não trazem valores medidos (só passo, código de falha e o rótulo do estímulo SENS)"))
     with open(os.path.join(R, "resultado_por_mutante.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(res[0].keys()), delimiter=";")

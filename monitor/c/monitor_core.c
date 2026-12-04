@@ -1,7 +1,7 @@
 /*
  * monitor_core.c -- implementacao (ver monitor_core.h e monitor_core.py para
  * o contrato/documentacao completa de cada funcao). Porte LINHA A LINHA da
- * versao Python ja validada contra 18.996 ciclos reais da receita 13 "MAB_P" --
+ * versao Python ja validada contra 18.996 ciclos reais da receita 13 "Recipe A" --
  * nenhuma logica nova foi introduzida aqui, so a traducao de sintaxe.
  */
 

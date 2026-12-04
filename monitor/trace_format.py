@@ -4,7 +4,7 @@ trace_format.py -- Formato do trace de entrada (a execucao observada da planta).
 ================================================================================
 CANAL DE MEDICAO UNICO
 ================================================================================
-Os dados reais da receita MAB_P (banco dump_sintetico.sql) mostram que a maquina usa
+Os dados reais da receita Recipe A (banco dump_sintetico.sql) mostram que a maquina usa
 um UNICO canal de medicao, em mbar, para todas as fases com janela (P20, P50,
 P80, P90) -- cada uma com sua propria janela [MIN, MAX] na receita. Por isso o
 PhaseRecord tem um so campo de valor: `valor_mbar`. O significado fisico (vacuo, pressao de carga,
@@ -20,7 +20,7 @@ O QUE E UM "TRACE"
 Um *trace* e a sequencia de observacoes feitas sobre a maquina real enquanto
 ela executa UM ciclo. Cada observacao corresponde a UMA FASE da SEQUENCIA
 ATIVA da receita em vigor (ver automaton.build_active_sequence) -- as
-fases desativadas pela receita (na MAB_P: P70, P85, P106) NAO devem aparecer; se
+fases desativadas pela receita (na Recipe A: P70, P85, P106) NAO devem aparecer; se
 aparecerem, e uma divergencia estrutural (phi6), nao um formato de dado novo.
 
 O monitor (monitor.py) recebe um Trace completo e verifica phi1..phi6.

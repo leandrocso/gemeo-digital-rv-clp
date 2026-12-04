@@ -63,7 +63,7 @@ O ESBMC **não** acompanha o suplemento. Os tempos variam muito com a carga da m
   (`monta_suplemento.py`) falha se qualquer termo proibido sobrar em qualquer arquivo.
 - Por causa disso, **os arquivos de `c/` não têm o mesmo hash dos que foram provados** no trabalho original: a diferença é só em comentários. O código
   executável de `c/monitor_core.c` e `c/monitor_core.h` é o mesmo.
-- `config_receita13.json` contém os limites da receita "MAB_P" do artigo (Tabela I); são parâmetros de processo da operadora, já publicados no artigo, mas
+- `config_receita13.json` contém os limites da receita "Recipe A" do artigo (Tabela I); são parâmetros de processo da operadora, já publicados no artigo, mas
   conferir a autorização antes de distribuir o suplemento fora da revisão.
 - Nos dados sintéticos as taxas de falha e as distribuições são inventadas: **nenhum número do artigo pode ser reproduzido com eles**, apenas o
   comportamento dos scripts (formatos, ausência de erro, invariantes testados por `pytest`).
