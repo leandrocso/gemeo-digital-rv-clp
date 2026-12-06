@@ -1,0 +1,5 @@
+0e416f44d267e8bb3328fa57cd462934c2c910067b72c67544a3d197619bc935  analisa_conformidade_v2.py
+3de3c83575956914f3ba302289308274c37247641257287234a9710a1d735c8c  ../../V32/03_Codigo/rv_monitor/liveness_clp.py
+96bfccfe60423cdd93be83afb34f9aaf7dd0ffe87a75081781372abe2069e508  ../../V32/03_Codigo/rv_monitor/buchi_spot/buchi_spot.json
+e7987aff5eab127150d83e117a6bb5dc03236b0d91c77be657355263295113ed  ../../V32/03_Codigo/rv_monitor/plc_model.py
+75576d4be9926939ff5613a9302d5f388b115ab8f4efff4cdbac5d46e2eeac05  ../../V32/03_Codigo/rv_monitor/online_monitor.py

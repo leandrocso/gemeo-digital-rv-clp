@@ -1,0 +1,5 @@
+# Additions in v1.1.0 (revision r2 of the manuscript)
+
+- campanhas/conformidade_p100ms_v2/: hold-out repeated with the P100 time in milliseconds and the corrected attribution rule (analyzer v2, seeds 8000+n): 2,272 of 2,275 step changes agree, 45 of 51 transitions. As in v1.0.0, the C translation, main_conf.c and rand_driver.inc are not included. Names of the manufacturer and local paths were replaced by neutral terms in comments and paths only, so the SHA-256 of analisa_conformidade_v2.py differs from the one frozen in CONGELADO.sha256, which refers to the original file.
+- campanhas/reanalises_lc/: reanalyses requested in the review (decomposition, recipe difference, P70 window count, running example). They read the production database, which is not distributed; their aggregated output is resultado_reanalises_lc.md.
+- dados/ciclos_anonimizados/: anonymized production cycles of Recipes A and B (see its README); confere_baseline.py reproduces the fixed-threshold baseline of Table 6 from these files alone.
