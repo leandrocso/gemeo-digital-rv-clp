@@ -1,0 +1,51 @@
+id;operador;rede;equivalente;det_rodada;cond;passo_det;atraso_s;especifica;script_det;detalhe_det
+A01;A relacional/faixa;PASSO 020;0;0;;;;;;
+A02;A relacional/faixa;PASSO 050;0;0;;;;;;
+A03;A relacional/faixa;PASSO 080;0;0;;;;;;
+A04;A relacional/faixa;PASSO 090;1;0;;;;;;
+A05;A relacional/faixa;PASSO 085;1;0;;;;;;
+A06;A relacional/faixa;PASSO 040;1;0;;;;;;
+A07;A relacional/faixa;PASSO 000;0;0;;;;;;
+A08;A relacional/faixa;PASSO 120;1;0;;;;;;
+A09;A relacional/faixa;FB_FUNC_IN_RANGE;1;0;;;;;;
+A10;A relacional/faixa;FB_FUNC_IN_RANGE;0;0;;;;;;
+A11;A relacional/faixa;PASSO 030;0;0;;;;;;
+B01;B preset de temporizador;PASSO 020;0;1;φ8min;20;211.69;1;cob_001;dur 5.01 s < 7.33 s
+B02;B preset de temporizador;PASSO 020;0;1;φ8;20;3.49;1;cob_001;P20 esta/ficou 13.5 s (limite 13.0 s)
+B03;B preset de temporizador;PASSO 020;0;1;φ8;20;3.49;1;cob_001;P20 esta/ficou 13.5 s (limite 13.0 s)
+B04;B preset de temporizador;PASSO 030;0;1;φ8min;30;0.0;1;cob_003;dur 2.01 s < 2.33 s
+B05;B preset de temporizador;PASSO 030;0;1;φ8;30;1.99;1;cob_003;P30 esta/ficou 6.0 s (limite 5.8 s)
+B06;B preset de temporizador;PASSO 030;0;1;φ8;30;1.49;1;cob_001;P30 esta/ficou 2.5 s (limite 2.2 s)
+B07;B preset de temporizador;PASSO 040;0;1;φ8min;40;0.0;1;cob_001;dur 2.51 s < 3.17 s
+B08;B preset de temporizador;PASSO 040;0;1;φ8;40;2.49;1;cob_003;P40 esta/ficou 7.5 s (limite 7.0 s)
+B09;B preset de temporizador;PASSO 040;0;1;φ8;40;2.49;1;cob_003;P40 esta/ficou 7.5 s (limite 7.0 s)
+B10;B preset de temporizador;PASSO 060;0;1;φ8;60;1.99;1;cob_003;P60 esta/ficou 6.0 s (limite 5.8 s)
+B11;B preset de temporizador;PASSO 080;0;0;;;;;;
+B12;B preset de temporizador;PASSO 110;0;1;φ8;110;1.49;1;cob_003;P110 esta/ficou 3.5 s (limite 3.4 s)
+B13;B preset de temporizador;PASSO 120;0;0;;;;;;
+B14;B preset de temporizador;PASSO 130;0;1;φ8min;130;0.0;1;cob_003;dur 7.51 s < 11.50 s
+C01;C destino trocado;PASSO 030;0;1;φ10;50;0.0;1;cob_001;transicao 30 -> 50 nao existe no CLP
+C02;C destino trocado;PASSO 020;0;1;φ10;105;0.0;1;cob_001;transicao 20 -> 105 nao existe no CLP
+C03;C destino trocado;PASSO 050;0;1;φ10;70;0.0;1;cob_003;transicao 50 -> 70 nao existe no CLP
+C04;C destino trocado;PASSO 060;0;1;φ10;72;0.0;1;cob_003;transicao 60 -> 72 nao existe no CLP
+C05;C destino trocado;PASSO 085;0;0;;;;;;
+C06;C destino trocado;PASSO 090;1;0;;;;;;
+C07;C destino trocado;PASSO 110;0;1;φ10;130;0.0;1;cob_001;transicao 110 -> 130 nao existe no CLP
+C08;C destino trocado;PASSO 135;0;1;φ10;15;0.0;1;cob_001;transicao 135 -> 15 nao existe no CLP
+C09;C destino trocado;PASSO 100;0;1;φ10;120;0.0;1;cob_001;transicao 100 -> 120 nao existe no CLP
+D01;D supressao do bit de falha;PASSO 020;0;0;;;;;;
+D02;D supressao do bit de falha;PASSO 030;0;0;;;;;;
+D03;D supressao do bit de falha;PASSO 050;1;0;;;;;;
+D04;D supressao do bit de falha;PASSO 080;1;0;;;;;;
+D05;D supressao do bit de falha;PASSO 090;1;0;;;;;;
+E01;E condicao removida;PASSO 020;0;1;φ8min;20;211.69;1;cob_001;dur 0.01 s < 7.33 s
+E02;E condicao removida;PASSO 030;0;1;φ8min;30;0.0;1;cob_003;dur 0.01 s < 2.33 s
+E03;E condicao removida;PASSO 050;0;1;φ8;50;1.99;1;cob_003;P50 esta/ficou 5.0 s (limite 4.6 s)
+E04;E condicao removida;PASSO 110;0;1;φ8min;110;0.0;1;cob_003;dur 0.01 s < 0.67 s
+E05;E condicao removida;PASSO 135;0;1;φ8;135;1.99;1;cob_003;P135 esta/ficou 5.0 s (limite 4.6 s)
+E06;E condicao removida;PASSO 042;0;0;;;;;;
+E07;E condicao removida;PASSO 072;0;1;φ8min;72;0.0;1;cob_003;dur 0.01 s < 7.33 s
+E08;E condicao removida;PASSO 015;0;0;;;;;;
+E09;E condicao removida;PASSO 080;0;0;;;;;;
+E10;E condicao removida;PASSO 060;1;0;;;;;;
+E11;E condicao removida;PASSO 040;0;1;φ8;40;2.49;1;cob_003;P40 esta/ficou 7.5 s (limite 7.0 s)

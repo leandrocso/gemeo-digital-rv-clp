@@ -1,0 +1,260 @@
+# /esbmc/bin/esbmc harness_lema_phi8_irrevog.c monitor_core.c --unwind 27 --overflow-check --multi-property --z3
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_lema_phi8_irrevog.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.933s
+GOTO program processing time: 0.021s
+Starting Bounded Model Checking
+Unwinding loop 11 iteration 1   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 2   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 3   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 4   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 5   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 6   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 7   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 8   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 9   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 10   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 11   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 12   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 13   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 14   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 15   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 16   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 17   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 18   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 19   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 20   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 21   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 22   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 23   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 11 iteration 24   file harness_lema_phi8_irrevog.c line 16 column 5 function main
+Unwinding loop 5 iteration 1   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 1   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Symex completed in: 0.230s (294 assignments)
+Caching time: 0.002s (removed 0 assertions)
+Slicing time: 0.003s (removed 125 assignments)
+Generated 241 VCC(s), 37 remaining after simplification (169 assignments)
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 71 assignments)
+Solving claim 'arithmetic overflow on add at file harness_lema_phi8_irrevog.c line 16 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 66 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.044s
+Slicing time: 0.000s (removed 66 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.000s (removed 66 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 53 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 1.571s
+Slicing time: 0.002s (removed 51 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 51 assignments)
+Solving claim 'arithmetic overflow on neg at file monitor_core.c line 122 column 20 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 66 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.013s
+Slicing time: 0.000s (removed 66 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.020s
+Slicing time: 0.000s (removed 66 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 53 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 1.826s
+Slicing time: 0.002s (removed 51 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 51 assignments)
+Solving claim 'arithmetic overflow on neg at file monitor_core.c line 122 column 20 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 0 assignments)
+Solving claim 'L1: violacao de phi8 num registro e monotona em t_out at file harness_lema_phi8_irrevog.c line 21 column 21 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3

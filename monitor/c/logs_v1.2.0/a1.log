@@ -1,0 +1,2 @@
+bitwuzla k=20  rc=0 272.5s ** 0 of 77 properties failed, 77 passed VERIFICATION SUCCESSFUL 
+bitwuzla k=34 -DSO_A1 rc=0 605.3s ** 0 of 61 properties failed, 61 passed VERIFICATION SUCCESSFUL 

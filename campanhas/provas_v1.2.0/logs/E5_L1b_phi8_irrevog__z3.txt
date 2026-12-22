@@ -1,0 +1,56 @@
+# /esbmc/bin/esbmc harness_lema_phi8_irrevog_b.c monitor_core.c --unwind 3 --overflow-check --multi-property --z3
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_lema_phi8_irrevog_b.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.681s
+GOTO program processing time: 0.018s
+Starting Bounded Model Checking
+Unwinding loop 5 iteration 1   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 1   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Symex completed in: 0.049s (164 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.002s (removed 88 assignments)
+Generated 73 VCC(s), 7 remaining after simplification (76 assignments)
+Slicing time: 0.000s (removed 46 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.649s
+Slicing time: 0.000s (removed 44 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 44 assignments)
+Solving claim 'arithmetic overflow on neg at file monitor_core.c line 122 column 20 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 46 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.567s
+Slicing time: 0.002s (removed 44 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 44 assignments)
+Solving claim 'arithmetic overflow on neg at file monitor_core.c line 122 column 20 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'L1b: violacao de phi8 monotona em t_out at file harness_lema_phi8_irrevog_b.c line 12 column 21 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3

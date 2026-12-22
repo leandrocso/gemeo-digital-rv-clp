@@ -1,0 +1,11 @@
+id;scripts_fixos_divergentes;holdout_rodados;holdout_troca_de_passo_diverge;holdout_so_codigo_de_falha_diverge;equivalente_trocas;equivalente_trocas_e_falhas;scripts_divergentes;primeira_divergencia
+A04;0;32;0;3;1;0;;cob_006: so codigo de falha difere (evento 1)
+A05;0;32;0;0;1;1;;
+A06;0;32;0;0;1;1;;
+A08;0;32;0;0;1;1;;
+A09;0;32;0;0;1;1;;
+C06;0;32;0;0;1;1;;
+D03;0;32;0;0;1;1;;
+D04;0;32;0;3;1;0;;cob_007: so codigo de falha difere (evento 3)
+D05;0;32;0;0;1;1;;
+E10;0;32;1;0;0;0;conf_011;conf_011: troca 54: original TR,542140,60,40 / mutante TR,542140,60,70

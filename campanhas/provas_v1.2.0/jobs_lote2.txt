@@ -1,0 +1,4 @@
+# lote 2 (longo): phi10 online no tamanho real e B3.4/B3.5 originais com timeout longo (so Z3; Bitwuzla estourou 12 GB antes)
+E4_phi10_k14e35;z3 bitwuzla;14400;OK;harness_transicoes_k14e35.c monitor_core.c --unwind 37 --overflow-check --nan-check --multi-property
+E5_B3.4_orig_4h;z3;14400;OK;harness_b4_traco.c veredito_b4.c monitor_core.c -DQUAL=4 -DEXT=1 -DMAX_N=2 -DNUM_EST=3 --unwind 10 --overflow-check --multi-property
+E5_B3.5_orig_4h;z3;14400;OK;harness_b4_traco.c veredito_b4.c monitor_core.c -DQUAL=5 -DEXT=1 -DMAX_N=2 -DNUM_EST=3 --unwind 10 --overflow-check --multi-property

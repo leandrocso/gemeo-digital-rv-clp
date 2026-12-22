@@ -1,0 +1,1985 @@
+# /esbmc/bin/esbmc harness_phi4_completude_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property --bitwuzla
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_phi4_completude_k14.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 1.434s
+GOTO program processing time: 0.038s
+Starting Bounded Model Checking
+Unwinding loop 11 iteration 1   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 2   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 3   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 4   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 5   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 6   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 7   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 8   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 9   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 10   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 11   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 12   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 13   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 14   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 15   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 16   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 17   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 18   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 19   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 20   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 21   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 22   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 23   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 11 iteration 24   file harness_phi4_completude_k14.c line 45 column 5 function main
+Unwinding loop 12 iteration 1   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 2   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 3   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 4   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 5   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 6   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 7   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 8   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 9   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 10   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 11   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 12   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 13   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 12 iteration 14   file harness_phi4_completude_k14.c line 49 column 5 function main
+Unwinding loop 5 iteration 1   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 2   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 3   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 4   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 5   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 6   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 7   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 8   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 9   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 10   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 11   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 12   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 13   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 14   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 15   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 16   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 17   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 18   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 19   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 20   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 21   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 22   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 23   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 24   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 25   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 26   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Not unwinding loop 5 iteration 27   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Symex completed in: 0.737s (2356 assignments)
+Caching time: 0.006s (removed 29 assertions)
+Slicing time: 0.089s (removed 982 assignments)
+Generated 1366 VCC(s), 289 remaining after simplification (1345 assignments)
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.016s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.008s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 45 column 34 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.006s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_completude_k14.c line 49 column 28 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 919 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.043s
+Slicing time: 0.005s (removed 919 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.016s
+Slicing time: 0.005s (removed 919 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 906 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.152s
+Slicing time: 0.003s (removed 904 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 901 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+Slicing time: 0.003s (removed 901 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.013s
+Slicing time: 0.005s (removed 901 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 888 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.141s
+Slicing time: 0.003s (removed 886 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 883 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.003s (removed 883 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.014s
+Slicing time: 0.004s (removed 883 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.006s (removed 870 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.152s
+Slicing time: 0.004s (removed 868 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 865 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.014s
+Slicing time: 0.003s (removed 865 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.015s
+Slicing time: 0.005s (removed 865 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+Slicing time: 0.005s (removed 852 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.183s
+Slicing time: 0.003s (removed 850 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+Slicing time: 0.005s (removed 847 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.013s
+Slicing time: 0.004s (removed 847 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.017s
+Slicing time: 0.003s (removed 847 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 834 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.205s
+Slicing time: 0.004s (removed 832 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 829 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.017s
+Slicing time: 0.004s (removed 829 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.017s
+Slicing time: 0.004s (removed 829 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+Slicing time: 0.005s (removed 816 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.201s
+Slicing time: 0.004s (removed 814 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 811 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.019s
+Slicing time: 0.004s (removed 811 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.019s
+Slicing time: 0.004s (removed 811 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 798 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.240s
+Slicing time: 0.004s (removed 796 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+Slicing time: 0.007s (removed 793 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.018s
+Slicing time: 0.005s (removed 793 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.021s
+Slicing time: 0.004s (removed 793 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 780 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.238s
+Slicing time: 0.004s (removed 778 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+Slicing time: 0.007s (removed 775 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.019s
+Slicing time: 0.005s (removed 775 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.027s
+Slicing time: 0.005s (removed 775 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+Slicing time: 0.007s (removed 762 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.255s
+Slicing time: 0.004s (removed 760 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+Slicing time: 0.007s (removed 757 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.020s
+Slicing time: 0.004s (removed 757 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.029s
+Slicing time: 0.005s (removed 757 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 744 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.399s
+Slicing time: 0.005s (removed 742 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+Slicing time: 0.007s (removed 739 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.022s
+Slicing time: 0.004s (removed 739 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.023s
+Slicing time: 0.005s (removed 739 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 726 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.285s
+Slicing time: 0.004s (removed 724 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+Slicing time: 0.007s (removed 721 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.031s
+Slicing time: 0.007s (removed 721 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.025s
+Slicing time: 0.005s (removed 721 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+Slicing time: 0.008s (removed 708 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.292s
+Slicing time: 0.005s (removed 706 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 703 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.025s
+Slicing time: 0.006s (removed 703 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.028s
+Slicing time: 0.006s (removed 703 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+Slicing time: 0.006s (removed 690 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.397s
+Slicing time: 0.005s (removed 688 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+Slicing time: 0.006s (removed 685 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.025s
+Slicing time: 0.005s (removed 685 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.028s
+Slicing time: 0.005s (removed 685 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 672 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.369s
+Slicing time: 0.005s (removed 670 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 669 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.030s
+Slicing time: 0.005s (removed 667 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.026s
+Slicing time: 0.006s (removed 667 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.028s
+Slicing time: 0.006s (removed 667 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 667 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.030s
+Slicing time: 0.006s (removed 664 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.029s
+Slicing time: 0.006s (removed 655 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.031s
+Slicing time: 0.006s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.031s
+Slicing time: 0.007s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.007s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.009s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.007s (removed 654 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.030s
+Slicing time: 0.006s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.007s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.032s
+Slicing time: 0.006s (removed 652 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 651 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.031s
+Slicing time: 0.006s (removed 649 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.027s
+Slicing time: 0.006s (removed 649 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.030s
+Slicing time: 0.008s (removed 649 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 649 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.033s
+Slicing time: 0.008s (removed 646 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.010s (removed 637 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.032s
+Slicing time: 0.008s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+Slicing time: 0.009s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.047s
+Slicing time: 0.011s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.047s
+Slicing time: 0.007s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.007s (removed 636 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.041s
+Slicing time: 0.009s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.025s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.008s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.051s
+Slicing time: 0.011s (removed 634 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+Slicing time: 0.009s (removed 633 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.032s
+Slicing time: 0.007s (removed 631 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.037s
+Slicing time: 0.009s (removed 631 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.046s
+Slicing time: 0.008s (removed 631 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.012s (removed 631 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+Slicing time: 0.007s (removed 628 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.032s
+Slicing time: 0.009s (removed 619 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.032s
+Slicing time: 0.009s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.028s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.064s
+Slicing time: 0.012s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.009s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.047s
+Slicing time: 0.009s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.037s
+Slicing time: 0.011s (removed 618 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.034s
+Slicing time: 0.011s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.052s
+Slicing time: 0.010s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 616 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 615 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.008s (removed 613 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.028s
+Slicing time: 0.006s (removed 613 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.037s
+Slicing time: 0.009s (removed 613 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.034s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.020s
+Slicing time: 0.021s (removed 613 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.027s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.069s
+Slicing time: 0.008s (removed 610 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.041s
+Slicing time: 0.010s (removed 601 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.042s
+Slicing time: 0.013s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.032s
+Slicing time: 0.011s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.052s
+Slicing time: 0.011s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+Slicing time: 0.009s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.061s
+Slicing time: 0.009s (removed 600 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+Slicing time: 0.010s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.052s
+Slicing time: 0.010s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.043s
+Slicing time: 0.007s (removed 598 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+Slicing time: 0.009s (removed 597 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+Slicing time: 0.011s (removed 595 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.010s (removed 595 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.050s
+Slicing time: 0.012s (removed 595 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.014s
+Slicing time: 0.015s (removed 595 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.025s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.092s
+Slicing time: 0.010s (removed 592 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.025s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.010s (removed 583 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.022s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.057s
+Slicing time: 0.009s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.058s
+Slicing time: 0.010s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.059s
+Slicing time: 0.012s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+Slicing time: 0.011s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.049s
+Slicing time: 0.010s (removed 582 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+Slicing time: 0.008s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.064s
+Slicing time: 0.025s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.029s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.055s
+Slicing time: 0.010s (removed 580 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.012s (removed 579 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.044s
+Slicing time: 0.011s (removed 577 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.046s
+Slicing time: 0.012s (removed 577 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.050s
+Slicing time: 0.014s (removed 577 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.012s
+Slicing time: 0.008s (removed 577 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+Slicing time: 0.011s (removed 574 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.064s
+Slicing time: 0.011s (removed 565 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.007s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.007s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.046s
+Slicing time: 0.013s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.053s
+Slicing time: 0.010s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.062s
+Slicing time: 0.016s (removed 564 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.007s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.034s
+Slicing time: 0.009s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.046s
+Slicing time: 0.009s (removed 562 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.012s
+Slicing time: 0.010s (removed 561 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.008s (removed 559 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 559 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.009s (removed 559 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.009s
+Slicing time: 0.010s (removed 559 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+Slicing time: 0.013s (removed 556 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.025s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.047s
+Slicing time: 0.009s (removed 547 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.044s
+Slicing time: 0.010s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.042s
+Slicing time: 0.010s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.051s
+Slicing time: 0.011s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.056s
+Slicing time: 0.015s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.024s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.044s
+Slicing time: 0.008s (removed 546 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.008s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.050s
+Slicing time: 0.012s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 544 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.008s
+Slicing time: 0.008s (removed 543 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.037s
+Slicing time: 0.009s (removed 541 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+Slicing time: 0.009s (removed 541 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.044s
+Slicing time: 0.009s (removed 541 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.009s
+Slicing time: 0.011s (removed 541 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.009s (removed 538 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.050s
+Slicing time: 0.010s (removed 529 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+Slicing time: 0.008s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.008s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.042s
+Slicing time: 0.008s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.037s
+Slicing time: 0.008s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.008s (removed 528 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.010s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.037s
+Slicing time: 0.010s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.061s
+Slicing time: 0.012s (removed 526 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 525 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.010s (removed 523 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.034s
+Slicing time: 0.009s (removed 523 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+Slicing time: 0.009s (removed 523 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.008s
+Slicing time: 0.008s (removed 523 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.036s
+Slicing time: 0.007s (removed 520 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.008s (removed 511 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.041s
+Slicing time: 0.008s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.037s
+Slicing time: 0.008s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.047s
+Slicing time: 0.010s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.008s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.008s (removed 510 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.043s
+Slicing time: 0.008s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.066s
+Slicing time: 0.014s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.028s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.074s
+Slicing time: 0.017s (removed 508 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.012s (removed 507 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.013s (removed 505 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.051s
+Slicing time: 0.008s (removed 505 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.012s (removed 505 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 505 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 502 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.046s
+Slicing time: 0.008s (removed 493 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.043s
+Slicing time: 0.008s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.011s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.025s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.076s
+Slicing time: 0.017s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.027s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.066s
+Slicing time: 0.012s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.008s (removed 492 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.009s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.041s
+Slicing time: 0.010s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.009s (removed 490 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.008s (removed 489 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.042s
+Slicing time: 0.008s (removed 487 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.047s
+Slicing time: 0.014s (removed 487 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+Slicing time: 0.008s (removed 487 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 487 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.051s
+Slicing time: 0.008s (removed 484 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.008s (removed 475 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.041s
+Slicing time: 0.009s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.047s
+Slicing time: 0.009s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.052s
+Slicing time: 0.008s (removed 474 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+Slicing time: 0.008s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.011s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.011s (removed 472 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+Slicing time: 0.009s (removed 471 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.009s (removed 469 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.037s
+Slicing time: 0.009s (removed 469 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.009s (removed 469 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+Slicing time: 0.009s (removed 469 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.041s
+Slicing time: 0.013s (removed 466 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 457 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.038s
+Slicing time: 0.009s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.008s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.008s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.008s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.010s (removed 456 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.043s
+Slicing time: 0.009s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.058s
+Slicing time: 0.013s (removed 454 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+Slicing time: 0.011s (removed 453 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.057s
+Slicing time: 0.011s (removed 451 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+Slicing time: 0.011s (removed 451 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.043s
+Slicing time: 0.012s (removed 451 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.010s (removed 451 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.011s (removed 448 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.013s (removed 439 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.026s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.051s
+Slicing time: 0.010s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+Slicing time: 0.010s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.042s
+Slicing time: 0.012s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.040s
+Slicing time: 0.010s (removed 436 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+Slicing time: 0.011s (removed 436 assignments)
+Solving claim 'unwinding assertion loop 5 at file monitor_core.c line 93 column 5 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.047s
+Slicing time: 0.011s (removed 453 assignments)
+Solving claim 'arithmetic overflow on neg at file monitor_core.c line 122 column 20 function check_phi4_duracao_fases' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.043s (removed 4 assignments)
+Solving claim 'check_phi4_duracao_fases: violado e exatamente 0 ou 1 (contrato de CheckResult) at file harness_phi4_completude_k14.c line 61 column 5 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.029s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.011s
+Slicing time: 0.044s (removed 2 assignments)
+Solving claim 'array bounds violated: array `states' lower bound at file harness_phi4_completude_k14.c line 70 column 13 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.026s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.043s
+Slicing time: 0.044s (removed 2 assignments)
+Solving claim 'array bounds violated: array `states' upper bound at file harness_phi4_completude_k14.c line 70 column 13 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.025s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.044s
+Slicing time: 0.042s (removed 1 assignments)
+Solving claim 'phi4: registros nao reportados tem indice de fase valido at file harness_phi4_completude_k14.c line 71 column 13 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.026s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 1.840s
+Slicing time: 0.052s (removed 0 assignments)
+Solving claim 'array bounds violated: array `t_out' lower bound at file harness_phi4_completude_k14.c line 74 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.035s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.056s
+Slicing time: 0.064s (removed 0 assignments)
+Solving claim 'array bounds violated: array `t_out' upper bound at file harness_phi4_completude_k14.c line 74 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.026s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.044s (removed 0 assignments)
+Solving claim 'phi4: registros nao reportados sairam da fase at file harness_phi4_completude_k14.c line 74 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.027s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 1.492s
+Slicing time: 0.043s (removed 0 assignments)
+Solving claim 'array bounds violated: array `t_out' lower bound at file harness_phi4_completude_k14.c line 76 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.030s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.070s
+Slicing time: 0.043s (removed 0 assignments)
+Solving claim 'array bounds violated: array `t_out' upper bound at file harness_phi4_completude_k14.c line 76 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.027s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.054s (removed 0 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file harness_phi4_completude_k14.c line 76 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.027s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 1.824s
+Slicing time: 0.047s (removed 0 assignments)
+Solving claim 'array bounds violated: array `t_max_por_fase' lower bound at file harness_phi4_completude_k14.c line 76 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.026s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+Slicing time: 0.073s (removed 0 assignments)
+Solving claim 'array bounds violated: array `t_max_por_fase' upper bound at file harness_phi4_completude_k14.c line 76 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.029s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.045s
+Slicing time: 0.051s (removed 0 assignments)
+Solving claim 'phi4: registros nao reportados ficaram dentro do limite at file harness_phi4_completude_k14.c line 76 column 17 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.029s
+Solving with solver Bitwuzla 0.9.0

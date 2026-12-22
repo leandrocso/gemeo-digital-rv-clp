@@ -1,0 +1,91 @@
+# /esbmc/bin/esbmc harness_phi8min_indice.c phi8min.c monitor_core.c --unwind 3 --overflow-check --multi-property --z3
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_phi8min_indice.c
+Parsing phi8min.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.726s
+GOTO program processing time: 0.017s
+Starting Bounded Model Checking
+Unwinding loop 12 iteration 1   file harness_phi8min_indice.c line 12 column 5 function main
+Unwinding loop 12 iteration 2   file harness_phi8min_indice.c line 12 column 5 function main
+Not unwinding loop 12 iteration 3   file harness_phi8min_indice.c line 12 column 5 function main
+Symex completed in: 0.038s (41 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 23 assignments)
+Generated 22 VCC(s), 4 remaining after simplification (18 assignments)
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min_indice.c line 12 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min_indice.c line 12 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min_indice.c line 12 column 25 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'unwinding assertion loop 12 at file harness_phi8min_indice.c line 12 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.032s
+
+[Counterexample]
+
+
+State 1 file harness_phi8min_indice.c line 7 column 5 function main thread 0
+----------------------------------------------------
+  ap = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file harness_phi8min_indice.c line 7 column 5 function main thread 0
+----------------------------------------------------
+  ne = 9 (00000000 00000000 00000000 00001001)
+
+State 3 file harness_phi8min_indice.c line 8 column 5 function main thread 0
+----------------------------------------------------
+  tmin = { +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN, +NAN }
+
+State 6 file harness_phi8min_indice.c line 12 column 32 function main thread 0
+----------------------------------------------------
+  tmin[0] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 8 file harness_phi8min_indice.c line 12 column 32 function main thread 0
+----------------------------------------------------
+  tmin[1] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 10 file harness_phi8min_indice.c line 12 column 32 function main thread 0
+----------------------------------------------------
+  tmin[2] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 12 file harness_phi8min_indice.c line 12 column 5 function main thread 0
+----------------------------------------------------
+Violated property:
+  file harness_phi8min_indice.c line 12 column 5 function main
+  unwinding assertion loop 12
+
+BMC program time: 0.345s
+
+** Results:
+harness_phi8min_indice.c, function main
+  FAILED       [main.assertion.1]              line 12  unwinding assertion loop 12
+  PASSED       [main.arithmetic-overflow.1]    line 12  arithmetic overflow on add
+  PASSED       [main.array-bounds-violated.1]  line 12  array bounds violated: array `tmin' lower bound
+  PASSED       [main.array-bounds-violated.2]  line 12  array bounds violated: array `tmin' upper bound
+  PASSED       [main.array-bounds-violated.3]  line 12  array bounds violated: array `tmin' lower bound
+  PASSED       [main.array-bounds-violated.4]  line 12  array bounds violated: array `tmin' upper bound
+
+** 1 of 6 properties failed, 5 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.095s • Avg: 0.016s/property
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 linux

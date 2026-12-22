@@ -1,0 +1,2406 @@
+# /esbmc/bin/esbmc harness_phi8min.c phi8min.c monitor_core.c -DMUT=5 --unwind 27 --overflow-check --multi-property --z3
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_phi8min.c
+Parsing phi8min.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.490s
+GOTO program processing time: 0.016s
+Starting Bounded Model Checking
+Unwinding loop 12 iteration 1   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 2   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 3   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 4   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 5   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 6   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 7   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 8   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 9   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 10   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 11   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 12   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 13   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 14   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 15   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 16   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 17   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 18   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 19   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 20   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 21   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 22   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 23   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 24   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 13 iteration 1   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 2   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 3   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 4   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 5   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 6   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 7   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 8   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 9 iteration 1   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 2   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 3   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 4   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 5   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 6   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 7   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 8   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 9   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 10   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 11   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 12   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 13   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 14   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 15   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 16   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 17   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 18   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 19   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 20   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 21   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 22   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 23   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 24   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 25   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Unwinding loop 9 iteration 26   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Not unwinding loop 9 iteration 27   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Symex completed in: 0.383s (2548 assignments)
+Caching time: 0.003s (removed 29 assertions)
+Slicing time: 0.017s (removed 1017 assignments)
+Generated 1412 VCC(s), 381 remaining after simplification (1502 assignments)
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.000s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 996 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.045s
+Slicing time: 0.002s (removed 996 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.017s
+Slicing time: 0.002s (removed 996 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 983 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.823s
+Slicing time: 0.002s (removed 981 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 977 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.030s
+Slicing time: 0.002s (removed 977 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.057s
+Slicing time: 0.002s (removed 977 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 964 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.967s
+Slicing time: 0.002s (removed 962 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 958 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.051s
+Slicing time: 0.003s (removed 958 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.099s
+Slicing time: 0.002s (removed 958 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 945 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 1.488s
+Slicing time: 0.002s (removed 943 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 939 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.080s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.179s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 926 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 2.746s
+Slicing time: 0.004s (removed 924 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 920 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.094s
+Slicing time: 0.003s (removed 920 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.165s
+Slicing time: 0.003s (removed 920 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 907 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 3.597s
+Slicing time: 0.003s (removed 905 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 901 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.120s
+Slicing time: 0.003s (removed 901 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.208s
+Slicing time: 0.003s (removed 901 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 888 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 4.341s
+Slicing time: 0.003s (removed 886 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 882 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.096s
+Slicing time: 0.003s (removed 882 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.234s
+Slicing time: 0.004s (removed 882 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 869 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 3.510s
+Slicing time: 0.004s (removed 867 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 863 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.173s
+Slicing time: 0.003s (removed 863 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.290s
+Slicing time: 0.004s (removed 863 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 850 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 2.842s
+Slicing time: 0.004s (removed 848 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 847 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 845 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 844 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 844 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 844 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 844 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 841 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 832 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 831 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 831 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 831 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 831 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 831 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 831 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 831 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 829 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 828 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 826 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 825 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 825 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 825 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 825 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 822 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 813 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 812 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 812 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.005s (removed 812 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 812 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 812 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 812 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 812 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 810 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 809 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 807 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 806 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 806 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.002s (removed 806 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 806 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 803 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 794 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 793 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 793 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 793 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 793 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 793 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 793 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 793 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 791 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 790 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.004s (removed 788 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 787 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 787 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 787 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 787 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 784 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 775 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 774 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.002s (removed 774 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 774 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 774 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.003s (removed 774 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.005s (removed 774 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 774 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 772 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 771 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 769 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 768 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 768 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 768 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 768 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 765 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.005s (removed 756 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 755 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 755 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 755 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 755 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 755 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 755 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 755 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 753 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 752 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 750 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 749 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 749 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 749 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 749 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 746 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 737 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 736 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.003s (removed 736 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 736 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 736 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 736 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 736 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.004s (removed 736 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 734 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 733 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 731 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 730 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 730 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 730 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 730 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 727 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.005s (removed 718 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 717 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 717 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 717 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.006s (removed 717 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 717 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 717 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 717 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 715 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 714 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 712 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 711 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 711 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.004s (removed 711 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 711 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 708 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.004s (removed 699 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 698 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 698 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 698 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 698 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 698 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 698 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 698 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 696 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.006s (removed 695 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.004s (removed 693 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 692 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 692 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 692 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.006s (removed 692 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 689 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 680 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 679 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 679 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 679 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 679 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 679 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.005s (removed 679 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 679 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 677 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 676 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 674 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 673 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.005s (removed 673 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 673 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 673 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 670 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 661 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 660 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 660 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 660 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.004s (removed 660 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 660 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.004s (removed 660 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 660 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 658 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 657 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 655 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.004s (removed 654 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 654 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 651 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 642 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 641 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 641 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 641 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 641 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 641 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 641 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 641 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 639 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 638 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 635 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 635 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 635 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.005s (removed 635 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 632 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 623 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 622 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.004s (removed 622 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 622 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 622 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 622 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 622 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 622 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 620 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 619 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 617 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 616 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 616 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 616 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 616 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 613 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 604 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 603 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 603 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 603 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.007s (removed 603 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 603 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 603 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 603 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 601 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 598 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 597 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.003s (removed 597 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 597 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 597 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 594 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 585 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 584 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 584 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 584 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 584 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.007s (removed 584 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 584 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 584 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 582 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 581 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.010s (removed 579 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 578 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 578 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 578 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 578 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 575 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 566 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 565 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 565 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 565 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 565 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 565 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.004s (removed 565 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 565 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.003s (removed 563 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.005s (removed 562 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 560 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 559 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 559 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 559 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 559 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 556 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 547 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.009s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.004s (removed 546 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.004s (removed 544 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.007s (removed 543 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 541 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 540 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 540 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 540 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.007s (removed 540 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.007s (removed 537 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.005s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 527 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 527 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 527 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 527 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 527 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.008s (removed 527 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.005s (removed 527 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 525 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 524 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 522 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 521 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.006s (removed 521 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 521 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.007s (removed 521 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 518 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 509 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.005s (removed 508 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 508 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 508 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 508 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 508 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 508 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 508 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 506 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 505 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 23 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 503 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 33 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 502 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 502 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 502 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file phi8min.c line 35 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 502 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.004s (removed 499 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 40 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.004s (removed 490 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 45 column 13 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.005s (removed 489 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.006s (removed 489 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 489 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 489 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.005s (removed 489 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.003s (removed 489 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.003s (removed 489 assignments)
+Solving claim 'dereference failure: array bounds violated at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.004s (removed 487 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 487 assignments)
+Solving claim 'unwinding assertion loop 9 at file phi8min.c line 22 column 5 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.005s (removed 505 assignments)
+Solving claim 'arithmetic overflow on neg at file phi8min.c line 64 column 20 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.017s (removed 29 assignments)
+Solving claim 'phi8min: violado e 0 ou 1 at file harness_phi8min.c line 36 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 3.149s
+Slicing time: 0.002s (removed 1011 assignments)
+Solving claim 'arithmetic overflow on neg at file harness_phi8min.c line 37 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.034s (removed 29 assignments)
+Solving claim 'phi8min: indice -1 ou valido at file harness_phi8min.c line 37 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 6.896s
+Slicing time: 0.032s (removed 29 assignments)
+Solving claim 'phi8min: violacao aponta posicao; OK devolve -1 at file harness_phi8min.c line 38 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.020s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 8.238s
+Slicing time: 0.030s (removed 27 assignments)
+Solving claim 'array bounds violated: array `states' lower bound at file harness_phi8min.c line 41 column 9 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.345s
+Slicing time: 0.032s (removed 27 assignments)
+Solving claim 'array bounds violated: array `states' upper bound at file harness_phi8min.c line 41 column 9 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 4.467s
+Slicing time: 0.032s (removed 19 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file harness_phi8min.c line 17 column 5 function viola_rec' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 25.688s
+Slicing time: 0.017s (removed 20 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file harness_phi8min.c line 17 column 5 function viola_rec' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.286s
+Slicing time: 0.026s (removed 20 assignments)
+Solving claim 'dereference failure: array bounds violated at file harness_phi8min.c line 17 column 5 function viola_rec' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 1.169s
+Slicing time: 0.036s (removed 20 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file harness_phi8min.c line 17 column 5 function viola_rec' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.011s (removed 15 assignments)
+Solving claim 'phi8min: SOUNDNESS -- o registro reportado viola de fato at file harness_phi8min.c line 41 column 9 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3

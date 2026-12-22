@@ -1,0 +1,75 @@
+# /esbmc/bin/esbmc harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=4 --unwind 3 --overflow-check --multi-property --z3
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_phi8min_fronteira.c
+Parsing phi8min.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.565s
+GOTO program processing time: 0.012s
+Starting Bounded Model Checking
+Symex completed in: 0.017s (45 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 29 assignments)
+Generated 5 VCC(s), 3 remaining after simplification (16 assignments)
+Slicing time: 0.000s (removed 1 assignments)
+Solving claim 'arithmetic overflow on neg at file phi8min.c line 19 column 20 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file harness_phi8min_fronteira.c line 18 column 9 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.920s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'phi8min: violado <=> duracao < t_min (fronteira exata) at file harness_phi8min_fronteira.c line 18 column 9 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.161s
+
+[Counterexample]
+
+
+State 1 file harness_phi8min_fronteira.c line 8 column 5 function main thread 0
+----------------------------------------------------
+  t_in = 2.576460e-231 (00010000 00010000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 2 file harness_phi8min_fronteira.c line 8 column 5 function main thread 0
+----------------------------------------------------
+  t_out = 2.630171e-192 (00011000 00101000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 3 file harness_phi8min_fronteira.c line 8 column 5 function main thread 0
+----------------------------------------------------
+  tmin = 3.506895e-192 (00011000 00110000 00000000 00000000 00000010 00000001 00000000 00000000)
+
+State 4 file harness_phi8min_fronteira.c line 9 column 5 function main thread 0
+----------------------------------------------------
+  ap = 1 (00000000 00000000 00000000 00000001)
+
+State 8 file harness_phi8min_fronteira.c line 18 column 9 function main thread 0
+----------------------------------------------------
+Violated property:
+  file harness_phi8min_fronteira.c line 18 column 9 function main
+  phi8min: violado <=> duracao < t_min (fronteira exata)
+  ((signed int)(r.violado == 1)) == (signed int)(IEEE_SUB(t_out, t_in) < tmin)
+
+BMC program time: 1.281s
+
+** Results:
+harness_phi8min_fronteira.c, function main
+  PASSED       [main.assertion.1]                             line 15  phi8min: guarda desligada nao acusa
+  PASSED       [main.assertion.2]                             line 16  phi8min: passo aberto nao acusa
+  PASSED       [main.arithmetic-overflow.1]                   line 18  arithmetic overflow on floating-point ieee_sub
+  FAILED       [main.assertion.3]                             line 18  phi8min: violado <=> duracao < t_min (fronteira exata)
+phi8min.c, function check_phi8min_duracao
+  PASSED       [check_phi8min_duracao.arithmetic-overflow.1]  line 19  arithmetic overflow on neg
+
+** 1 of 5 properties failed, 4 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 1.123s • Avg: 0.225s/property
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 linux

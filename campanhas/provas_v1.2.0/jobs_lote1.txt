@@ -1,0 +1,18 @@
+# id;solvers;timeout_s;esperado;args do esbmc  (lote 1: E3, E4 phi8 k=14, E5 lemas e B4.4 em fatias)
+E3_phi8min_k8;z3 bitwuzla;1800;OK;harness_phi8min.c phi8min.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E3_phi8min_fronteira;z3 bitwuzla;900;OK;harness_phi8min_fronteira.c phi8min.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E3_phi8min_naofinito;z3 bitwuzla;900;OK;harness_phi8min_naofinito.c phi8min.c monitor_core.c --unwind 3 --overflow-check --nan-check --multi-property
+E5_L1_phi8_irrevog;z3 bitwuzla;900;OK;harness_lema_phi8_irrevog.c monitor_core.c --unwind 27 --overflow-check --multi-property
+MUT
+E3_phi8min_k14;z3 bitwuzla;3600;OK;harness_phi8min.c phi8min.c monitor_core.c -DMAX_N=14 --unwind 27 --overflow-check --multi-property
+E5_B4.4_caso122;z3;1800;OK;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=122 -DCASO_FIM=123 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso123;z3;1800;OK;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=123 -DCASO_FIM=124 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso124;z3;1800;OK;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=124 -DCASO_FIM=125 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso125;z3;1800;OK;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=125 -DCASO_FIM=126 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso126;z3;1800;OK;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=126 -DCASO_FIM=127 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso127;z3;1800;OK;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=127 -DCASO_FIM=128 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso128;z3;1800;OK;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=128 -DCASO_FIM=129 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso129;z3;1800;OK;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=129 -DCASO_FIM=130 --unwind 60 --overflow-check --multi-property
+E4_phi8_compl_k14;z3 bitwuzla;3600;OK;harness_phi4_completude_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E4_phi8_sound_k14;z3 bitwuzla;3600;OK;harness_phi4_soundness_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E5_lema_prefixo_k3;z3 bitwuzla;3600;OK;harness_lema_phi8_prefixo.c monitor_core.c -DMAX_N=3 --unwind 27 --overflow-check --multi-property

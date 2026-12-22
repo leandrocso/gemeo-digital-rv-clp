@@ -1,0 +1,51 @@
+id;operador;det_alla;regras
+A01;A relacional/faixa;0;
+A02;A relacional/faixa;0;
+A03;A relacional/faixa;0;
+A04;A relacional/faixa;0;
+A05;A relacional/faixa;0;
+A06;A relacional/faixa;0;
+A07;A relacional/faixa;0;
+A08;A relacional/faixa;0;
+A09;A relacional/faixa;0;
+A10;A relacional/faixa;0;
+A11;A relacional/faixa;0;
+B01;B preset de temporizador;1;R3@P20
+B02;B preset de temporizador;1;R2@P20
+B03;B preset de temporizador;1;R2@P20
+B04;B preset de temporizador;1;R3@P30
+B05;B preset de temporizador;1;R2@P30
+B06;B preset de temporizador;1;R2@P30
+B07;B preset de temporizador;1;R3@P40
+B08;B preset de temporizador;1;R2@P40
+B09;B preset de temporizador;1;R2@P40
+B10;B preset de temporizador;1;R2@P60
+B11;B preset de temporizador;0;
+B12;B preset de temporizador;1;R2@P110
+B13;B preset de temporizador;0;
+B14;B preset de temporizador;1;R3@P130
+C01;C destino trocado;1;R1@P50
+C02;C destino trocado;1;R1@P0 R1@P40 R1@P105
+C03;C destino trocado;1;R1@P70
+C04;C destino trocado;1;R1@P72
+C05;C destino trocado;0;
+C06;C destino trocado;0;
+C07;C destino trocado;1;R1@P130
+C08;C destino trocado;1;R1@P15
+C09;C destino trocado;1;R1@P120
+D01;D supressao do bit de falha;0;
+D02;D supressao do bit de falha;0;
+D03;D supressao do bit de falha;0;
+D04;D supressao do bit de falha;0;
+D05;D supressao do bit de falha;0;
+E01;E condicao removida;1;R3@P20
+E02;E condicao removida;1;R3@P30
+E03;E condicao removida;1;R2@P50
+E04;E condicao removida;1;R3@P110
+E05;E condicao removida;1;R2@P135
+E06;E condicao removida;0;
+E07;E condicao removida;1;R3@P72
+E08;E condicao removida;0;
+E09;E condicao removida;0;
+E10;E condicao removida;0;
+E11;E condicao removida;1;R2@P40

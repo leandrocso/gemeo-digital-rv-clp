@@ -1,0 +1,73 @@
+# /esbmc/bin/esbmc harness_phi8min_naofinito.c phi8min.c monitor_core.c --unwind 3 --overflow-check --nan-check --multi-property --bitwuzla
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_phi8min_naofinito.c
+Parsing phi8min.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.605s
+GOTO program processing time: 0.037s
+Starting Bounded Model Checking
+Unwinding loop 9 iteration 1   file phi8min.c line 22 column 5 function check_phi8min_duracao
+Symex completed in: 0.056s (103 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.000s (removed 53 assignments)
+Generated 47 VCC(s), 5 remaining after simplification (50 assignments)
+Slicing time: 0.000s (removed 13 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.033s
+Slicing time: 0.002s (removed 13 assignments)
+Solving claim 'NaN on ieee_sub at file phi8min.c line 51 column 17 function check_phi8min_duracao' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.000s (removed 11 assignments)
+Solving claim 'arithmetic overflow on add at file phi8min.c line 62 column 9 function check_phi8min_duracao' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.064s
+Slicing time: 0.000s (removed 11 assignments)
+Solving claim 'arithmetic overflow on neg at file phi8min.c line 64 column 20 function check_phi8min_duracao' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'phi8min: entrada nao finita com guarda ligada e violacao at file harness_phi8min_naofinito.c line 12 column 5 function main' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+BMC program time: 0.327s
+
+** Results:
+harness_phi8min_naofinito.c, function main
+  PASSED       [main.assertion.1]                              line 12  phi8min: entrada nao finita com guarda ligada e violacao
+phi8min.c, function check_phi8min_duracao
+  PASSED       [check_phi8min_duracao.object-out-of-bounds.1]  line 23  dereference failure: Access to object out of bounds
+  PASSED       [check_phi8min_duracao.assertion.1]             line 23  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi8min_duracao.object-out-of-bounds.2]  line 33  dereference failure: Access to object out of bounds
+  PASSED       [check_phi8min_duracao.assertion.2]             line 33  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi8min_duracao.object-out-of-bounds.3]  line 35  dereference failure: Access to object out of bounds
+  PASSED       [check_phi8min_duracao.assertion.3]             line 35  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi8min_duracao.object-out-of-bounds.4]  line 40  dereference failure: Access to object out of bounds
+  PASSED       [check_phi8min_duracao.assertion.4]             line 40  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi8min_duracao.object-out-of-bounds.5]  line 45  dereference failure: Access to object out of bounds
+  PASSED       [check_phi8min_duracao.assertion.5]             line 45  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi8min_duracao.nan.1]                   line 51  NaN on ieee_sub
+  PASSED       [check_phi8min_duracao.arithmetic-overflow.1]   line 51  arithmetic overflow on floating-point ieee_sub
+  PASSED       [check_phi8min_duracao.object-out-of-bounds.6]  line 51  dereference failure: Access to object out of bounds
+  PASSED       [check_phi8min_duracao.assertion.6]             line 51  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi8min_duracao.arithmetic-overflow.2]   line 62  arithmetic overflow on add
+  PASSED       [check_phi8min_duracao.arithmetic-overflow.3]   line 64  arithmetic overflow on neg
+
+** 0 of 17 properties failed, 17 passed
+Solver: Bitwuzla 0.9.0 • Decision procedure total time: 0.162s • Avg: 0.010s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 linux

@@ -1,6 +1,6 @@
 # Do programa do CLP ao monitor em tempo de execução: artefatos
 
-Este repositório traz os artefatos do artigo sobre o gêmeo digital e a *runtime verification* (RV) de uma máquina industrial de enchimento e sangria de fluido de freio. Ele contém o monitor, o núcleo verificado em C com os harnesses do ESBMC, os scripts de avaliação, o verificador de conformidade, as campanhas de injeção de falhas e de hold-out, e as sementes. Os dados usados aqui são **sintéticos**.
+Este repositório traz os artefatos do artigo sobre o gêmeo digital e a *runtime verification* (RV) de uma máquina industrial de enchimento e sangria de fluido de freio. Ele contém o monitor, o núcleo verificado em C com os harnesses do ESBMC, os scripts de avaliação, o verificador de conformidade, as campanhas de injeção de falhas e de hold-out, e as sementes. Os testes usam dados **sintéticos**; em `dados/` há ciclos de produção **anonimizados**. O que cada versão acrescentou está em `NOTA_v1.1.0.md` e `NOTA_v1.2.0.md`.
 
 ## O que não está aqui
 
@@ -21,6 +21,10 @@ Por isso, as pastas `campanhas/` documentam o *procedimento* e trazem os resulta
 | `campanhas/conformidade_holdout_v25/` | hold-out com sementes novas (`5000+n`) e o verificador congelado por SHA-256 (`CONGELADO.sha256`), mais o resultado (`conformidade_holdout_v25.md/.csv`). |
 | `campanhas/injecao_falhas_v23/` | análise e resumo dos 50 mutantes (operadores A–E: `resumo.md`, `resultado_por_mutante.csv`). |
 | `campanhas/injecao_falhas_v25/` | variantes da análise da injeção de falhas e a comparação entre elas. |
+| `campanhas/provas_v1.2.0/` | provas de φ8min e com 14 registros: lista de jobs, `resultados.csv` e logs do ESBMC. |
+| `campanhas/injecao_falhas_v1.2.0/` | resultado por mutante com φ8min e da linha de base externa, regra de equivalência e sensibilidade da margem. |
+| `monitor/spin/` | modelo Promela e script da conferência da vivacidade no Spin. |
+| `suplemento/` | Online Resources S1 a S6 do artigo. |
 | `ambiente/` | Dockerfiles e scripts das campanhas em contêiner, além das versões do ESBMC e dos solucionadores (`ESBMC_VERSOES.txt`). |
 
 ## Reprodução rápida (sem dados reais)
@@ -39,6 +43,9 @@ cd monitor
 bash c/rodar_verificacao.sh     # suíte principal: 528 propriedades, 0 falhas esperadas
 bash c/rodar_b4.sh              # veredito em três valores (B4)
 bash c/rodar_guarda.sh          # guarda de entrada
+bash c/rodar_indutivo.sh        # vivacidade por indução (z3, cerca de 10 min) e controles negativos
+bash spin/rodar_spin.sh         # conferência no Spin 6.5.2
+python exemplo_ciclo_online.py  # exemplo do artigo com instantes de passo sintéticos
 ```
 
 ## Nota sobre a higienização

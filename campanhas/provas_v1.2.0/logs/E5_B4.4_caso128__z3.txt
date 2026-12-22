@@ -1,0 +1,89 @@
+# /esbmc/bin/esbmc harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=128 -DCASO_FIM=129 --unwind 60 --overflow-check --multi-property --z3
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_b4_diferencial_fatia.c
+Parsing veredito_b4.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 3.198s
+GOTO program processing time: 0.032s
+Starting Bounded Model Checking
+Unwinding loop 5 iteration 1   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 2   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 11 iteration 1   file harness_b4_diferencial_fatia.c line 37 column 5 function main
+Symex completed in: 78.808s (86 assignments)
+Caching time: 0.000s (removed 1 assertions)
+Slicing time: 0.004s (removed 79 assignments)
+Generated 237 VCC(s), 5 remaining after simplification (6 assignments)
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on neg at file ./amostra_b4.h line 114 column 1' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on neg at file monitor_core.c line 122 column 20 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on sub at file veredito_b4.c line 100 column 9 function b4_phi8' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on add at file harness_b4_diferencial_fatia.c line 37 column 38 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+BMC program time: 79.199s
+
+** Results:
+./amostra_b4.h
+  PASSED       [global.arithmetic-overflow.1]                      line 114  arithmetic overflow on neg
+harness_b4_diferencial_fatia.c, function main
+  PASSED       [main.arithmetic-overflow.1]                        line  37  arithmetic overflow on add
+  PASSED       [main.assertion.1]                                  line  47  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.1]                      line  47  dereference failure: array bounds violated
+  PASSED       [main.assertion.2]                                  line  53  B4 diferencial: veredito sobre o traco em C igual ao do Python
+  PASSED       [main.assertion.3]                                  line  53  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [main.array-bounds-violated.2]                      line  53  dereference failure: array bounds violated
+monitor_core.c, function check_phi4_duracao_fases
+  PASSED       [check_phi4_duracao_fases.assertion.1]              line  94  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi4_duracao_fases.array-bounds-violated.1]  line  94  dereference failure: array bounds violated
+  PASSED       [check_phi4_duracao_fases.assertion.2]              line 101  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi4_duracao_fases.array-bounds-violated.2]  line 101  dereference failure: array bounds violated
+  PASSED       [check_phi4_duracao_fases.assertion.3]              line 104  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi4_duracao_fases.array-bounds-violated.3]  line 104  dereference failure: array bounds violated
+  PASSED       [check_phi4_duracao_fases.assertion.4]              line 108  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi4_duracao_fases.array-bounds-violated.4]  line 108  dereference failure: array bounds violated
+  PASSED       [check_phi4_duracao_fases.arithmetic-overflow.1]    line 113  arithmetic overflow on floating-point ieee_sub
+  PASSED       [check_phi4_duracao_fases.assertion.5]              line 113  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [check_phi4_duracao_fases.array-bounds-violated.5]  line 113  dereference failure: array bounds violated
+  PASSED       [check_phi4_duracao_fases.arithmetic-overflow.2]    line 120  arithmetic overflow on add
+  PASSED       [check_phi4_duracao_fases.arithmetic-overflow.3]    line 122  arithmetic overflow on neg
+veredito_b4.c, function b4_phi8
+  PASSED       [b4_phi8.arithmetic-overflow.1]                     line 100  arithmetic overflow on sub
+  PASSED       [b4_phi8.assertion.1]                               line 100  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [b4_phi8.array-bounds-violated.1]                   line 100  dereference failure: array bounds violated
+
+** 0 of 23 properties failed, 23 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 0.079s • Avg: 0.004s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 linux

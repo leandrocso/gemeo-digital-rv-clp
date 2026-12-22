@@ -1,0 +1,1967 @@
+# /esbmc/bin/esbmc harness_phi4_soundness_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property --z3
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_phi4_soundness_k14.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 1.621s
+GOTO program processing time: 0.025s
+Starting Bounded Model Checking
+Unwinding loop 11 iteration 1   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 2   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 3   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 4   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 5   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 6   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 7   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 8   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 9   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 10   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 11   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 12   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 13   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 14   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 15   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 16   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 17   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 18   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 19   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 20   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 21   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 22   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 23   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 11 iteration 24   file harness_phi4_soundness_k14.c line 53 column 5 function main
+Unwinding loop 12 iteration 1   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 2   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 3   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 4   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 5   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 6   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 7   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 8   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 9   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 10   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 11   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 12   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 13   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 12 iteration 14   file harness_phi4_soundness_k14.c line 57 column 5 function main
+Unwinding loop 5 iteration 1   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 2   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 3   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 4   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 5   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 6   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 7   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 8   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 9   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 10   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 11   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 12   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 13   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 14   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 15   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 16   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 17   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 18   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 19   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 20   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 21   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 22   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 23   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 24   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 25   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Unwinding loop 5 iteration 26   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Not unwinding loop 5 iteration 27   file monitor_core.c line 93 column 5 function check_phi4_duracao_fases
+Symex completed in: 0.779s (2357 assignments)
+Caching time: 0.006s (removed 27 assertions)
+Slicing time: 0.055s (removed 982 assignments)
+Generated 1370 VCC(s), 295 remaining after simplification (1348 assignments)
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.018s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.005s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 53 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 939 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi4_soundness_k14.c line 57 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 919 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.114s
+Slicing time: 0.003s (removed 919 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.061s
+Slicing time: 0.004s (removed 919 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 906 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 1.510s
+Slicing time: 0.004s (removed 904 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.004s (removed 901 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.059s
+Slicing time: 0.003s (removed 901 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.092s
+Slicing time: 0.003s (removed 901 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 888 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 2.909s
+Slicing time: 0.003s (removed 886 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 883 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.095s
+Slicing time: 0.004s (removed 883 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.203s
+Slicing time: 0.003s (removed 883 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 870 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 3.240s
+Slicing time: 0.003s (removed 868 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.004s (removed 865 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.102s
+Slicing time: 0.004s (removed 865 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.227s
+Slicing time: 0.005s (removed 865 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 852 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 5.329s
+Slicing time: 0.005s (removed 850 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 847 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.141s
+Slicing time: 0.003s (removed 847 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.385s
+Slicing time: 0.004s (removed 847 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.004s (removed 834 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 4.275s
+Slicing time: 0.004s (removed 832 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 829 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.140s
+Slicing time: 0.004s (removed 829 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.301s
+Slicing time: 0.004s (removed 829 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 816 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 6.096s
+Slicing time: 0.005s (removed 814 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 811 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.237s
+Slicing time: 0.006s (removed 811 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.385s
+Slicing time: 0.004s (removed 811 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 798 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 6.289s
+Slicing time: 0.011s (removed 796 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.004s (removed 793 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.233s
+Slicing time: 0.004s (removed 793 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.367s
+Slicing time: 0.004s (removed 793 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 780 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 5.510s
+Slicing time: 0.004s (removed 778 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 775 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.260s
+Slicing time: 0.004s (removed 775 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.449s
+Slicing time: 0.004s (removed 775 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 762 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 6.932s
+Slicing time: 0.006s (removed 760 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.004s (removed 757 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.269s
+Slicing time: 0.007s (removed 757 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.484s
+Slicing time: 0.004s (removed 757 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.004s (removed 744 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 2.070s
+Slicing time: 0.005s (removed 742 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 739 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.359s
+Slicing time: 0.006s (removed 739 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.510s
+Slicing time: 0.005s (removed 739 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.005s (removed 726 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 5.732s
+Slicing time: 0.005s (removed 724 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 721 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.328s
+Slicing time: 0.005s (removed 721 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.525s
+Slicing time: 0.004s (removed 721 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.006s (removed 708 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 5.417s
+Slicing time: 0.005s (removed 706 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.005s (removed 703 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.420s
+Slicing time: 0.005s (removed 703 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.647s
+Slicing time: 0.005s (removed 703 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 690 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 13.286s
+Slicing time: 0.006s (removed 688 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.005s (removed 685 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.415s
+Slicing time: 0.004s (removed 685 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.656s
+Slicing time: 0.004s (removed 685 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.005s (removed 672 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 11.041s
+Slicing time: 0.004s (removed 670 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 669 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 667 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 667 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.006s (removed 667 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.005s (removed 667 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.005s (removed 664 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 655 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.005s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 654 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.005s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 654 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 652 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.005s (removed 651 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.008s (removed 649 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 649 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 649 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 649 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.008s (removed 646 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.005s (removed 637 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.013s
+Slicing time: 0.008s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.009s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.012s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.015s
+Slicing time: 0.008s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.019s
+Slicing time: 0.010s (removed 636 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 636 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 634 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 633 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 631 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 631 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.007s (removed 631 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.008s (removed 631 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 628 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.006s (removed 619 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 618 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 618 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 616 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 615 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.005s (removed 613 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.006s (removed 613 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 613 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 613 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.009s (removed 610 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 601 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.008s (removed 600 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.015s
+Slicing time: 0.009s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 600 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.008s (removed 598 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 597 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 595 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 595 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 595 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.009s (removed 595 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 592 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 583 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.009s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 582 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 582 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 580 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 579 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.012s (removed 577 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 577 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.006s (removed 577 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 577 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 574 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 565 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.007s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.008s (removed 564 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.012s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.009s (removed 564 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.009s (removed 562 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.011s (removed 561 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 559 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.008s (removed 559 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.009s (removed 559 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.009s (removed 559 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.009s (removed 556 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.009s (removed 547 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.008s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.013s
+Slicing time: 0.008s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.008s
+Slicing time: 0.009s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.011s (removed 546 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.018s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.016s
+Slicing time: 0.009s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 546 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.006s (removed 544 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 543 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 541 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 541 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 541 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 541 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 538 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 529 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.008s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 528 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.010s (removed 528 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 526 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.007s (removed 525 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 523 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 523 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 523 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.006s (removed 523 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 520 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 511 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 510 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 510 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 508 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.008s (removed 507 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.009s (removed 505 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 505 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 505 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.007s (removed 505 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 502 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 493 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.009s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.009s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.009s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.015s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.013s
+Slicing time: 0.012s (removed 492 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 492 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 490 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.007s (removed 489 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 487 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 487 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.010s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 487 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.007s (removed 487 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.007s (removed 484 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 475 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.008s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.010s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.017s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.008s (removed 474 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.010s (removed 474 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.008s (removed 472 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.027s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.017s (removed 471 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.029s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.014s
+Slicing time: 0.010s (removed 469 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 469 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 469 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.008s (removed 469 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 466 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.009s (removed 457 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.014s
+Slicing time: 0.012s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.009s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.009s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 456 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.008s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.011s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.008s (removed 456 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.009s (removed 454 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.006s
+Slicing time: 0.014s (removed 453 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 94 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.008s (removed 451 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.007s (removed 451 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 451 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file monitor_core.c line 101 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.005s
+Slicing time: 0.008s (removed 451 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.007s (removed 448 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 104 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 439 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 108 column 13 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.019s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.013s
+Slicing time: 0.011s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.008s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.011s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.009s (removed 438 assignments)
+Solving claim 'dereference failure: array bounds violated at file monitor_core.c line 113 column 17 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.012s (removed 436 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_core.c line 120 column 9 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.016s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.007s
+Slicing time: 0.010s (removed 436 assignments)
+Solving claim 'unwinding assertion loop 5 at file monitor_core.c line 93 column 5 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.010s
+Slicing time: 0.009s (removed 453 assignments)
+Solving claim 'arithmetic overflow on neg at file monitor_core.c line 122 column 20 function check_phi4_duracao_fases' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.004s
+Slicing time: 0.028s (removed 4 assignments)
+Solving claim 'check_phi4_duracao_fases: violado e exatamente 0 ou 1 (contrato de CheckResult) at file harness_phi4_soundness_k14.c line 69 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.023s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 2.610s
+Slicing time: 0.004s (removed 939 assignments)
+Solving claim 'arithmetic overflow on neg at file harness_phi4_soundness_k14.c line 72 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.029s (removed 4 assignments)
+Solving claim 'phi4: indice_fase e -1 ou um indice valido do trace at file harness_phi4_soundness_k14.c line 72 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 21.390s
+Slicing time: 0.050s (removed 4 assignments)
+Solving claim 'phi4: violacao sempre aponta uma posicao do trace; 'OK' sempre devolve -1 at file harness_phi4_soundness_k14.c line 75 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.028s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 2.258s
+Slicing time: 0.030s (removed 3 assignments)
+Solving claim 'array bounds violated: array `states' lower bound at file harness_phi4_soundness_k14.c line 79 column 9 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.022s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.571s
+Slicing time: 0.055s (removed 3 assignments)
+Solving claim 'array bounds violated: array `states' upper bound at file harness_phi4_soundness_k14.c line 79 column 9 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.053s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 4.931s
+Slicing time: 0.029s (removed 1 assignments)
+Solving claim 'phi4: fase com indice invalido no trace e sempre violacao (divergencia de modelo) at file harness_phi4_soundness_k14.c line 81 column 13 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.027s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 1.683s
+Slicing time: 0.029s (removed 1 assignments)
+Solving claim 'array bounds violated: array `t_out' lower bound at file harness_phi4_soundness_k14.c line 83 column 16 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.022s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.528s
+Slicing time: 0.029s (removed 1 assignments)
+Solving claim 'array bounds violated: array `t_out' upper bound at file harness_phi4_soundness_k14.c line 83 column 16 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.022s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 4.152s
+Slicing time: 0.028s (removed 0 assignments)
+Solving claim 'phi4: fase sem saida e reportada como 'nunca saiu' (caso b) at file harness_phi4_soundness_k14.c line 84 column 13 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.021s
+Solving with solver Z3 v4.13.3

@@ -1,0 +1,7 @@
+# lote 3 (complemento do lote 1, 20/12): mutante 6, L1 enxuto e repeticao do soundness k14 (o TO anterior coincidiu com suspensao do PC)
+E3_phi8min_indice;z3 bitwuzla;900;OK;harness_phi8min_indice.c phi8min.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E3_mut6_indice;z3;900;FALHA;harness_phi8min_indice.c phi8min.c monitor_core.c -DMUT=6 --unwind 3 --overflow-check --multi-property
+E5_L1b_phi8_irrevog;z3 bitwuzla;3600;OK;harness_lema_phi8_irrevog_b.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E4_phi8_sound_k14_r;z3;10800;OK;harness_phi4_soundness_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E3_phi8min_indice_u25;z3 bitwuzla;900;OK;harness_phi8min_indice.c phi8min.c monitor_core.c --unwind 25 --overflow-check --multi-property
+E3_mut6_indice_u25;z3;900;FALHA;harness_phi8min_indice.c phi8min.c monitor_core.c -DMUT=6 --unwind 25 --overflow-check --multi-property

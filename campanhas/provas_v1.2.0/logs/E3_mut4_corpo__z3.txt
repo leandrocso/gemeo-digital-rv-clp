@@ -1,0 +1,606 @@
+# /esbmc/bin/esbmc harness_phi8min.c phi8min.c monitor_core.c -DMUT=4 --unwind 27 --overflow-check --multi-property --z3
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_phi8min.c
+Parsing phi8min.c
+Parsing monitor_core.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.728s
+GOTO program processing time: 0.020s
+Starting Bounded Model Checking
+Unwinding loop 12 iteration 1   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 2   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 3   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 4   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 5   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 6   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 7   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 8   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 9   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 10   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 11   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 12   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 13   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 14   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 15   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 16   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 17   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 18   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 19   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 20   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 21   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 22   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 23   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 12 iteration 24   file harness_phi8min.c line 27 column 5 function main
+Unwinding loop 13 iteration 1   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 2   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 3   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 4   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 5   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 6   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 7   file harness_phi8min.c line 28 column 5 function main
+Unwinding loop 13 iteration 8   file harness_phi8min.c line 28 column 5 function main
+Symex completed in: 0.139s (241 assignments)
+Caching time: 0.000s (removed 9 assertions)
+Slicing time: 0.003s (removed 67 assignments)
+Generated 364 VCC(s), 32 remaining after simplification (165 assignments)
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.012s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.003s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.003s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 27 column 34 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on add at file harness_phi8min.c line 28 column 28 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 23 assignments)
+Solving claim 'arithmetic overflow on neg at file phi8min.c line 19 column 20 function check_phi8min_duracao' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 23 assignments)
+Solving claim 'arithmetic overflow on neg at file harness_phi8min.c line 37 column 5 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.002s
+Slicing time: 0.002s (removed 21 assignments)
+Solving claim 'array bounds violated: array `states' lower bound at file harness_phi8min.c line 53 column 13 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.078s
+Slicing time: 0.002s (removed 21 assignments)
+Solving claim 'array bounds violated: array `states' upper bound at file harness_phi8min.c line 53 column 13 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.009s
+Slicing time: 0.002s (removed 4 assignments)
+Solving claim 'arithmetic overflow on floating-point ieee_sub at file harness_phi8min.c line 17 column 5 function viola_rec' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 2.963s
+Slicing time: 0.002s (removed 5 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file harness_phi8min.c line 17 column 5 function viola_rec' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.022s
+Slicing time: 0.003s (removed 5 assignments)
+Solving claim 'dereference failure: array bounds violated at file harness_phi8min.c line 17 column 5 function viola_rec' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.046s
+Slicing time: 0.002s (removed 5 assignments)
+Solving claim 'dereference failure: Incorrect alignment when accessing data object at file harness_phi8min.c line 17 column 5 function viola_rec' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 0.003s
+Slicing time: 0.002s (removed 0 assignments)
+Solving claim 'phi8min: COMPLETUDE -- nenhum registro anterior ao reportado (ou do traco OK) viola at file harness_phi8min.c line 53 column 13 function main' with solver Z3 v4.13.3
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Z3 v4.13.3
+Runtime decision procedure: 413.908s
+
+[Counterexample]
+
+
+State 1 file harness_phi8min.c line 21 column 5 function main thread 0
+----------------------------------------------------
+  n = 8 (00000000 00000000 00000000 00001000)
+
+State 2 file harness_phi8min.c line 21 column 5 function main thread 0
+----------------------------------------------------
+  num_estados = 24 (00000000 00000000 00000000 00011000)
+
+State 3 file harness_phi8min.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  states = { 7, 7, 7, 7, 7, 7, 7, 67108884 }
+
+State 4 file harness_phi8min.c line 22 column 5 function main thread 0
+----------------------------------------------------
+  aplica = { 536870932, 536870932, 536870932, 536870932, 536870932, 536870932, 536870932, 1 }
+
+State 5 file harness_phi8min.c line 23 column 5 function main thread 0
+----------------------------------------------------
+  t_in = { 8.988466e+307, 0.000000, 1.231313e+114, 0.000000, 0.000000, 4.450148e-308, 2.652495e-315, 3.560118e-306 }
+
+State 6 file harness_phi8min.c line 23 column 5 function main thread 0
+----------------------------------------------------
+  t_out = { 1.326247e-315, 6.675222e-308, 0.000000, 5.972887e-299, +NAN, 0.000000, 3.337611e-308, 6.081475e-309 }
+
+State 7 file harness_phi8min.c line 23 column 5 function main thread 0
+----------------------------------------------------
+  t_min = { -0.000000, -4.778310e-299, +NAN, 5.562685e-309, +INFINITY, 0.000000, 5.304989e-315, 1.697597e-313, 4.778310e-299, 8.289046e-317, 2.247254e+307, 2.848095e-306, 4.243992e-314, -0.000000, 7.291122e-304, 0.000000, 1.390671e-309, +NAN, +NAN, 0.000000, 2.652495e-315, 4.243992e-314, 1.581010e-322, 3.000000 }
+
+State 10 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[0] = -0.000000 (10000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 12 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[1] = -0.000000 (10000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 14 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[2] = 2.031250e+0 (01000000 00000000 01000000 00000000 00000000 00000000 00000000 00010000)
+
+State 16 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[3] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 18 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[4] = 4.450148e-308 (00000000 00100000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 20 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[5] = 6.475817e-319 (00000000 00000000 00000000 00000000 00000000 00000010 00000000 00000000)
+
+State 22 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[6] = 1.390671e-309 (00000000 00000001 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 24 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[7] = 2.716155e-312 (00000000 00000000 00000000 10000000 00000000 00000000 00000000 00000000)
+
+State 26 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[8] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 28 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[9] = 4.450148e-308 (00000000 00100000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 30 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[10] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 32 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[11] = 2.848095e-306 (00000000 10000000 00000000 00000000 00000000 00000000 00000000 00000001)
+
+State 34 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[12] = 4.243992e-314 (00000000 00000000 00000000 00000010 00000000 00000000 00000000 00000000)
+
+State 36 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[13] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 38 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[14] = 4.450148e-308 (00000000 00100000 00000000 00000000 00000000 00100000 00000000 00000000)
+
+State 40 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[15] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 42 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[16] = 1.390671e-309 (00000000 00000001 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 44 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[17] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 46 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[18] = 5.304989e-315 (00000000 00000000 00000000 00000000 01000000 00000000 00000000 00000000)
+
+State 48 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[19] = 6.475817e-319 (00000000 00000000 00000000 00000000 00000000 00000010 00000000 00000000)
+
+State 50 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[20] = 3.315618e-316 (00000000 00000000 00000000 00000000 00000100 00000000 00000000 00000000)
+
+State 52 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[21] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 54 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[22] = -0.000000 (10000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 56 file harness_phi8min.c line 27 column 41 function main thread 0
+----------------------------------------------------
+  t_min[23] = 3.000000 (01000000 00001000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 58 file harness_phi8min.c line 29 column 9 function main thread 0
+----------------------------------------------------
+  states[0] = 536870932 (00100000 00000000 00000000 00010100)
+
+State 59 file harness_phi8min.c line 30 column 9 function main thread 0
+----------------------------------------------------
+  aplica[0] = 1 (00000000 00000000 00000000 00000001)
+
+State 61 file harness_phi8min.c line 31 column 9 function main thread 0
+----------------------------------------------------
+  t_in[0] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 63 file harness_phi8min.c line 32 column 9 function main thread 0
+----------------------------------------------------
+  t_out[0] = 7.291122e-304 (00000001 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 65 file harness_phi8min.c line 29 column 9 function main thread 0
+----------------------------------------------------
+  states[1] = -2147483648 (10000000 00000000 00000000 00000000)
+
+State 66 file harness_phi8min.c line 30 column 9 function main thread 0
+----------------------------------------------------
+  aplica[1] = 0 (00000000 00000000 00000000 00000000)
+
+State 68 file harness_phi8min.c line 31 column 9 function main thread 0
+----------------------------------------------------
+  t_in[1] = 2.781342e-309 (00000000 00000010 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 70 file harness_phi8min.c line 32 column 9 function main thread 0
+----------------------------------------------------
+  t_out[1] = 6.675222e-308 (00000000 00101000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 72 file harness_phi8min.c line 29 column 9 function main thread 0
+----------------------------------------------------
+  states[2] = 1073741824 (01000000 00000000 00000000 00000000)
+
+State 73 file harness_phi8min.c line 30 column 9 function main thread 0
+----------------------------------------------------
+  aplica[2] = 0 (00000000 00000000 00000000 00000000)
+
+State 75 file harness_phi8min.c line 31 column 9 function main thread 0
+----------------------------------------------------
+  t_in[2] = 4.450148e-308 (00000000 00100000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 77 file harness_phi8min.c line 32 column 9 function main thread 0
+----------------------------------------------------
+  t_out[2] = 4.450148e-308 (00000000 00100000 00000000 00000000 00000000 00000000 00001000 00000000)
+
+State 79 file harness_phi8min.c line 29 column 9 function main thread 0
+----------------------------------------------------
+  states[3] = 0 (00000000 00000000 00000000 00000000)
+
+State 80 file harness_phi8min.c line 30 column 9 function main thread 0
+----------------------------------------------------
+  aplica[3] = 0 (00000000 00000000 00000000 00000000)
+
+State 82 file harness_phi8min.c line 31 column 9 function main thread 0
+----------------------------------------------------
+  t_in[3] = 0.000000 (00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 84 file harness_phi8min.c line 32 column 9 function main thread 0
+----------------------------------------------------
+  t_out[3] = 5.972887e-299 (00000010 00000100 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 86 file harness_phi8min.c line 29 column 9 function main thread 0
+----------------------------------------------------
+  states[4] = 0 (00000000 00000000 00000000 00000000)
+
+State 87 file harness_phi8min.c line 30 column 9 function main thread 0
+----------------------------------------------------
+  aplica[4] = 0 (00000000 00000000 00000000 00000000)
+
+State 89 file harness_phi8min.c line 31 column 9 function main thread 0
+----------------------------------------------------
+  t_in[4] = 1.657809e-316 (00000000 00000000 00000000 00000000 00000010 00000000 00000000 00000000)
+
+State 91 file harness_phi8min.c line 32 column 9 function main thread 0
+----------------------------------------------------
+  t_out[4] = -0.000000 (10000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 93 file harness_phi8min.c line 29 column 9 function main thread 0
+----------------------------------------------------
+  states[5] = 0 (00000000 00000000 00000000 00000000)
+
+State 94 file harness_phi8min.c line 30 column 9 function main thread 0
+----------------------------------------------------
+  aplica[5] = 0 (00000000 00000000 00000000 00000000)
+
+State 96 file harness_phi8min.c line 31 column 9 function main thread 0
+----------------------------------------------------
+  t_in[5] = 4.450148e-308 (00000000 00100000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 98 file harness_phi8min.c line 32 column 9 function main thread 0
+----------------------------------------------------
+  t_out[5] = -0.000000 (10000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 100 file harness_phi8min.c line 29 column 9 function main thread 0
+----------------------------------------------------
+  states[6] = 0 (00000000 00000000 00000000 00000000)
+
+State 101 file harness_phi8min.c line 30 column 9 function main thread 0
+----------------------------------------------------
+  aplica[6] = 0 (00000000 00000000 00000000 00000000)
+
+State 103 file harness_phi8min.c line 31 column 9 function main thread 0
+----------------------------------------------------
+  t_in[6] = 8.691695e-308 (00000000 00101111 01000000 00000000 00000000 00000000 00000000 00000000)
+
+State 105 file harness_phi8min.c line 32 column 9 function main thread 0
+----------------------------------------------------
+  t_out[6] = 3.337611e-308 (00000000 00011000 00000000 00000000 00000000 00000000 00000000 00000000)
+
+State 107 file harness_phi8min.c line 29 column 9 function main thread 0
+----------------------------------------------------
+  states[7] = 67108884 (00000100 00000000 00000000 00010100)
+
+State 108 file harness_phi8min.c line 30 column 9 function main thread 0
+----------------------------------------------------
+  aplica[7] = 1 (00000000 00000000 00000000 00000001)
+
+State 110 file harness_phi8min.c line 31 column 9 function main thread 0
+----------------------------------------------------
+  t_in[7] = 5.562685e-309 (00000000 00000100 00000000 00000000 00000000 10000000 00000000 00000001)
+
+State 112 file harness_phi8min.c line 32 column 9 function main thread 0
+----------------------------------------------------
+  t_out[7] = 6.081475e-309 (00000000 00000100 01011111 10000000 01000000 00000000 00000000 00000000)
+
+State 114 file harness_phi8min.c line 49 column 9 function main thread 0
+----------------------------------------------------
+  k = 7 (00000000 00000000 00000000 00000111)
+
+State 115 file harness_phi8min.c line 50 column 9 function main thread 0
+----------------------------------------------------
+  ate = 8 (00000000 00000000 00000000 00001000)
+
+State 117 file harness_phi8min.c line 53 column 13 function main thread 0
+----------------------------------------------------
+Violated property:
+  file harness_phi8min.c line 53 column 13 function main
+  phi8min: COMPLETUDE -- nenhum registro anterior ao reportado (ou do traco OK) viola
+  !(_Bool)return_value$_viola_rec$5
+
+BMC program time: 419.201s
+
+** Results:
+harness_phi8min.c, function main
+  PASSED       [main.arithmetic-overflow.1]                   line 27  arithmetic overflow on add
+  PASSED       [main.array-bounds-violated.1]                 line 27  array bounds violated: array `t_min' lower bound
+  PASSED       [main.array-bounds-violated.2]                 line 27  array bounds violated: array `t_min' upper bound
+  PASSED       [main.array-bounds-violated.3]                 line 27  array bounds violated: array `t_min' lower bound
+  PASSED       [main.array-bounds-violated.4]                 line 27  array bounds violated: array `t_min' upper bound
+  PASSED       [main.arithmetic-overflow.2]                   line 28  arithmetic overflow on add
+  PASSED       [main.array-bounds-violated.5]                 line 29  array bounds violated: array `states' lower bound
+  PASSED       [main.array-bounds-violated.6]                 line 29  array bounds violated: array `states' upper bound
+  PASSED       [main.array-bounds-violated.7]                 line 30  array bounds violated: array `aplica' lower bound
+  PASSED       [main.array-bounds-violated.8]                 line 30  array bounds violated: array `aplica' upper bound
+  PASSED       [main.array-bounds-violated.9]                 line 30  array bounds violated: array `aplica' lower bound
+  PASSED       [main.array-bounds-violated.10]                line 30  array bounds violated: array `aplica' upper bound
+  PASSED       [main.array-bounds-violated.11]                line 31  array bounds violated: array `t_in' lower bound
+  PASSED       [main.array-bounds-violated.12]                line 31  array bounds violated: array `t_in' upper bound
+  PASSED       [main.array-bounds-violated.13]                line 31  array bounds violated: array `t_in' lower bound
+  PASSED       [main.array-bounds-violated.14]                line 31  array bounds violated: array `t_in' upper bound
+  PASSED       [main.array-bounds-violated.15]                line 32  array bounds violated: array `t_out' lower bound
+  PASSED       [main.array-bounds-violated.16]                line 32  array bounds violated: array `t_out' upper bound
+  PASSED       [main.array-bounds-violated.17]                line 33  array bounds violated: array `t_out' lower bound
+  PASSED       [main.array-bounds-violated.18]                line 33  array bounds violated: array `t_out' upper bound
+  PASSED       [main.assertion.1]                             line 36  phi8min: violado e 0 ou 1
+  PASSED       [main.arithmetic-overflow.3]                   line 37  arithmetic overflow on neg
+  PASSED       [main.assertion.2]                             line 37  phi8min: indice -1 ou valido
+  PASSED       [main.assertion.3]                             line 38  phi8min: violacao aponta posicao; OK devolve -1
+  PASSED       [main.array-bounds-violated.19]                line 53  array bounds violated: array `states' lower bound
+  PASSED       [main.array-bounds-violated.20]                line 53  array bounds violated: array `states' upper bound
+  FAILED       [main.assertion.4]                             line 53  phi8min: COMPLETUDE -- nenhum registro anterior ao reportado (ou do traco OK) viola
+harness_phi8min.c, function viola_rec
+  PASSED       [viola_rec.arithmetic-overflow.1]              line 17  arithmetic overflow on floating-point ieee_sub
+  PASSED       [viola_rec.assertion.1]                        line 17  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [viola_rec.array-bounds-violated.1]            line 17  dereference failure: array bounds violated
+phi8min.c, function check_phi8min_duracao
+  PASSED       [check_phi8min_duracao.arithmetic-overflow.1]  line 19  arithmetic overflow on neg
+
+** 1 of 31 properties failed, 30 passed
+Solver: Z3 v4.13.3 • Decision procedure total time: 417.676s • Avg: 13.474s/property
+
+VERIFICATION FAILED
+ESBMC version 8.5.0 64-bit x86_64 linux

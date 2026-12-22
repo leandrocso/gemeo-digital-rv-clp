@@ -1,0 +1,72 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing harness_liveness_indutivo.c
+Parsing monitor_buchi.c
+Converting
+Generating GOTO Program
+GOTO program creation time: 0.275s
+GOTO program processing time: 0.003s
+Starting Bounded Model Checking
+Symex completed in: 0.005s (71 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.002s (removed 64 assignments)
+Generated 77 VCC(s), 3 remaining after simplification (7 assignments)
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on mul at file monitor_buchi.c line 15 column 5 function monitor_passo' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on add at file monitor_buchi.c line 15 column 5 function monitor_passo' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 0 assignments)
+Solving claim 'arithmetic overflow on mul at file monitor_buchi.c line 15 column 5 function monitor_passo' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+BMC program time: 0.021s
+
+** Results:
+./modelo_clp.c, function aberto_prox
+  PASSED       [aberto_prox.object-out-of-bounds.1]        line 209  dereference failure: Access to object out of bounds
+  PASSED       [aberto_prox.assertion.1]                   line 209  dereference failure: Incorrect alignment when accessing data object
+./modelo_clp.c, function letra_fim
+  PASSED       [letra_fim.object-out-of-bounds.1]          line 204  dereference failure: Access to object out of bounds
+  PASSED       [letra_fim.assertion.1]                     line 204  dereference failure: Incorrect alignment when accessing data object
+./modelo_clp.c, function letra_ini
+  PASSED       [letra_ini.object-out-of-bounds.1]          line 203  dereference failure: Access to object out of bounds
+  PASSED       [letra_ini.assertion.1]                     line 203  dereference failure: Incorrect alignment when accessing data object
+harness_liveness_indutivo.c, function inv
+  PASSED       [inv.object-out-of-bounds.1]                line  38  dereference failure: Access to object out of bounds
+  PASSED       [inv.assertion.1]                           line  38  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [inv.object-out-of-bounds.2]                line  40  dereference failure: Access to object out of bounds
+  PASSED       [inv.assertion.2]                           line  40  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [inv.object-out-of-bounds.3]                line  44  dereference failure: Access to object out of bounds
+  PASSED       [inv.assertion.3]                           line  44  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [inv.object-out-of-bounds.4]                line  46  dereference failure: Access to object out of bounds
+  PASSED       [inv.assertion.4]                           line  46  dereference failure: Incorrect alignment when accessing data object
+harness_liveness_indutivo.c, function main
+  PASSED       [main.assertion.1]                          line  72  BASE: the initial state satisfies the invariant
+monitor_buchi.c, function mb_init
+  PASSED       [mb_init.object-out-of-bounds.1]            line   8  dereference failure: Access to object out of bounds
+  PASSED       [mb_init.assertion.1]                       line   8  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [mb_init.object-out-of-bounds.2]            line   9  dereference failure: Access to object out of bounds
+  PASSED       [mb_init.assertion.2]                       line   9  dereference failure: Incorrect alignment when accessing data object
+monitor_buchi.c, function monitor_passo
+  PASSED       [monitor_passo.arithmetic-overflow.1]       line  15  arithmetic overflow on add
+  PASSED       [monitor_passo.arithmetic-overflow.2]       line  15  arithmetic overflow on mul
+  PASSED       [monitor_passo.object-out-of-bounds.1]      line  15  dereference failure: Access to object out of bounds
+  PASSED       [monitor_passo.assertion.1]                 line  15  dereference failure: Incorrect alignment when accessing data object
+  PASSED       [monitor_passo.shift-undefined-behavior.1]  line  15  undefined behavior on shift operation lshr
+  PASSED       [monitor_passo.object-out-of-bounds.2]      line  16  dereference failure: Access to object out of bounds
+  PASSED       [monitor_passo.assertion.2]                 line  16  dereference failure: Incorrect alignment when accessing data object
+
+** 0 of 26 properties failed, 26 passed
+Solver: Bitwuzla 0.9.0 • Decision procedure total time: 0.003s • Avg: 0.000s/property
+
+VERIFICATION SUCCESSFUL
+ESBMC version 8.5.0 64-bit x86_64 linux

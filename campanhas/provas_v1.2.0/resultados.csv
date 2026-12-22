@@ -1,0 +1,62 @@
+id;solver;veredito;esperado;confere;tempo_s;pico_rss_mb;args
+E3_phi8min_k8;z3;OK;OK;sim;1162;426;harness_phi8min.c phi8min.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E3_phi8min_k8;bitwuzla;MO;OK;inconclusivo;;;harness_phi8min.c phi8min.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E3_phi8min_fronteira;z3;OK;OK;sim;7;114;harness_phi8min_fronteira.c phi8min.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E3_phi8min_fronteira;bitwuzla;OK;OK;sim;2;78;harness_phi8min_fronteira.c phi8min.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E3_phi8min_naofinito;z3;OK;OK;sim;2;106;harness_phi8min_naofinito.c phi8min.c monitor_core.c --unwind 3 --overflow-check --nan-check --multi-property
+E3_phi8min_naofinito;bitwuzla;OK;OK;sim;2;70;harness_phi8min_naofinito.c phi8min.c monitor_core.c --unwind 3 --overflow-check --nan-check --multi-property
+E5_L1_phi8_irrevog;z3;TO;OK;inconclusivo;900;222;harness_lema_phi8_irrevog.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E5_L1_phi8_irrevog;bitwuzla;MO;OK;inconclusivo;86;12255;harness_lema_phi8_irrevog.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E3_mut1_corpo;z3;TO;FALHA;inconclusivo;900;462;harness_phi8min.c phi8min.c monitor_core.c -DMUT=1 --unwind 27 --overflow-check --multi-property
+E3_mut1_fronteira;z3;FALHA;FALHA;sim;3;114;harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=1 --unwind 3 --overflow-check --multi-property
+E3_mut1_naofinito;z3;OK;FALHA;NAO;2;105;harness_phi8min_naofinito.c phi8min.c monitor_core.c -DMUT=1 --unwind 3 --overflow-check --nan-check --multi-property
+E3_mut2_corpo;z3;TO;FALHA;inconclusivo;900;640;harness_phi8min.c phi8min.c monitor_core.c -DMUT=2 --unwind 27 --overflow-check --multi-property
+E3_mut2_fronteira;z3;FALHA;FALHA;sim;4;116;harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=2 --unwind 3 --overflow-check --multi-property
+E3_mut2_naofinito;z3;OK;FALHA;NAO;2;106;harness_phi8min_naofinito.c phi8min.c monitor_core.c -DMUT=2 --unwind 3 --overflow-check --nan-check --multi-property
+E3_mut3_corpo;z3;TO;FALHA;inconclusivo;900;444;harness_phi8min.c phi8min.c monitor_core.c -DMUT=3 --unwind 27 --overflow-check --multi-property
+E3_mut3_fronteira;z3;FALHA;FALHA;sim;3;113;harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=3 --unwind 3 --overflow-check --multi-property
+E3_mut3_naofinito;z3;FALHA;FALHA;sim;2;107;harness_phi8min_naofinito.c phi8min.c monitor_core.c -DMUT=3 --unwind 3 --overflow-check --nan-check --multi-property
+E3_mut4_corpo;z3;FALHA;FALHA;sim;421;608;harness_phi8min.c phi8min.c monitor_core.c -DMUT=4 --unwind 27 --overflow-check --multi-property
+E3_mut4_fronteira;z3;FALHA;FALHA;sim;2;113;harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=4 --unwind 3 --overflow-check --multi-property
+E3_mut4_naofinito;z3;FALHA;FALHA;sim;1;67;harness_phi8min_naofinito.c phi8min.c monitor_core.c -DMUT=4 --unwind 3 --overflow-check --nan-check --multi-property
+E3_mut5_corpo;z3;TO;FALHA;inconclusivo;900;636;harness_phi8min.c phi8min.c monitor_core.c -DMUT=5 --unwind 27 --overflow-check --multi-property
+E3_mut5_fronteira;z3;FALHA;FALHA;sim;4;115;harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=5 --unwind 3 --overflow-check --multi-property
+E3_mut5_naofinito;z3;OK;FALHA;NAO;2;92;harness_phi8min_naofinito.c phi8min.c monitor_core.c -DMUT=5 --unwind 3 --overflow-check --nan-check --multi-property
+E3_mut6_corpo;z3;TO;FALHA;inconclusivo;900;431;harness_phi8min.c phi8min.c monitor_core.c -DMUT=6 --unwind 27 --overflow-check --multi-property
+E3_mut6_fronteira;z3;OK;FALHA;NAO;3;114;harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=6 --unwind 3 --overflow-check --multi-property
+E3_mut6_naofinito;z3;OK;FALHA;NAO;2;90;harness_phi8min_naofinito.c phi8min.c monitor_core.c -DMUT=6 --unwind 3 --overflow-check --nan-check --multi-property
+E3_mut7_corpo;z3;TO;FALHA;inconclusivo;900;707;harness_phi8min.c phi8min.c monitor_core.c -DMUT=7 --unwind 27 --overflow-check --multi-property
+E3_mut7_fronteira;z3;FALHA;FALHA;sim;4;118;harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=7 --unwind 3 --overflow-check --multi-property
+E3_mut7_naofinito;z3;FALHA;FALHA;sim;2;114;harness_phi8min_naofinito.c phi8min.c monitor_core.c -DMUT=7 --unwind 3 --overflow-check --nan-check --multi-property
+E3_mut8_corpo;z3;OK;FALHA;NAO;240;368;harness_phi8min.c phi8min.c monitor_core.c -DMUT=8 --unwind 27 --overflow-check --multi-property
+E3_mut8_fronteira;z3;OK;FALHA;NAO;4;114;harness_phi8min_fronteira.c phi8min.c monitor_core.c -DMUT=8 --unwind 3 --overflow-check --multi-property
+E3_mut8_naofinito;z3;FALHA;FALHA;sim;2;107;harness_phi8min_naofinito.c phi8min.c monitor_core.c -DMUT=8 --unwind 3 --overflow-check --nan-check --multi-property
+E3_phi8min_k14;z3;OK;OK;sim;2005;494;harness_phi8min.c phi8min.c monitor_core.c -DMAX_N=14 --unwind 27 --overflow-check --multi-property
+E3_phi8min_k14;bitwuzla;MO;OK;inconclusivo;170;12255;harness_phi8min.c phi8min.c monitor_core.c -DMAX_N=14 --unwind 27 --overflow-check --multi-property
+E5_B4.4_caso122;z3;OK;OK;sim;31;353;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=122 -DCASO_FIM=123 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso123;z3;OK;OK;sim;128;353;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=123 -DCASO_FIM=124 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso124;z3;OK;OK;sim;272;353;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=124 -DCASO_FIM=125 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso125;z3;OK;OK;sim;5;134;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=125 -DCASO_FIM=126 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso126;z3;OK;OK;sim;55;353;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=126 -DCASO_FIM=127 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso127;z3;OK;OK;sim;131;353;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=127 -DCASO_FIM=128 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso128;z3;OK;OK;sim;84;353;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=128 -DCASO_FIM=129 --unwind 60 --overflow-check --multi-property
+E5_B4.4_caso129;z3;OK;OK;sim;83;353;harness_b4_diferencial_fatia.c veredito_b4.c monitor_core.c -DKIND=4 -DCASO_INI=129 -DCASO_FIM=130 --unwind 60 --overflow-check --multi-property
+E4_phi8_compl_k14;z3;OK;OK;sim;614;375;harness_phi4_completude_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E4_phi8_compl_k14;bitwuzla;MO;OK;inconclusivo;184;12254;harness_phi4_completude_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E4_phi8_sound_k14;z3;TO;OK;inconclusivo;6575;394;harness_phi4_soundness_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E4_phi8_sound_k14;bitwuzla;MO;OK;inconclusivo;236;12132;harness_phi4_soundness_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E5_lema_prefixo_k3;z3;TO;OK;inconclusivo;3600;485;harness_lema_phi8_prefixo.c monitor_core.c -DMAX_N=3 --unwind 27 --overflow-check --multi-property
+E5_lema_prefixo_k3;bitwuzla;MO;OK;inconclusivo;129;12255;harness_lema_phi8_prefixo.c monitor_core.c -DMAX_N=3 --unwind 27 --overflow-check --multi-property
+E3_phi8min_indice;z3;FALHA;OK;NAO;2;104;harness_phi8min_indice.c phi8min.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E3_phi8min_indice;bitwuzla;FALHA;OK;NAO;1;67;harness_phi8min_indice.c phi8min.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E3_mut6_indice;z3;FALHA;FALHA;sim;1;85;harness_phi8min_indice.c phi8min.c monitor_core.c -DMUT=6 --unwind 3 --overflow-check --multi-property
+E5_L1b_phi8_irrevog;z3;TO;OK;inconclusivo;3600;314;harness_lema_phi8_irrevog_b.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E5_L1b_phi8_irrevog;bitwuzla;MO;OK;inconclusivo;77;12255;harness_lema_phi8_irrevog_b.c monitor_core.c --unwind 3 --overflow-check --multi-property
+E4_phi8_sound_k14_r;z3;OK;OK;sim;6119;553;harness_phi4_soundness_k14.c monitor_core.c --unwind 27 --overflow-check --multi-property
+E3_phi8min_indice_u25;z3;OK;OK;sim;4;120;harness_phi8min_indice.c phi8min.c monitor_core.c --unwind 25 --overflow-check --multi-property
+E3_phi8min_indice_u25;bitwuzla;OK;OK;sim;2;71;harness_phi8min_indice.c phi8min.c monitor_core.c --unwind 25 --overflow-check --multi-property
+E3_mut6_indice_u25;z3;FALHA;FALHA;sim;97;560;harness_phi8min_indice.c phi8min.c monitor_core.c -DMUT=6 --unwind 25 --overflow-check --multi-property
+E4_phi10_k14e35;z3;OK;OK;sim;2007;495;harness_transicoes_k14e35.c monitor_core.c --unwind 37 --overflow-check --nan-check --multi-property
+E4_phi10_k14e35;bitwuzla;MO;OK;inconclusivo;2414;12254;harness_transicoes_k14e35.c monitor_core.c --unwind 37 --overflow-check --nan-check --multi-property
+E5_B3.4_orig_4h;z3;OK;OK;sim;4119;412;harness_b4_traco.c veredito_b4.c monitor_core.c -DQUAL=4 -DEXT=1 -DMAX_N=2 -DNUM_EST=3 --unwind 10 --overflow-check --multi-property
+E5_B3.5_orig_4h;z3;TO;OK;inconclusivo;14400;667;harness_b4_traco.c veredito_b4.c monitor_core.c -DQUAL=5 -DEXT=1 -DMAX_N=2 -DNUM_EST=3 --unwind 10 --overflow-check --multi-property
