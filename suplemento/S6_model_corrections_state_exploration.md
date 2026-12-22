@@ -12,6 +12,19 @@ Table S6.1 Model corrections from reading the program (1–4) and from different
 | 4 | P120 waits for operator confirmation after its timer | no deadline in φ8 (previously 7 s); no historical result changed |
 | 5 | P80 with stopped flow and low window goes to P85 with fault 80 | exit "P85 with alarm" added to P80 |
 
+Apart from these five corrections, reading the program changed the timer class of eight of the 22 steps. The earlier model treated them as a condition with timeout or as a fixed delay. P20, P40, P50, P70, P85 and P90 are among them; they are timed tests, which leave when their timer ends and the window decides the exit, or earlier with an alarm.
+
+**Transition coverage.** The model has 51 transitions for the front circuit. The three campaigns exercised different subsets.
+
+Table S6.1b Transitions not exercised, per campaign
+
+| Campaign | Exercised | Not exercised |
+|:--|--:|:--|
+| Seeded runs (64) | 43 | 0 → 110; 100 → 40; emergency exits from P50, P70, P72, P85, P90 and P100 |
+| First hold-out (32 scripts) | 42 | 0 → 110; 100 → 40; emergency exits from P60, P70, P72, P80, P85, P90 and P100 |
+| Second hold-out (32 scripts) | 45 | 0 → 110; emergency exits from P70, P72, P80, P85 and P90 |
+| Union of the three | 46 | 0 → 110; emergency exits from P70, P72, P85 and P90 |
+
 
 ## S6.2 State exploration
 
